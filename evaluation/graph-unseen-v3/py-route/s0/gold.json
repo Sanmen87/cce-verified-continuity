@@ -1,0 +1,113 @@
+{
+  "schemaVersion": 2,
+  "split": "heldout",
+  "projectId": "py-route",
+  "stageId": "s0",
+  "language": "python",
+  "entities": [
+    {
+      "id": "impl.py::Worker@1",
+      "path": "impl.py",
+      "name": "Worker",
+      "kind": "class",
+      "definitionLine": 1,
+      "endLine": 3,
+      "evidenceStartLine": 1,
+      "role": "implementation"
+    },
+    {
+      "id": "impl.py::Worker.calculate@2",
+      "path": "impl.py",
+      "name": "Worker.calculate",
+      "kind": "method",
+      "definitionLine": 2,
+      "endLine": 3,
+      "evidenceStartLine": 2,
+      "role": "implementation"
+    },
+    {
+      "id": "impl.py::cleanup@5",
+      "path": "impl.py",
+      "name": "cleanup",
+      "kind": "function",
+      "definitionLine": 5,
+      "endLine": 6,
+      "evidenceStartLine": 5,
+      "role": "implementation"
+    },
+    {
+      "id": "entry.py::Job@4",
+      "path": "entry.py",
+      "name": "Job",
+      "kind": "class",
+      "definitionLine": 4,
+      "endLine": 6,
+      "evidenceStartLine": 4,
+      "role": "implementation"
+    },
+    {
+      "id": "entry.py::Job.run@5",
+      "path": "entry.py",
+      "name": "Job.run",
+      "kind": "method",
+      "definitionLine": 5,
+      "endLine": 6,
+      "evidenceStartLine": 5,
+      "role": "implementation"
+    },
+    {
+      "id": "entry.py::finish@8",
+      "path": "entry.py",
+      "name": "finish",
+      "kind": "function",
+      "definitionLine": 8,
+      "endLine": 9,
+      "evidenceStartLine": 8,
+      "role": "implementation"
+    },
+    {
+      "id": "entry.py::callback@11",
+      "path": "entry.py",
+      "name": "callback",
+      "kind": "function",
+      "definitionLine": 11,
+      "endLine": 12,
+      "evidenceStartLine": 11,
+      "role": "implementation"
+    }
+  ],
+  "calls": [
+    {
+      "id": "entry.py::Job.run@5::self.calculate",
+      "caller": "entry.py::Job.run@5",
+      "expression": "self.calculate",
+      "occurrences": 1,
+      "target": "impl.py::Worker.calculate@2",
+      "basis": "unique-static",
+      "rationale": "Namespace alias follows Python re-export to concrete source base.",
+      "category": "imports-exports"
+    },
+    {
+      "id": "entry.py::finish@8::done",
+      "caller": "entry.py::finish@8",
+      "expression": "done",
+      "occurrences": 1,
+      "target": "impl.py::cleanup@5",
+      "basis": "unique-static",
+      "rationale": "Two explicit aliases identify the same source function.",
+      "category": "imports-exports"
+    },
+    {
+      "id": "entry.py::callback@11::done",
+      "caller": "entry.py::callback@11",
+      "expression": "done",
+      "occurrences": 1,
+      "target": null,
+      "basis": "unknown",
+      "rationale": "Parameter shadows imported alias.",
+      "category": "dynamic-calls"
+    }
+  ],
+  "imports": [],
+  "inheritance": []
+}

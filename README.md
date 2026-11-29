@@ -1,4 +1,4 @@
-# Code Context Engine — 0.1.0-alpha.3
+# Code Context Engine — 0.1.0-alpha.4
 
 **English** · [Русский](README.RU.md)
 
@@ -32,9 +32,15 @@ node dist/packages/core/src/cli.js status .
 
 The development workspaces are private and expose source TypeScript. `npm run release:pack` creates the actual distributable packages: compiled ESM, declarations, explicit exports, bundled grammar assets and license notices. `npm run release:clean-install` installs those archives in independent temporary projects and checks their runtime, types and Pi loader.
 
-Package identifiers use the owner-confirmed `@sanmen87` npm scope. The [GitHub repository](https://github.com/Sanmen87/cce-verified-continuity) is public. The alpha version is `0.1.0-alpha.3`, selected by the `latest` npm tag (still an experimental alpha). See [npm installation](QUICKSTART.md#install-the-alpha-from-npm) or use source/built archives; release preparation is described in [publishing](release/docs/publishing.md).
+Package identifiers use the owner-confirmed `@sanmen87` npm scope. The [GitHub repository](https://github.com/Sanmen87/cce-verified-continuity) is public. The alpha version is `0.1.0-alpha.4`, selected by the `latest` npm tag (still an experimental alpha). See [npm installation](QUICKSTART.md#install-the-alpha-from-npm) or use source/built archives; release preparation is described in [publishing](release/docs/publishing.md).
 
-## New in alpha.3
+## New in alpha.4
+
+Opt-in Evidence Graph and Scoped Resolver v5 add source provenance, binding/type-only/member guards and overload declarations. Semantic Provider API v0 adds a disabled-by-default, manually invoked registry with a Native observer. External engines remain future connectors; observations cannot modify Native/Evidence Graph, verified state or recovery. [Release notes](docs/alpha4-release.md), [setup and connector guide](docs/semantic-providers.md), [русская инструкция](docs/semantic-providers.ru.md).
+
+The latest spent graph regression has 23/23 targets, 108/108 entities, 0 unsafe and 33/33 freshness. Original FAIL results remain available; this is not new unseen confirmation or coding advantage. [Public graph checks](docs/graph-public-reproduction.md).
+
+## Earlier alpha.3 work
 
 Independent CWS recommendation modes `off / observe / assist`; state projection remains available with `off`. Adaptive recovery prioritizes mandatory requirements and Task State. See [configuration](docs/cws-policy.md), [changelog](CHANGELOG.md) and [two real AB/BA pairs](evaluation/reports/cws-recommendation-execution.md): both arms fully accepted 1/2 tasks, with lower observed costs without the current recommendation. This single-model diagnostic does not establish general savings or loop prevention.
 
@@ -61,10 +67,31 @@ Core packages: `@sanmen87/core`, `@sanmen87/pi-extension`, `@sanmen87/mcp`. The 
 
 Alpha.2 reliability work separates [process/output evidence and trusted verification](docs/shell-evidence-validation.md), audits each observed recovery packet, and preserves unknown/stale states. The [Pi 1.5 candidate A-to-B diagnostic](docs/pi15-candidate-smoke-results.md) produced independently accepted code but ended at its watchdog; [compaction and agent completion](docs/pi15-resume-smokes-results.md) are separate checks. See the recorded limits before treating the result as a completed workflow or a token-savings claim.
 
+## Semantic Provider SDK
+
+```js
+import { ContextEngine } from "@sanmen87/core";
+const engine = await ContextEngine.open(".", {
+  config: {
+    retrieval: { backend: "hybrid-native" },
+    hybrid: { symbolResolution: "scoped", enableVector: false },
+    semantic: { enabled: true, providers: ["native"] }
+  }
+});
+try {
+  await engine.reindex();
+  console.log(await engine.observeSemantics());
+} finally { engine.close(); }
+```
+
+Register custom trusted implementations through semanticProviders in the SDK; select IDs in semantic.providers. JSON cannot load modules or launch commands. No automatic Pi/MCP semantic tool/hook is added. [Write a connector](docs/semantic-providers.md).
+
 ## Evaluation results
 
 [Public evaluations](evaluation/README.md) include methodology, negative and interrupted results, machine-readable summaries, 64 extracted provider-usage receipts, and the authored synthetic fixture with captured source evidence for 12 MCP trials. Historical scores and post-hoc classifications are preserved.
 
 Run `npm run test:evaluation` for an **offline** audit of published hashes, arithmetic and the original MCP scoring/source ranges. It makes no model requests. Native CRM grading is not fully reproducible from this bundle: raw private archives and hidden acceptance code are withheld. The evaluation index explains these limits; general coding advantage and token savings remain unproven.
+
+Run `npm run test:graph` to audit eight historical reports against immutable hashes, frozen source/gold and target arithmetic. [Reproduction boundaries](docs/graph-public-reproduction.md).
 
 [Architecture](release/docs/architecture.md) · [Limitations](release/docs/limitations.md) · [Changelog](CHANGELOG.md) · [Apache-2.0](LICENSE) · [Third-party notices](THIRD_PARTY_NOTICES.md)

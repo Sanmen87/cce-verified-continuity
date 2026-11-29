@@ -1,0 +1,153 @@
+{
+  "schemaVersion": 2,
+  "projectId": "ts-shadow",
+  "stageId": "s0",
+  "split": "heldout",
+  "language": "typescript",
+  "entities": [
+    {
+      "id": "scopes.ts::route@1",
+      "path": "scopes.ts",
+      "name": "route",
+      "kind": "function",
+      "definitionLine": 1,
+      "endLine": 1,
+      "evidenceStartLine": 1,
+      "role": "implementation"
+    },
+    {
+      "id": "scopes.ts::outer@2",
+      "path": "scopes.ts",
+      "name": "outer",
+      "kind": "function",
+      "definitionLine": 2,
+      "endLine": 5,
+      "evidenceStartLine": 2,
+      "role": "implementation"
+    },
+    {
+      "id": "scopes.ts::outer.route@3",
+      "path": "scopes.ts",
+      "name": "outer.route",
+      "kind": "function",
+      "definitionLine": 3,
+      "endLine": 3,
+      "evidenceStartLine": 3,
+      "role": "implementation"
+    },
+    {
+      "id": "scopes.ts::parameter@6",
+      "path": "scopes.ts",
+      "name": "parameter",
+      "kind": "function",
+      "definitionLine": 6,
+      "endLine": 8,
+      "evidenceStartLine": 6,
+      "role": "implementation"
+    },
+    {
+      "id": "scopes.ts::recurse@9",
+      "path": "scopes.ts",
+      "name": "recurse",
+      "kind": "function",
+      "definitionLine": 9,
+      "endLine": 11,
+      "evidenceStartLine": 9,
+      "role": "implementation"
+    },
+    {
+      "id": "scopes.ts::recursion@12",
+      "path": "scopes.ts",
+      "name": "recursion",
+      "kind": "function",
+      "definitionLine": 12,
+      "endLine": 14,
+      "evidenceStartLine": 12,
+      "role": "implementation"
+    },
+    {
+      "id": "scopes.ts::rebind@15",
+      "path": "scopes.ts",
+      "name": "rebind",
+      "kind": "function",
+      "definitionLine": 15,
+      "endLine": 18,
+      "evidenceStartLine": 15,
+      "role": "implementation"
+    },
+    {
+      "id": "scopes.ts::ordinary@19",
+      "path": "scopes.ts",
+      "name": "ordinary",
+      "kind": "function",
+      "definitionLine": 19,
+      "endLine": 19,
+      "evidenceStartLine": 19,
+      "role": "implementation"
+    }
+  ],
+  "calls": [
+    {
+      "id": "scopes.ts::outer@2::route",
+      "caller": "scopes.ts::outer@2",
+      "expression": "route",
+      "occurrences": 1,
+      "target": "scopes.ts::outer.route@3",
+      "basis": "unique-static",
+      "rationale": "Nearest nested function binding.",
+      "category": "shadowing"
+    },
+    {
+      "id": "scopes.ts::parameter@6::route",
+      "caller": "scopes.ts::parameter@6",
+      "expression": "route",
+      "occurrences": 1,
+      "target": null,
+      "basis": "unknown",
+      "rationale": "Parameter shadows module function.",
+      "category": "shadowing"
+    },
+    {
+      "id": "scopes.ts::recurse@9::recurse",
+      "caller": "scopes.ts::recurse@9",
+      "expression": "recurse",
+      "occurrences": 1,
+      "target": null,
+      "basis": "unknown",
+      "rationale": "A parameter with the function name is a callable parameter, not self recursion.",
+      "category": "shadowing"
+    },
+    {
+      "id": "scopes.ts::recursion@12::recursion",
+      "caller": "scopes.ts::recursion@12",
+      "expression": "recursion",
+      "occurrences": 1,
+      "target": "scopes.ts::recursion@12",
+      "basis": "unique-static",
+      "rationale": "Unshadowed recursive declaration.",
+      "category": "shadowing"
+    },
+    {
+      "id": "scopes.ts::rebind@15::route",
+      "caller": "scopes.ts::rebind@15",
+      "expression": "route",
+      "occurrences": 1,
+      "target": null,
+      "basis": "unknown",
+      "rationale": "Local binding initialized by unknown callback.",
+      "category": "dynamic-calls"
+    },
+    {
+      "id": "scopes.ts::ordinary@19::route",
+      "caller": "scopes.ts::ordinary@19",
+      "expression": "route",
+      "occurrences": 1,
+      "target": "scopes.ts::route@1",
+      "basis": "unique-static",
+      "rationale": "Unshadowed module function.",
+      "category": "shadowing"
+    }
+  ],
+  "imports": [],
+  "inheritance": []
+}

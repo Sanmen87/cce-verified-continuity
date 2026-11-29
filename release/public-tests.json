@@ -35,5 +35,11 @@
   "v06-pi.test.ts",
   "v06-service.test.ts",
   "working-verification.test.ts",
-  "current-work-policy.test.ts"
+  "current-work-policy.test.ts",
+  "evidence-graph.test.ts",
+  "scoped-resolver-safety.test.ts",
+  "scoped-inheritance.test.ts",
+  "scoped-binding-v4.test.ts",
+  "scoped-semantic-facts.test.ts",
+  "semantic-providers.test.ts"
 ]

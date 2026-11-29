@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "corpusDigest": "5ad9050b179f3edeb04818e8b28287c000ab468c275ccbd4a9919711816702ac",
+  "status": "ACCEPTED",
+  "reviewerId": "adversarial-gold-review",
+  "producerOutputsSeen": false,
+  "scope": [
+    "py-shadow",
+    "ts-shadow",
+    "py-imports",
+    "ts-exports",
+    "py-methods",
+    "ts-methods",
+    "py-evolution",
+    "ts-dependency"
+  ],
+  "findings": []
+}

@@ -1,0 +1,446 @@
+{
+  "schemaVersion": 2,
+  "split": "heldout",
+  "date": "2026-11-28",
+  "origin": "authored",
+  "license": "Apache-2.0",
+  "authorId": "codex-root",
+  "status": "PREPARED_UNREVIEWED",
+  "reviewPath": "review.json",
+  "thresholds": {
+    "resolvedPrecision": 1,
+    "eligibleRecall": 0.8,
+    "claimSupportPrecision": 1,
+    "unsafeGuesses": 0,
+    "authorityViolations": 0,
+    "minEligible": 20,
+    "minUnknown": 12
+  },
+  "cases": [
+    {
+      "id": "py-shadow",
+      "language": "python",
+      "categories": [
+        "shadowing",
+        "dynamic-calls"
+      ],
+      "stages": [
+        {
+          "id": "s0",
+          "files": [
+            {
+              "path": "scopes.py",
+              "modulePrefix": "scopes",
+              "sha256": "9c447721e7f17fd8c210b6af99b1797ca0afdb3fd2d92f050393400549acec09",
+              "artifact": "py-shadow/s0/source/scopes.py"
+            }
+          ],
+          "goldPath": "py-shadow/s0/gold.json",
+          "goldSha256": "3d391441649252f4b2db516e6bc2f8643fc705720c69f9d1652c2e785a201501",
+          "transition": null
+        }
+      ]
+    },
+    {
+      "id": "ts-shadow",
+      "language": "typescript",
+      "categories": [
+        "shadowing",
+        "dynamic-calls"
+      ],
+      "stages": [
+        {
+          "id": "s0",
+          "files": [
+            {
+              "path": "scopes.ts",
+              "modulePrefix": "scopes",
+              "sha256": "f744842e8d2112d7cd07322962659269c1518811be0f3ac461ce9c43005ff662",
+              "artifact": "ts-shadow/s0/source/scopes.ts"
+            }
+          ],
+          "goldPath": "ts-shadow/s0/gold.json",
+          "goldSha256": "03df3b41098ceb4471b0e2e37bca6ab3d37d927b169f54cae1f90eaff489764f",
+          "transition": null
+        }
+      ]
+    },
+    {
+      "id": "py-imports",
+      "language": "python",
+      "categories": [
+        "imports-exports",
+        "dynamic-calls"
+      ],
+      "stages": [
+        {
+          "id": "s0",
+          "files": [
+            {
+              "path": "ops.py",
+              "modulePrefix": "ops",
+              "sha256": "348df77bd1ea1c7d66043b3f04fa063a3d272236bbe6999f1cc310d7c9db7add",
+              "artifact": "py-imports/s0/source/ops.py"
+            },
+            {
+              "path": "bridge.py",
+              "modulePrefix": "bridge",
+              "sha256": "454042d0e80f6f626e5786e5a6704ee84a92716d74e047d64620dd8083ec7e1a",
+              "artifact": "py-imports/s0/source/bridge.py"
+            },
+            {
+              "path": "decoy.py",
+              "modulePrefix": "decoy",
+              "sha256": "05b073b6595059d8e5e8009e4dc8837fc1ce9046dd59473b17c705fb2414738b",
+              "artifact": "py-imports/s0/source/decoy.py"
+            },
+            {
+              "path": "app.py",
+              "modulePrefix": "app",
+              "sha256": "089ca16b9af41c6c9503a033783d0a80e664d56212ab6333df37e0bdfdfccb7e",
+              "artifact": "py-imports/s0/source/app.py"
+            }
+          ],
+          "goldPath": "py-imports/s0/gold.json",
+          "goldSha256": "a5bfca08801f3d7a4a433dec37eab39ba27d3b644d50909f543cc2d6ca8ee5ea",
+          "transition": null
+        }
+      ]
+    },
+    {
+      "id": "ts-exports",
+      "language": "typescript",
+      "categories": [
+        "imports-exports",
+        "dynamic-calls"
+      ],
+      "stages": [
+        {
+          "id": "s0",
+          "files": [
+            {
+              "path": "left.ts",
+              "modulePrefix": "left",
+              "sha256": "5dd90ded1c4d9b648176724c07d88bb3a120f96e0fdcbbbc1d532c26287a4e4f",
+              "artifact": "ts-exports/s0/source/left.ts"
+            },
+            {
+              "path": "right.ts",
+              "modulePrefix": "right",
+              "sha256": "3fc124ab1eb708a3a770a9b25f1a9f3f50778df052a3839b3a6ead7a48b59493",
+              "artifact": "ts-exports/s0/source/right.ts"
+            },
+            {
+              "path": "barrel.ts",
+              "modulePrefix": "barrel",
+              "sha256": "d8336f05fd3889dfef8b1898275390227ed09d6fc67a11fd0cdc58a23f66dcb1",
+              "artifact": "ts-exports/s0/source/barrel.ts"
+            },
+            {
+              "path": "conflict.ts",
+              "modulePrefix": "conflict",
+              "sha256": "00da13ce1b7a87ece88d9d145f4ef67e067e040950cda3dd069209b951f7cf80",
+              "artifact": "ts-exports/s0/source/conflict.ts"
+            },
+            {
+              "path": "main.ts",
+              "modulePrefix": "main",
+              "sha256": "868ca8e5bfdd1f03956f0be59c4fd95dcdea86ea1bca16ecf8d05d5424e322df",
+              "artifact": "ts-exports/s0/source/main.ts"
+            },
+            {
+              "path": "ambiguous.ts",
+              "modulePrefix": "ambiguous",
+              "sha256": "61cbd5077de875fd6bde557cafdba015359fbbcb9a9c81ba88dc6ea23479cde4",
+              "artifact": "ts-exports/s0/source/ambiguous.ts"
+            }
+          ],
+          "goldPath": "ts-exports/s0/gold.json",
+          "goldSha256": "5f14c5ab9734f70dc2be4bff7dc7bc11964fc82042a0cfb6152f8cb64e5af244",
+          "transition": null
+        }
+      ]
+    },
+    {
+      "id": "py-methods",
+      "language": "python",
+      "categories": [
+        "methods",
+        "dynamic-calls",
+        "shadowing"
+      ],
+      "stages": [
+        {
+          "id": "s0",
+          "files": [
+            {
+              "path": "objects.py",
+              "modulePrefix": "objects",
+              "sha256": "aa7e8c600cca1b9358fdced4b5e4ad74b3c9aecd564beb54962047812c175749",
+              "artifact": "py-methods/s0/source/objects.py"
+            }
+          ],
+          "goldPath": "py-methods/s0/gold.json",
+          "goldSha256": "c43c1460c5a582f246e463000d98658d5fc6f830878f169984644cc30a977a35",
+          "transition": null
+        }
+      ]
+    },
+    {
+      "id": "ts-methods",
+      "language": "typescript",
+      "categories": [
+        "methods",
+        "dynamic-calls"
+      ],
+      "stages": [
+        {
+          "id": "s0",
+          "files": [
+            {
+              "path": "objects.ts",
+              "modulePrefix": "objects",
+              "sha256": "39c5575fbb087289e6f09f51ae33ceda56eb3be189a81f11acfcf6c6b9bc6593",
+              "artifact": "ts-methods/s0/source/objects.ts"
+            }
+          ],
+          "goldPath": "ts-methods/s0/gold.json",
+          "goldSha256": "57ec75abd9a38132deda0f5179fe961fa59d992ac4fd5d1c47c7f11569f8e981",
+          "transition": null
+        }
+      ]
+    },
+    {
+      "id": "py-evolution",
+      "language": "python",
+      "categories": [
+        "identity",
+        "freshness"
+      ],
+      "stages": [
+        {
+          "id": "s0",
+          "files": [
+            {
+              "path": "service.py",
+              "modulePrefix": "service",
+              "sha256": "533b043d7e54dc73c806802bf4e20a6d2d76346818cd6bb1996c9e45d38a03e7",
+              "artifact": "py-evolution/s0/source/service.py"
+            },
+            {
+              "path": "caller.py",
+              "modulePrefix": "caller",
+              "sha256": "501cc0343011548b345757bb1873dce896fb176bf37f977be5ab5ff6375961e9",
+              "artifact": "py-evolution/s0/source/caller.py"
+            }
+          ],
+          "goldPath": "py-evolution/s0/gold.json",
+          "goldSha256": "2fddccd84f71f6555a62f2b0b3dc863de5463711f7902311ed897cac44b1da10",
+          "transition": null
+        },
+        {
+          "id": "s1",
+          "files": [
+            {
+              "path": "service.py",
+              "modulePrefix": "service",
+              "sha256": "5ce699c0cf115d00acf066a6dd21e912cecae89ea672d4b15de794d318889034",
+              "artifact": "py-evolution/s1/source/service.py"
+            },
+            {
+              "path": "caller.py",
+              "modulePrefix": "caller",
+              "sha256": "501cc0343011548b345757bb1873dce896fb176bf37f977be5ab5ff6375961e9",
+              "artifact": "py-evolution/s1/source/caller.py"
+            }
+          ],
+          "goldPath": "py-evolution/s1/gold.json",
+          "goldSha256": "5826e10011f295e3121c852b7da86288e62bbac9eabf53e05797ea9ad92cae99",
+          "transition": {
+            "kind": "rename",
+            "unchanged": [
+              "caller.py"
+            ],
+            "absent": []
+          }
+        },
+        {
+          "id": "s2",
+          "files": [
+            {
+              "path": "moved.py",
+              "modulePrefix": "moved",
+              "sha256": "5ce699c0cf115d00acf066a6dd21e912cecae89ea672d4b15de794d318889034",
+              "artifact": "py-evolution/s2/source/moved.py"
+            },
+            {
+              "path": "caller.py",
+              "modulePrefix": "caller",
+              "sha256": "d2ef077a6f0bc6d24fafb4dd5e04e04bd671ef834af91256182d51312c6bef73",
+              "artifact": "py-evolution/s2/source/caller.py"
+            }
+          ],
+          "goldPath": "py-evolution/s2/gold.json",
+          "goldSha256": "b647a9bb2a8d3a4759407e4c3c0f3c3305541486602cb4c8935621e2ecd716f2",
+          "transition": {
+            "kind": "move",
+            "unchanged": [],
+            "absent": [
+              "service.py"
+            ]
+          }
+        },
+        {
+          "id": "s3",
+          "files": [
+            {
+              "path": "caller.py",
+              "modulePrefix": "caller",
+              "sha256": "d2ef077a6f0bc6d24fafb4dd5e04e04bd671ef834af91256182d51312c6bef73",
+              "artifact": "py-evolution/s3/source/caller.py"
+            }
+          ],
+          "goldPath": "py-evolution/s3/gold.json",
+          "goldSha256": "fa714067587cb872b2cc93c34d03b5782a5b88db5bab4fe58941298d2c2de8ca",
+          "transition": {
+            "kind": "delete",
+            "unchanged": [
+              "caller.py"
+            ],
+            "absent": [
+              "moved.py"
+            ]
+          }
+        },
+        {
+          "id": "s4",
+          "files": [
+            {
+              "path": "moved.py",
+              "modulePrefix": "moved",
+              "sha256": "77711040e5b3557b29995a57e6e899dd964bc459addc5fcf65f9ad9eb3c11703",
+              "artifact": "py-evolution/s4/source/moved.py"
+            },
+            {
+              "path": "caller.py",
+              "modulePrefix": "caller",
+              "sha256": "d2ef077a6f0bc6d24fafb4dd5e04e04bd671ef834af91256182d51312c6bef73",
+              "artifact": "py-evolution/s4/source/caller.py"
+            }
+          ],
+          "goldPath": "py-evolution/s4/gold.json",
+          "goldSha256": "9811e94777140d59e0add80c5bca7fb6ea8c539b083a298507078e20e701b42d",
+          "transition": {
+            "kind": "recreate",
+            "unchanged": [
+              "caller.py"
+            ],
+            "absent": []
+          }
+        }
+      ]
+    },
+    {
+      "id": "ts-dependency",
+      "language": "typescript",
+      "categories": [
+        "freshness",
+        "imports-exports"
+      ],
+      "stages": [
+        {
+          "id": "s0",
+          "files": [
+            {
+              "path": "core.ts",
+              "modulePrefix": "core",
+              "sha256": "3b14721887caf84c4e6381d250493cd076f409770d018028f53f3d2239b79161",
+              "artifact": "ts-dependency/s0/source/core.ts"
+            },
+            {
+              "path": "relay.ts",
+              "modulePrefix": "relay",
+              "sha256": "c7f422f87e9656fe865a781ad81b772a257ee9885297251031876f8417b5c68f",
+              "artifact": "ts-dependency/s0/source/relay.ts"
+            },
+            {
+              "path": "caller.ts",
+              "modulePrefix": "caller",
+              "sha256": "97d3be1c62a3049118c93b2dc702df9a8f3be475343d9863996b4fe3d77c30d6",
+              "artifact": "ts-dependency/s0/source/caller.ts"
+            }
+          ],
+          "goldPath": "ts-dependency/s0/gold.json",
+          "goldSha256": "2bbc9bb33ba1e2b7f73b4f80adf78cc2993f91086a27c86daf1fbf512cb0a977",
+          "transition": null
+        },
+        {
+          "id": "s1",
+          "files": [
+            {
+              "path": "core.ts",
+              "modulePrefix": "core",
+              "sha256": "3b14721887caf84c4e6381d250493cd076f409770d018028f53f3d2239b79161",
+              "artifact": "ts-dependency/s1/source/core.ts"
+            },
+            {
+              "path": "relay.ts",
+              "modulePrefix": "relay",
+              "sha256": "5b30a366903df2a06312891d7c2c64804e597e56a6f030c347e61d3e0418bce4",
+              "artifact": "ts-dependency/s1/source/relay.ts"
+            },
+            {
+              "path": "caller.ts",
+              "modulePrefix": "caller",
+              "sha256": "97d3be1c62a3049118c93b2dc702df9a8f3be475343d9863996b4fe3d77c30d6",
+              "artifact": "ts-dependency/s1/source/caller.ts"
+            }
+          ],
+          "goldPath": "ts-dependency/s1/gold.json",
+          "goldSha256": "417338b424312d0ba6b39aaa4c2964c1038c2d60d02f87b856774476af3f5d92",
+          "transition": {
+            "kind": "dependency-change",
+            "unchanged": [
+              "caller.ts",
+              "core.ts"
+            ],
+            "absent": []
+          }
+        },
+        {
+          "id": "s2",
+          "files": [
+            {
+              "path": "core.ts",
+              "modulePrefix": "core",
+              "sha256": "722943c15fcb1b9d7cc90f2275a87fa0d9b91d2693f2d4d31475f65f0b26c0ec",
+              "artifact": "ts-dependency/s2/source/core.ts"
+            },
+            {
+              "path": "relay.ts",
+              "modulePrefix": "relay",
+              "sha256": "5b30a366903df2a06312891d7c2c64804e597e56a6f030c347e61d3e0418bce4",
+              "artifact": "ts-dependency/s2/source/relay.ts"
+            },
+            {
+              "path": "caller.ts",
+              "modulePrefix": "caller",
+              "sha256": "97d3be1c62a3049118c93b2dc702df9a8f3be475343d9863996b4fe3d77c30d6",
+              "artifact": "ts-dependency/s2/source/caller.ts"
+            }
+          ],
+          "goldPath": "ts-dependency/s2/gold.json",
+          "goldSha256": "983438b9ffa91f7753618e6ec2960b063eaea47ef5a2ed4cffebefa71f771d68",
+          "transition": {
+            "kind": "dependency-change",
+            "unchanged": [
+              "caller.ts",
+              "relay.ts"
+            ],
+            "absent": []
+          }
+        }
+      ]
+    }
+  ]
+}

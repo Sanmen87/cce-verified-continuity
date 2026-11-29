@@ -3,8 +3,15 @@ export interface ExpressionFact {
   kind: string; text: string; value?: string; callee?: string;
   arguments?: ExpressionFact[]; keywords?: Record<string, ExpressionFact>; elements?: ExpressionFact[];
 }
-export interface ImportFact { module: string; name: string | null; alias: string | null; relative: number }
+export interface ImportFact { module: string; name: string | null; alias: string | null; relative: number; typeOnly?: boolean }
 export interface CallFact { callee: string; arguments: ExpressionFact[]; keywords: Record<string, ExpressionFact> }
+/** Parser facts about a declaration, not proof of runtime dispatch or correctness. */
+export interface CallableDeclarationFact {
+  kind: 'FUNCTION' | 'INSTANCE_METHOD' | 'STATIC_METHOD' | 'CLASS_METHOD' | 'GETTER' | 'SETTER' | 'CONSTRUCTOR' | 'UNKNOWN';
+  role: 'IMPLEMENTATION' | 'DECLARATION_ONLY';
+  visibility: 'PUBLIC' | 'PROTECTED' | 'PRIVATE' | 'UNSPECIFIED';
+  overloadSignature: boolean;
+}
 export interface SyntaxFacts {
   bases: string[]; decorators: string[]; imports: ImportFact[]; calls: CallFact[];
   references: string[]; assignment: { target: string; value: ExpressionFact } | null;
@@ -15,6 +22,7 @@ export interface CodeChunk {
   fileHash: string; chunkHash: string; signature: string; docstring: string;
   text: string; parserVersion: string; algorithmVersion: string; retrievable: boolean;
   syntax: SyntaxFacts; metadata: Record<string, unknown>;
+  callable?: CallableDeclarationFact;
   baseMetadata?: Record<string, unknown>;
 }
 export interface ParsedFile { path: string; language: string; fileHash: string; chunks: CodeChunk[]; diagnostics: string[] }

@@ -1,0 +1,9 @@
+# Initial dev scoring attempt — INVALID_SCORING
+
+28 November 2026. Frozen commit `5aea184`, four completed Native/Graph observations. [Original machine report](dev-initial-invalid-results.json) is retained byte-for-byte, including its original COMPLETED execution status. **Its binding/claim coverage scores are invalid and superseded as evaluator results.** Native entity/relation outputs themselves completed without producer errors.
+
+The first evaluator required `AST chunk.text === full source lines`. Tree-sitter node text starts/ends at columns within those lines: eight nested/method declarations omit leading indentation, Child.run also affects its call and static relation, and Runner.execute excludes the signature semicolon. Ten scored rows were falsely rejected by binding validation. Independent gold semantic labels, definitions and source line ranges were correct and unchanged.
+
+Correction is limited to the evaluator: exact AST text must occur inside the declared span, starting on its first line and ending on its last. Prefix/suffix characters on those boundary lines are outside the AST node. No trimming inside the AST text, no altered hashes, no wider line ranges, no Native/parser/resolver/gold changes. Regression includes nested indentation, TypeScript signature punctuation, changed code and over-wide line spans. This is a line-granular binding test, not a character-range audit.
+
+All original `.bench` observations, result/execution/freeze hashes are retained. The corrected evaluator is committed/frozen before a fresh four-project run. This attempt is not counted as a quality failure or silently replaced by a successful rerun; it is an explicit harness error discovered by comparing failed binding rows with actual source and AST text. Held-out remains NOT PREPARED/NOT RUN.

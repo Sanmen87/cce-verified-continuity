@@ -1,0 +1,2256 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-11-28",
+  "status": "COMPLETED",
+  "evaluationKind": "dev",
+  "heldout": "NOT_PREPARED",
+  "fallback": "NOT_IMPLEMENTED",
+  "modelRequests": 0,
+  "commit": "5aea184f507dc913cd7d7b059dec020fc623f95e",
+  "environment": {
+    "node": "v26.13.0",
+    "platform": "win32",
+    "osRelease": "10.0.26300",
+    "dependencies": {
+      "@earendil-works/pi-coding-agent": "1.5.0",
+      "@types/node": "22.19.19",
+      "typebox": "1.3.27",
+      "typescript": "5.9.3"
+    }
+  },
+  "inputHashes": {
+    "evaluation/graph-quality/.gitattributes": "975612980e0a0003f4e883c4fce8704800531ed62aa4ef5e8ef7b7e4d4020099",
+    "evaluation/graph-quality/README.md": "21214d8b216f83b196079f259cc76ccd8b0669d301061adc73c77e812ada648f",
+    "evaluation/graph-quality/coverage-matrix.md": "10e62ab5f7c99868bf2978fc65f0b93867cc41f144f5e82ec881a4cf403acadb",
+    "evaluation/graph-quality/dev/py-dynamic/dispatch.py": "7329b9e09861b9f940e46f92e546928ee91d4af8ac6152c1f6ee1948dabbef14",
+    "evaluation/graph-quality/dev/py-dynamic/gold.json": "17bfc72b60fc68f478f23af632fb86a76e1789193ddca2d41f55902e5d514adf",
+    "evaluation/graph-quality/dev/py-static/app.py": "d0f0527f5158d37a86f06c038ca4c3b32b387194aa8be8f1ca220c89b114140a",
+    "evaluation/graph-quality/dev/py-static/gold.json": "fc5c19905e8e8f8a2136cefa8b5a430c852bdc9da2ced81c198b5141b19560d3",
+    "evaluation/graph-quality/dev/py-static/maths.py": "c85ad8f8b70ca052fceb2045271f5831934a1bbb4afba313b7b8649f37fa13c1",
+    "evaluation/graph-quality/dev/ts-methods/gold.json": "8c9666433dec91ff3c4010838ea595a884904b2e6edef134b6599e05542fe630",
+    "evaluation/graph-quality/dev/ts-methods/objects.ts": "e7a8e324628e01232442442aff211faf8002f5673caa5b0fe1864d2e11b34a65",
+    "evaluation/graph-quality/dev/ts-static/barrel.ts": "3a1a61c1ac639d9647a11333bf475b3107ef68f2053d7022119d40be8ada6eb9",
+    "evaluation/graph-quality/dev/ts-static/gold.json": "def7a80d07413fc1089a17c4fc3d92e08be1a9bfc553ba2078e90f07f132ca31",
+    "evaluation/graph-quality/dev/ts-static/lib.ts": "3d717043e22c841f3340f4c27302772ed9edd102d4eeee011a027f3f6e674ea1",
+    "evaluation/graph-quality/dev/ts-static/main.ts": "ec9899b364be1296d5c6ae184b808798b4d184b2bda60d1a9da3cf626da7162c",
+    "evaluation/graph-quality/gold.schema.json": "f5d1b5f47b128b7a96310f3746f42f65e0e4b24230f76314a5d6620bb43fc79d",
+    "evaluation/graph-quality/manifest.json": "1b29a7b0b195e723512e23076667de78f40db5fa4e43364c4162bc31bc67e59e",
+    "evaluation/graph-quality/protocol.md": "6d47d932565607accac2300befd02509002506a8fe6f05e8de7561cf21477abf",
+    "package-lock.json": "6b602114fd1ceaac5c11074f07277a12a7e632cb90e02e9c195934cd4b5871c0",
+    "package.json": "3b1a0ccab47c34f7d18f5215ae8d19c16cd7d56a70cbdab7ca7b1a3bb8c08b01",
+    "packages/core/assets/grammars/javascript.LICENSE": "2e0110e07abef7c2548b26ec9d6969775617ca539a0dc8dbeeb14d6452c711d1",
+    "packages/core/assets/grammars/manifest.json": "28e33094a3d6d70cf19c8ec16ff6150a4047ce0a328b75d2922a644814846bd5",
+    "packages/core/assets/grammars/python.LICENSE": "d724405ce238a22c0d35769c5a36b386ad5958192efe8bbb304fb2896254575f",
+    "packages/core/assets/grammars/sqlite-vec.LICENSE": "6ce72bbe12d975bd5286e5ab0a064c069693300c47bccbc57bec18485f1621ea",
+    "packages/core/assets/grammars/tree-sitter-javascript.wasm": "5fb488d0cabb4775a594bab85682de5ad6ce83c0d6ac997a9f82dd084d571240",
+    "packages/core/assets/grammars/tree-sitter-python.wasm": "16108b50df4ee9a30168794252ab55e7c93bfc5765d7fa0aa3e335752c515f47",
+    "packages/core/assets/grammars/tree-sitter-tsx.wasm": "79e5da75ea62855a0cd67177685f0164eac87d5f630b3cbe1e0a099751ad30f8",
+    "packages/core/assets/grammars/tree-sitter-typescript.wasm": "778025db5a8be0e70f8ccc3671e486dfeddd048c25d9e8a70c26de2e1bf6f97d",
+    "packages/core/assets/grammars/typescript.LICENSE": "49bf33cf78ef5897e4e161ce1517df7de1ae5042a65b6bcfd44401e0fc606559",
+    "packages/core/package.json": "1c29a4f67008607b437e4b6dc8b24bd1f3f1c985f638cccb7ccd00218cfda0f6",
+    "packages/core/src/checkpoint-path.ts": "eb4f2d8fd24d30ffd449fd7ad5aaf36dcd636f07f2a88517e18b85a6d72d0cd0",
+    "packages/core/src/checkpoints.ts": "f1cf6b2b115c17275f9e1646f3f86430da821900033b17a93b2f6b8c8bfb6c4c",
+    "packages/core/src/cli.ts": "26c26b1cea941a7231e032050033c86ccfbc820f4e2af17db5ab914c7e3bfb29",
+    "packages/core/src/config.ts": "6d70426d2ad4a5c454f8c8418fc8e6bb10e0b02f6eea44f6404451780075eeef",
+    "packages/core/src/context.ts": "7f35e1a604f7e2e287a74413d1abeee0858149d37c80e1f61122e6881cbf012a",
+    "packages/core/src/evidence/builder.ts": "52ea794f0e26165664224a5e3622771d7c730505b2d0b8f0604ff0df743b7852",
+    "packages/core/src/evidence/canonical.ts": "01e391945a6892982c5e64bb4315b44aa3fa4e5a4de68738584a8dfcb4bd26ad",
+    "packages/core/src/evidence/contracts.ts": "44a2ef7d05378a86b360c9be5a3a0e968c818cbdc75ddd064ffa2ea33020f134",
+    "packages/core/src/evidence/index.ts": "28c90a7c4d4394bc51b244196324add5aff686aadbce532167ac5ca7f2b68001",
+    "packages/core/src/git.ts": "6b0b09bd4f40bcf5b403350840b7733137fbaadc8fb781dfb6a161bc01a28c68",
+    "packages/core/src/index.ts": "e250e50d85138f24d96d88514cac838b3c452f3612d85351b5b67288550d6e96",
+    "packages/core/src/lifecycle/compaction-plan.ts": "15645a1722517a721fa820595cb36a773ad497ca86e79cd94596dce7d53cb458",
+    "packages/core/src/lifecycle/compiler.ts": "5961a8bf96e7fb7c16413e7dc0f48d795d77ad25bce496fc95a6b2d3822a0b39",
+    "packages/core/src/lifecycle/continuation.ts": "add5ddfb9775b1ea2f41fc2532ee5d15c9804b8c5875deb295cdb26bdd7737e7",
+    "packages/core/src/lifecycle/continuity-frame.ts": "cf0847ddad28e94b62e265d00e8d20795041e7f529fcf451a423f878bfe6a5e6",
+    "packages/core/src/lifecycle/contracts.ts": "dfb9758c3590cf251990446e70bb066fc660035b5562ddf5ec9306ed17af7215",
+    "packages/core/src/lifecycle/current-work.ts": "129e4340369e04cc67ccbf1d75116d215f3e6f858c0277ff239f69c523058c2f",
+    "packages/core/src/lifecycle/ledger.ts": "2bdcc6814b66531afaca541ae97293382f31c24d680a465bd5f44f0e8baa4d2a",
+    "packages/core/src/lifecycle/local-compressor.ts": "b8b537fc7f38f44cfdc289ac02fad576e76c9fa768f072a4b758571e129bdf5a",
+    "packages/core/src/lifecycle/mandatory-state.ts": "c501236d9a6d6604b9719d862ee30e918b789b33532d52293b562aec35de33db",
+    "packages/core/src/lifecycle/mini.ts": "a42f4caccaf0d14e4f4d21a7737b2062e5b9515e0df7418b652b3409455953ae",
+    "packages/core/src/lifecycle/projection.ts": "2d62dc47c3d2f7e80af959274c38b8fc741d1d93f90aac80ac44635b63f0c2d1",
+    "packages/core/src/lifecycle/recovery-integrity.ts": "a0525e1cdf523dc1ce308e056789fc556d999a1bedc86329984de0ead44175ca",
+    "packages/core/src/lifecycle/recovery.ts": "31466b53904214fc089cd2ae6537a5952723fb749f107bd309b8940197ad1b34",
+    "packages/core/src/lifecycle/repeated-action.ts": "fab737bb95858a9b3e033d85e3d1b707546ac983746547456a184252be1cbce3",
+    "packages/core/src/lifecycle/schema-evidence.ts": "89d27fe13063b5541746f7125c90648602dc684933e2d754021e95092f744f6c",
+    "packages/core/src/lifecycle/service.ts": "f24c47e15802417f86b592a22396e117bd1dfbb4e73ea4cda3c6e57dce7b38cf",
+    "packages/core/src/lifecycle/task-contract.ts": "16585f8fd021fa6db411a2be6562350f467d047aa9539f72ada3e51b33266077",
+    "packages/core/src/lifecycle/task-state.ts": "56af52095e19a262c59a3978e54f57c5e1accfd31c7063a58a1dab41ea0cd343",
+    "packages/core/src/native/compression.ts": "61aceacec52cf5b772f3d367a90352c4a5a7c977e75d8514a016027edf78c9ec",
+    "packages/core/src/native/contracts.ts": "c7908913ceb31b965c10f5ef1940e2326b625d1e9fde62b0a57dc2f27e81b709",
+    "packages/core/src/native/defaults.ts": "fe2da4e6de36409e8f99a325a9deea9b4c115bd1bd221a9163b53b4fde314c08",
+    "packages/core/src/native/embeddings.ts": "13d7d132462e49ada79cc4721b4832b95712167a768bcb2840b3e4152f222633",
+    "packages/core/src/native/frameworks/django.ts": "8013f6607620914e768c3e58191fd8c376784601ab57b39caaa8176de2e94bce",
+    "packages/core/src/native/graph-contracts.ts": "62f707511e32923235415b6d37828ee600d43cbb79a60a8a51f4ab73bf1ebd0d",
+    "packages/core/src/native/graph-query.ts": "4935f0cc03b981425013812b37553be0a52bbb4ac6e286b46e7e07642ba4ba99",
+    "packages/core/src/native/graph.ts": "a96cdfd3e00fded22b0f36652a4f7b5b70b4bda675051ec810ca24e451b40112",
+    "packages/core/src/native/indexer.ts": "c8a43f1f8f49dd0b8455bc93b7368d7844d1a8e25f9d9a6c9fa3dbc6b5739ce0",
+    "packages/core/src/native/keyword.ts": "57aa22cb343b7cfa94a55b6a3f4b0771f1bff1cd47bd125a210899ea44edfc8c",
+    "packages/core/src/native/languages/python.ts": "8006045be47a40bd8a61682ec650ac7e3e2969f1b56716b0217f9795312255f3",
+    "packages/core/src/native/languages/tree-sitter.ts": "8e21679b2b817df72026cbff69deb6c7bb097d0285fa281a493f5bb50ac270d4",
+    "packages/core/src/native/languages/typescript.ts": "05f786a93795368170a76c412ee2ea1890c77bb23d642f515d432cb57c54d75e",
+    "packages/core/src/native/memory.ts": "3223026fa48ea4ba8ff76a8ff3ac9d9864d6432d22af928f1c5b119a48906a17",
+    "packages/core/src/native/provider.ts": "16cb751aea717f00ad1fc4867521b4e538d11626deacfaf33668f7411d565db4",
+    "packages/core/src/native/ranking.ts": "e1dbc853d3d007f6de23131a9a5aa3df4c77fef4cdcf647d56d231079d2d80db",
+    "packages/core/src/native/registry.ts": "0787fba27d453cec61abf88cda998628f5e3a49c121faadda03a8603bdec2edc",
+    "packages/core/src/native/scoped-resolver.ts": "2b74c71264c2941c00ea2c3032efe0db3a98d925bd34fa5c8f654f93aabf43e0",
+    "packages/core/src/native/secrets.ts": "d8b1c506dbeef9014f07ff5598470d506ddab4d4a8c0af4a8ef2a20b9d2fd0e6",
+    "packages/core/src/native/store.ts": "11c58c2265c12bf5548c38b636dceb73e18bc7e0ad28ad64572300baab718c51",
+    "packages/core/src/native/vectors.ts": "184bd2f205eae6b68b74db7d529ebab67f2b8308f553f6d1f60ea15869d8493e",
+    "packages/core/src/path-hints.ts": "f07b0deff96873e5c967858b71c8b2ba691d40de694c95c7a11cf0831f746912",
+    "packages/core/src/process.ts": "c3ba5eadededb17ede9a4a6b59db94256a04441db5e2f5bbc2295fb645072572",
+    "packages/core/src/quality/compatible.ts": "8dd0fe4832d22feb2bafe666cfb950b40efa847c65a61747a295e098f8d0777d",
+    "packages/core/src/quality/contracts.ts": "d99b8b299b4b19e3b01dd8839d8427f35ce9744375f7244ca47ff3530bb7078b",
+    "packages/core/src/quality/execution.ts": "1e3e3b91f173b69a99a3f6ae7bc645244d997e5c7c62d4f5afd15f17d56f97d0",
+    "packages/core/src/quality/graph-planner.ts": "b3bb64afbbe7a97c5ff813be16ac343675efc8f626dfe2a6066849289b028634",
+    "packages/core/src/quality/guard.ts": "673a70f64eed35db8b834afd0640186adb48ecfed9ed3daef1363707eed7fccb",
+    "packages/core/src/quality/packing.ts": "b873fca57c536c36ae8dfd17bfbaa3b90f7cf864c702fd22b74ea6089aedc01d",
+    "packages/core/src/quality/retrieval.ts": "8405298b0a5482aaaaabb0abbe02605aadccb7fabe7e03573fa5e995fca26f17",
+    "packages/core/src/quality/service.ts": "576cf9b83f4eddff75daf539dd4306cb20696345b6cf24c22015c3a47db5211a",
+    "packages/core/src/quality/tracker.ts": "5d0720d2c8706e80e69dc1407635fb58c8ff3138f8615b4f108eb74810354458",
+    "packages/core/src/retrieval.ts": "889afc62d6eb45ee8bbfe91726a52f38463d7fa1d08f35211548ee763b8cb1ce",
+    "packages/core/src/storage.ts": "6fa8cbc4e3b34c5255925c656a55a5c08d4e03a080b741c223ac3691f4089ce8",
+    "packages/core/src/types.ts": "8d9db96e05183984aac6228d85a6775b7fbb0398bd005ca4dfa2f277c48e7876",
+    "packages/core/src/workspace.ts": "74d2f5046be4869c4296b15f0e26ab483e75e75b13888fbb6e0cdd0801463d6f",
+    "packages/mcp/package.json": "7463a2f42c22965825fa5fea48a113325906409cbec83e10abd6271baf49c45e",
+    "packages/mcp/src/cli.ts": "1566ab4b790938ec5b75b23ae14e06977430ca1166bd602df2f1b08997e9f0ba",
+    "packages/mcp/src/index.ts": "23360488decf925f630aea1d95d3f9429fbbcaddaebf1b91a427d7f431afbf90",
+    "packages/pi-extension/package.json": "7e8e49f464ecdc7850782d3e458d8238d0ad12fbf0b1b74914c2f0633c26ad90",
+    "packages/pi-extension/src/budget.ts": "06e2f24c3bf0505f6e5f3bc0a7fa4f71232422decc78ec8515fe69fe389ace51",
+    "packages/pi-extension/src/compaction-budget.ts": "56cb5815506504a8d7e6a0e0ad5e7b7fff7ee4dc4da473695f74a287a4eb5fff",
+    "packages/pi-extension/src/index.ts": "cbc14228e006e9a18bf713e51778a479c62577158bc636da850d98ca46d67097",
+    "packages/pi-extension/src/lifecycle-diagnostics.ts": "2651c219a4048953fa0965b04a49f0898f59c591bc6db5c930c2214dbb5275fe",
+    "packages/pi-extension/src/lifecycle.ts": "ad67a17f0f9a732dfd2facc532bc3fcabc00b0f01c8d6288ee2fd91e4f585782",
+    "packages/pi-extension/src/provider-packet.ts": "c38cde898808ee787016e83d8b610516be8a4c16990fd4ff1f1dd6097f9b6881",
+    "packages/pi-extension/src/recovery-packet.ts": "ae066deb5a7d88eeb7b54297d36b530c3e0387447410976073e22f0ccd672f84",
+    "scripts/graph-quality/author-dev.mjs": "a86d11140bec22399677b9e34109a4d15ccb414ba33f3adc7e6e9da2a1240d26",
+    "scripts/graph-quality/collect.ts": "bb5e0e6c2a0f012436d181b43fbd7d448c1d3d656a80e2be2c1cbaab0a1331dc",
+    "scripts/graph-quality/evaluate.test.ts": "79fde7ac453b3292b673645c9b904244578c662053f38500f0d43c40c262f89e",
+    "scripts/graph-quality/evaluate.ts": "4fd69ca7f00216fc5c91bdb849f1d76701a02bde37f918d1e8092baea4daf15d",
+    "scripts/graph-quality/model.ts": "cad62a2cf145031dfd020e8f0c18013be9eb9ed6243f9683a777b83be419c12e",
+    "scripts/graph-quality/report.ts": "c7ff3c8b3bf6983337ea4c7a4fa8cc0e33e7f72a87589fe2231bb2436a314482",
+    "scripts/graph-quality/run.ts": "00b347672531a405b66dd1194d98b45975154d386a8ed2816f2bb7999f4563d4",
+    "scripts/graph-quality/synthetic.ts": "81ccf5b4bf4441202999357e6c6ccc4276c4fc518141c3031722b7ab7690bb5d",
+    "scripts/graph-quality/validate.ts": "b6d2e13b14da7f0529f9ba0346ff839b0b1e00183f8b570809d195ed90b40b3d",
+    "scripts/graph-quality/worker.ts": "068f0a18952451cce0bf61cacdd69dcd2b0b786a55f3d2c6e4322c21e169b91a"
+  },
+  "localArtifactHashes": {
+    "py-static/observation.json": "c9938e56614f1c385e1f6bc2716c75190266c86fe4d67b7ce420d66221ecd28c",
+    "py-static/result.json": "bb265e0385b14df4007147b674f78f8900ad247ad9a3552d9025af7be425c611",
+    "py-static/execution.json": "6d57be70d92fd94178068abb0ef008edf98fa482deb77168c17f7b8c0cca33c0",
+    "py-dynamic/observation.json": "54089737f10a365bd383dc92a68e9802ee409060e43e11782eb186e3d2150adb",
+    "py-dynamic/result.json": "3e57a2c0e84e5458e54fe2df31c2e35705331b1dcd238fefefe3239a419c3839",
+    "py-dynamic/execution.json": "fcb5668632af43fe469a3e735f4cb468237b56b99c1685e0b671ffc5e2351a54",
+    "ts-static/observation.json": "d1e7cb9e2e0bb430c62f1968e7de784a27d021cc61a2e246573b11c974d264cd",
+    "ts-static/result.json": "87e8dfb86accc0fea231000bc0b44732872ecaab0a07c8fcfd1df208804bb736",
+    "ts-static/execution.json": "2f5a85881a78962fe1b4c28008319e97063aecd6adf05f80cc980c22dfe7d98a",
+    "ts-methods/observation.json": "0f75fd6f1aee9db2b74d6daecbe412cb266fa52fa84db558a3e18b9624e6626d",
+    "ts-methods/result.json": "91573ffab0e4727064a682abcf22309616ddc279b564441655238f5385ba16ec",
+    "ts-methods/execution.json": "6a1d5bec7af4914efb0b4fa2adbbdf263ad08f54b98f5a19615b8446720a8ae2",
+    "freeze.json": "530f1c94f0426051a4e9f5a20ee84cb169a98d0291eaafa2bf9d910f076bcb04"
+  },
+  "annotation": {
+    "basis": "manual-from-source",
+    "nativeOutputUsed": false,
+    "blindReview": false
+  },
+  "limitations": [
+    "Four authored projects; single-author gold, not independent blind review",
+    "Only declared coverage matrix; runtime dispatch, temporal changes and retrieval packing NOT TESTED",
+    "No quality promotion thresholds; dev is spent calibration after viewing outputs",
+    "No LLM, coding acceptance or token-savings evidence"
+  ],
+  "micro": {
+    "projects": 4,
+    "entities": {
+      "tp": 26,
+      "fp": 0,
+      "fn": 0,
+      "expected": 26,
+      "predicted": 26,
+      "duplicates": 0,
+      "precision": 1,
+      "recall": 1
+    },
+    "entitiesByKind": {
+      "function": {
+        "tp": 13,
+        "fp": 0,
+        "fn": 0,
+        "expected": 13,
+        "predicted": 13,
+        "duplicates": 0,
+        "precision": 1,
+        "recall": 1
+      },
+      "method": {
+        "tp": 7,
+        "fp": 0,
+        "fn": 0,
+        "expected": 7,
+        "predicted": 7,
+        "duplicates": 0,
+        "precision": 1,
+        "recall": 1
+      },
+      "class": {
+        "tp": 5,
+        "fp": 0,
+        "fn": 0,
+        "expected": 5,
+        "predicted": 5,
+        "duplicates": 0,
+        "precision": 1,
+        "recall": 1
+      },
+      "interface": {
+        "tp": 1,
+        "fp": 0,
+        "fn": 0,
+        "expected": 1,
+        "predicted": 1,
+        "duplicates": 0,
+        "precision": 1,
+        "recall": 1
+      }
+    },
+    "syntaxCalls": {
+      "tp": 9,
+      "fp": 0,
+      "fn": 0,
+      "expected": 9,
+      "predicted": 9,
+      "duplicates": 1,
+      "precision": 1,
+      "recall": 1
+    },
+    "callRelations": {
+      "tp": 5,
+      "fp": 0,
+      "fn": 0,
+      "expected": 5,
+      "predicted": 5,
+      "duplicates": 0,
+      "precision": 1,
+      "recall": 1
+    },
+    "importRelations": {
+      "tp": 3,
+      "fp": 0,
+      "fn": 0,
+      "expected": 3,
+      "predicted": 3,
+      "duplicates": 2,
+      "precision": 1,
+      "recall": 1
+    },
+    "inheritance": {
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "expected": 1,
+      "predicted": 1,
+      "duplicates": 0,
+      "precision": 1,
+      "recall": 1
+    },
+    "resolution": {
+      "eligible": 5,
+      "attempted": 5,
+      "correct": 5,
+      "wrong": 0,
+      "abstained": 0,
+      "accuracy": 1,
+      "coverage": 1,
+      "recall": 1,
+      "unknownCases": 4,
+      "correctUnknown": 4,
+      "unsafeGuess": 0,
+      "missingUnknown": 0
+    },
+    "claims": {
+      "scored": 50,
+      "outOfScope": 87,
+      "validBinding": 40,
+      "supportedDerivation": 50,
+      "semanticSupported": 46,
+      "semanticUnknown": 4,
+      "semanticUnsupported": 0,
+      "authorityViolations": 0,
+      "bindingOnlyWouldAcceptWrong": 0,
+      "declarationAndSyntaxCoverage": {
+        "tp": 26,
+        "fp": 0,
+        "fn": 9,
+        "expected": 35,
+        "predicted": 26,
+        "duplicates": 0,
+        "precision": 1,
+        "recall": 0.7428571428571429
+      },
+      "staticKnownCoverage": {
+        "tp": 8,
+        "fp": 0,
+        "fn": 1,
+        "expected": 9,
+        "predicted": 8,
+        "duplicates": 2,
+        "precision": 1,
+        "recall": 0.8888888888888888
+      },
+      "byPredicate": [
+        {
+          "predicate": "DECLARES_FUNCTION",
+          "scored": 20,
+          "supported": 12,
+          "unknown": 0,
+          "unsupported": 8
+        },
+        {
+          "predicate": "DECLARES_TYPE",
+          "scored": 6,
+          "supported": 6,
+          "unknown": 0,
+          "unsupported": 0
+        },
+        {
+          "predicate": "CONTAINS_CALL",
+          "scored": 9,
+          "supported": 8,
+          "unknown": 0,
+          "unsupported": 1
+        },
+        {
+          "predicate": "STATICALLY_REFERENCES",
+          "scored": 15,
+          "supported": 10,
+          "unknown": 4,
+          "unsupported": 1
+        }
+      ]
+    }
+  },
+  "byLanguage": {
+    "python": {
+      "projects": 2,
+      "entities": {
+        "tp": 13,
+        "fp": 0,
+        "fn": 0,
+        "expected": 13,
+        "predicted": 13,
+        "duplicates": 0,
+        "precision": 1,
+        "recall": 1
+      },
+      "entitiesByKind": {
+        "function": {
+          "tp": 9,
+          "fp": 0,
+          "fn": 0,
+          "expected": 9,
+          "predicted": 9,
+          "duplicates": 0,
+          "precision": 1,
+          "recall": 1
+        },
+        "method": {
+          "tp": 2,
+          "fp": 0,
+          "fn": 0,
+          "expected": 2,
+          "predicted": 2,
+          "duplicates": 0,
+          "precision": 1,
+          "recall": 1
+        },
+        "class": {
+          "tp": 2,
+          "fp": 0,
+          "fn": 0,
+          "expected": 2,
+          "predicted": 2,
+          "duplicates": 0,
+          "precision": 1,
+          "recall": 1
+        },
+        "interface": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "expected": 0,
+          "predicted": 0,
+          "duplicates": 0,
+          "precision": null,
+          "recall": null
+        }
+      },
+      "syntaxCalls": {
+        "tp": 5,
+        "fp": 0,
+        "fn": 0,
+        "expected": 5,
+        "predicted": 5,
+        "duplicates": 1,
+        "precision": 1,
+        "recall": 1
+      },
+      "callRelations": {
+        "tp": 2,
+        "fp": 0,
+        "fn": 0,
+        "expected": 2,
+        "predicted": 2,
+        "duplicates": 0,
+        "precision": 1,
+        "recall": 1
+      },
+      "importRelations": {
+        "tp": 1,
+        "fp": 0,
+        "fn": 0,
+        "expected": 1,
+        "predicted": 1,
+        "duplicates": 1,
+        "precision": 1,
+        "recall": 1
+      },
+      "inheritance": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 0,
+        "expected": 0,
+        "predicted": 0,
+        "duplicates": 0,
+        "precision": null,
+        "recall": null
+      },
+      "resolution": {
+        "eligible": 2,
+        "attempted": 2,
+        "correct": 2,
+        "wrong": 0,
+        "abstained": 0,
+        "accuracy": 1,
+        "coverage": 1,
+        "recall": 1,
+        "unknownCases": 3,
+        "correctUnknown": 3,
+        "unsafeGuess": 0,
+        "missingUnknown": 0
+      },
+      "claims": {
+        "scored": 25,
+        "outOfScope": 45,
+        "validBinding": 22,
+        "supportedDerivation": 25,
+        "semanticSupported": 22,
+        "semanticUnknown": 3,
+        "semanticUnsupported": 0,
+        "authorityViolations": 0,
+        "bindingOnlyWouldAcceptWrong": 0,
+        "declarationAndSyntaxCoverage": {
+          "tp": 15,
+          "fp": 0,
+          "fn": 3,
+          "expected": 18,
+          "predicted": 15,
+          "duplicates": 0,
+          "precision": 1,
+          "recall": 0.8333333333333334
+        },
+        "staticKnownCoverage": {
+          "tp": 3,
+          "fp": 0,
+          "fn": 0,
+          "expected": 3,
+          "predicted": 3,
+          "duplicates": 1,
+          "precision": 1,
+          "recall": 1
+        },
+        "byPredicate": [
+          {
+            "predicate": "DECLARES_FUNCTION",
+            "scored": 11,
+            "supported": 8,
+            "unknown": 0,
+            "unsupported": 3
+          },
+          {
+            "predicate": "DECLARES_TYPE",
+            "scored": 2,
+            "supported": 2,
+            "unknown": 0,
+            "unsupported": 0
+          },
+          {
+            "predicate": "CONTAINS_CALL",
+            "scored": 5,
+            "supported": 5,
+            "unknown": 0,
+            "unsupported": 0
+          },
+          {
+            "predicate": "STATICALLY_REFERENCES",
+            "scored": 7,
+            "supported": 4,
+            "unknown": 3,
+            "unsupported": 0
+          }
+        ]
+      }
+    },
+    "typescript": {
+      "projects": 2,
+      "entities": {
+        "tp": 13,
+        "fp": 0,
+        "fn": 0,
+        "expected": 13,
+        "predicted": 13,
+        "duplicates": 0,
+        "precision": 1,
+        "recall": 1
+      },
+      "entitiesByKind": {
+        "function": {
+          "tp": 4,
+          "fp": 0,
+          "fn": 0,
+          "expected": 4,
+          "predicted": 4,
+          "duplicates": 0,
+          "precision": 1,
+          "recall": 1
+        },
+        "method": {
+          "tp": 5,
+          "fp": 0,
+          "fn": 0,
+          "expected": 5,
+          "predicted": 5,
+          "duplicates": 0,
+          "precision": 1,
+          "recall": 1
+        },
+        "class": {
+          "tp": 3,
+          "fp": 0,
+          "fn": 0,
+          "expected": 3,
+          "predicted": 3,
+          "duplicates": 0,
+          "precision": 1,
+          "recall": 1
+        },
+        "interface": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0,
+          "expected": 1,
+          "predicted": 1,
+          "duplicates": 0,
+          "precision": 1,
+          "recall": 1
+        }
+      },
+      "syntaxCalls": {
+        "tp": 4,
+        "fp": 0,
+        "fn": 0,
+        "expected": 4,
+        "predicted": 4,
+        "duplicates": 0,
+        "precision": 1,
+        "recall": 1
+      },
+      "callRelations": {
+        "tp": 3,
+        "fp": 0,
+        "fn": 0,
+        "expected": 3,
+        "predicted": 3,
+        "duplicates": 0,
+        "precision": 1,
+        "recall": 1
+      },
+      "importRelations": {
+        "tp": 2,
+        "fp": 0,
+        "fn": 0,
+        "expected": 2,
+        "predicted": 2,
+        "duplicates": 1,
+        "precision": 1,
+        "recall": 1
+      },
+      "inheritance": {
+        "tp": 1,
+        "fp": 0,
+        "fn": 0,
+        "expected": 1,
+        "predicted": 1,
+        "duplicates": 0,
+        "precision": 1,
+        "recall": 1
+      },
+      "resolution": {
+        "eligible": 3,
+        "attempted": 3,
+        "correct": 3,
+        "wrong": 0,
+        "abstained": 0,
+        "accuracy": 1,
+        "coverage": 1,
+        "recall": 1,
+        "unknownCases": 1,
+        "correctUnknown": 1,
+        "unsafeGuess": 0,
+        "missingUnknown": 0
+      },
+      "claims": {
+        "scored": 25,
+        "outOfScope": 42,
+        "validBinding": 18,
+        "supportedDerivation": 25,
+        "semanticSupported": 24,
+        "semanticUnknown": 1,
+        "semanticUnsupported": 0,
+        "authorityViolations": 0,
+        "bindingOnlyWouldAcceptWrong": 0,
+        "declarationAndSyntaxCoverage": {
+          "tp": 11,
+          "fp": 0,
+          "fn": 6,
+          "expected": 17,
+          "predicted": 11,
+          "duplicates": 0,
+          "precision": 1,
+          "recall": 0.6470588235294118
+        },
+        "staticKnownCoverage": {
+          "tp": 5,
+          "fp": 0,
+          "fn": 1,
+          "expected": 6,
+          "predicted": 5,
+          "duplicates": 1,
+          "precision": 1,
+          "recall": 0.8333333333333334
+        },
+        "byPredicate": [
+          {
+            "predicate": "DECLARES_FUNCTION",
+            "scored": 9,
+            "supported": 4,
+            "unknown": 0,
+            "unsupported": 5
+          },
+          {
+            "predicate": "DECLARES_TYPE",
+            "scored": 4,
+            "supported": 4,
+            "unknown": 0,
+            "unsupported": 0
+          },
+          {
+            "predicate": "CONTAINS_CALL",
+            "scored": 4,
+            "supported": 3,
+            "unknown": 0,
+            "unsupported": 1
+          },
+          {
+            "predicate": "STATICALLY_REFERENCES",
+            "scored": 8,
+            "supported": 6,
+            "unknown": 1,
+            "unsupported": 1
+          }
+        ]
+      }
+    }
+  },
+  "projects": [
+    {
+      "status": "COMPLETED",
+      "evaluationKind": "dev",
+      "config": {
+        "retrieval": {
+          "backend": "hybrid-native"
+        },
+        "hybrid": {
+          "enableVector": false,
+          "enableGraph": true,
+          "enableCompression": false,
+          "symbolResolution": "scoped"
+        },
+        "quality": {
+          "profile": "hybrid-quality"
+        }
+      },
+      "elapsedMs": 1391.1413000000002,
+      "result": {
+        "projectId": "py-static",
+        "language": "python",
+        "entities": {
+          "tp": 6,
+          "fp": 0,
+          "fn": 0,
+          "expected": 6,
+          "predicted": 6,
+          "duplicates": 0,
+          "precision": 1,
+          "recall": 1,
+          "missing": [],
+          "extra": []
+        },
+        "entitiesByKind": {
+          "function": {
+            "tp": 6,
+            "fp": 0,
+            "fn": 0,
+            "expected": 6,
+            "predicted": 6,
+            "duplicates": 0,
+            "precision": 1,
+            "recall": 1,
+            "missing": [],
+            "extra": []
+          },
+          "method": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 0,
+            "expected": 0,
+            "predicted": 0,
+            "duplicates": 0,
+            "precision": null,
+            "recall": null,
+            "missing": [],
+            "extra": []
+          },
+          "class": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 0,
+            "expected": 0,
+            "predicted": 0,
+            "duplicates": 0,
+            "precision": null,
+            "recall": null,
+            "missing": [],
+            "extra": []
+          },
+          "interface": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 0,
+            "expected": 0,
+            "predicted": 0,
+            "duplicates": 0,
+            "precision": null,
+            "recall": null,
+            "missing": [],
+            "extra": []
+          }
+        },
+        "entityRangeMismatches": [],
+        "syntaxCalls": {
+          "tp": 3,
+          "fp": 0,
+          "fn": 0,
+          "expected": 3,
+          "predicted": 3,
+          "duplicates": 1,
+          "precision": 1,
+          "recall": 1,
+          "missing": [],
+          "extra": []
+        },
+        "callRelations": {
+          "tp": 2,
+          "fp": 0,
+          "fn": 0,
+          "expected": 2,
+          "predicted": 2,
+          "duplicates": 0,
+          "precision": 1,
+          "recall": 1,
+          "missing": [],
+          "extra": []
+        },
+        "importRelations": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0,
+          "expected": 1,
+          "predicted": 1,
+          "duplicates": 1,
+          "precision": 1,
+          "recall": 1,
+          "missing": [],
+          "extra": []
+        },
+        "inheritance": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "expected": 0,
+          "predicted": 0,
+          "duplicates": 0,
+          "precision": null,
+          "recall": null,
+          "missing": [],
+          "extra": []
+        },
+        "resolution": {
+          "eligible": 2,
+          "attempted": 2,
+          "correct": 2,
+          "wrong": 0,
+          "abstained": 0,
+          "accuracy": 1,
+          "coverage": 1,
+          "recall": 1,
+          "unknownCases": 1,
+          "correctUnknown": 1,
+          "unsafeGuess": 0,
+          "missingUnknown": 0
+        },
+        "claims": {
+          "scored": 14,
+          "outOfScope": 25,
+          "validBinding": 13,
+          "supportedDerivation": 14,
+          "semanticSupported": 13,
+          "semanticUnknown": 1,
+          "semanticUnsupported": 0,
+          "authorityViolations": 0,
+          "bindingOnlyWouldAcceptWrong": 0,
+          "declarationAndSyntaxCoverage": {
+            "tp": 8,
+            "fp": 0,
+            "fn": 1,
+            "expected": 9,
+            "predicted": 8,
+            "duplicates": 0,
+            "precision": 1,
+            "recall": 0.8888888888888888,
+            "missing": [
+              "[\"DECLARES_FUNCTION\",\"app.py::outer.clean@7\"]"
+            ],
+            "extra": []
+          },
+          "staticKnownCoverage": {
+            "tp": 3,
+            "fp": 0,
+            "fn": 0,
+            "expected": 3,
+            "predicted": 3,
+            "duplicates": 1,
+            "precision": 1,
+            "recall": 1,
+            "missing": [],
+            "extra": []
+          },
+          "byPredicate": [
+            {
+              "predicate": "DECLARES_FUNCTION",
+              "scored": 6,
+              "supported": 5,
+              "unknown": 0,
+              "unsupported": 1
+            },
+            {
+              "predicate": "DECLARES_TYPE",
+              "scored": 0,
+              "supported": 0,
+              "unknown": 0,
+              "unsupported": 0
+            },
+            {
+              "predicate": "CONTAINS_CALL",
+              "scored": 3,
+              "supported": 3,
+              "unknown": 0,
+              "unsupported": 0
+            },
+            {
+              "predicate": "STATICALLY_REFERENCES",
+              "scored": 5,
+              "supported": 4,
+              "unknown": 1,
+              "unsupported": 0
+            }
+          ],
+          "rows": [
+            {
+              "id": "4172055cc7abba3662270031dfd80647d320523f790722d30ac81635be25ef5e",
+              "predicate": "STATICALLY_REFERENCES",
+              "unit": "[\"STATICALLY_REFERENCES\",\"CALLS\",\"app.py::outer@6\",\"app.py::outer.clean@7\"]",
+              "bindingValid": true,
+              "derivationSupported": true,
+              "semantic": "SUPPORTED",
+              "authorityViolation": false,
+              "reason": "gold static target; shared derivation is not independent confirmation"
+            },
+            {
+              "id": "4c90a1aa2b70ea897ce283dc1cf18b2ffee550eca82f3d15475effc6a4cf3373",
+              "predicate": "STATICALLY_REFERENCES",
+              "unit": "[\"STATICALLY_REFERENCES\",\"IMPORTS\",\"app.py\",\"maths\",\"maths.py\"]",
+              "bindingValid": true,
+              "derivationSupported": true,
+              "semantic": "SUPPORTED",
+              "authorityViolation": false,
+              "reason": "file/module import relation"
+            },
+            {
+              "id": "52d844f874d58ab334303f1e78191bf21d4b189fbf0bc91e9584b4506e65c308",
+              "predicate": "STATICALLY_REFERENCES",
+              "unit": "[\"STATICALLY_REFERENCES\",\"CALLS\",\"app.py::run@3\",\"maths.py::normalize@1\"]",
+              "bindingValid": true,
+              "derivationSupported": true,
+              "semantic": "SUPPORTED",
+              "authorityViolation": false,
+              "reason": "gold static target; shared derivation is not independent confirmation"
+            },
+            {
+              "id": "6b85f463dca82897102cac789eba10e4893b79340cdb6c9c19cf2169457a3a67",
+              "predicate": "CONTAINS_CALL",
+              "unit": "[\"CONTAINS_CALL\",\"app.py::shadow@11\",\"clean\"]",
+              "bindingValid": true,
+              "derivationSupported": true,
+              "semantic": "SUPPORTED",
+              "authorityViolation": false,
+              "reason": "unique caller/expression syntax, not target correctness"
+            },
+            {
+              "id": "872a2493197203c3a126012f4763251383b18c269c49348452045b1fcc5b78fa",
+              "predicate": "DECLARES_FUNCTION",
+              "unit": "[\"DECLARES_FUNCTION\",\"app.py::outer@6\"]",
+              "bindingValid": true,
+              "derivationSupported": true,
+              "semantic": "SUPPORTED",
+              "authorityViolation": false,
+              "reason": "source declaration, not implementation correctness"
+            },
+            {
+              "id": "9aab8ded0e93e32ac7b09a74ef50f19cd0a3fb48ff467c90608825b010a3ec43",
+              "predicate": "CONTAINS_CALL",
+              "unit": "[\"CONTAINS_CALL\",\"app.py::outer@6\",\"clean\"]",
+              "bindingValid": true,
+              "derivationSupported": true,
+              "semantic": "SUPPORTED",
+              "authorityViolation": false,
+              "reason": "unique caller/expression syntax, not target correctness"
+            },
+            {
+              "id": "9b8e5bfef1f6bd10deefcd4f2f6369931c5088eb89c895accd4bbd6b67ef99d0",
+              "predicate": "STATICALLY_REFERENCES",
+              "unit": "[\"STATICALLY_REFERENCES\",\"IMPORTS\",\"app.py\",\"maths\",\"maths.py\"]",
+              "bindingValid": true,
+              "derivationSupported": true,
+              "semantic": "SUPPORTED",
+              "authorityViolation": false,
+              "reason": "file/module import relation"
+            },
+            {
+              "id": "ab83beba9f23045843e74cab94c674e3fcbc2ea0d076809793bc2dc80b21c98a",
+              "predicate": "DECLARES_FUNCTION",
+              "unit": "[\"DECLARES_FUNCTION\",\"app.py::outer.clean@7\"]",
+              "bindingValid": false,
+              "derivationSupported": true,
+              "semantic": "SUPPORTED",
+              "authorityViolation": false,
+              "reason": "source declaration, not implementation correctness"
+            },
+            {
+              "id": "c19af9b4aa06a512cde396c312a819e3fb7471f3e8de04d300e7110ef95d1881",
+              "predicate": "DECLARES_FUNCTION",
+              "unit": "[\"DECLARES_FUNCTION\",\"app.py::run@3\"]",
+              "bindingValid": true,
+              "derivationSupported": true,
+              "semantic": "SUPPORTED",
+              "authorityViolation": false,
+              "reason": "source declaration, not implementation correctness"
+            },
+            {
+              "id": "c96b5f08b6d91fddbd7f5865151f3f372ec123df021e18b9e7049619cd49d9e3",
+              "predicate": "DECLARES_FUNCTION",
+              "unit": "[\"DECLARES_FUNCTION\",\"app.py::shadow@11\"]",
+              "bindingValid": true,
+              "derivationSupported": true,
+              "semantic": "SUPPORTED",
+              "authorityViolation": false,
+              "reason": "source declaration, not implementation correctness"
+            },
+            {
+              "id": "cde9c8246ca558ec86d113876de1539ebbee65e6fd223914627463c6d55b0ba7",
+              "predicate": "CONTAINS_CALL",
+              "unit": "[\"CONTAINS_CALL\",\"app.py::run@3\",\"clean\"]",
+              "bindingValid": true,
+              "derivationSupported": true,
+              "semantic": "SUPPORTED",
+              "authorityViolation": false,
+              "reason": "unique caller/expression syntax, not target correctness"
+            },
+            {
+              "id": "dd6b54687db89da2b50dc2f37f1ee31b6152bed4869a22e132bc2f8302f2ce96",
+              "predicate": "DECLARES_FUNCTION",
+              "unit": "[\"DECLARES_FUNCTION\",\"maths.py::normalize@1\"]",
+              "bindingValid": true,
+              "derivationSupported": true,
+              "semantic": "SUPPORTED",
+              "authorityViolation": false,
+              "reason": "source declaration, not implementation correctness"
+            },
+            {
+              "id": "e2496b1be7ef7b0e64115932abcc790cdb0e5ece5cad7a0d0023b917f1054ba9",
+              "predicate": "STATICALLY_REFERENCES",
+              "unit": "[\"STATICALLY_REFERENCES\",\"CALLS\",\"app.py::shadow@11\",null]",
+              "bindingValid": true,
+              "derivationSupported": true,
+              "semantic": "UNKNOWN",
+              "authorityViolation": false,
+              "reason": "gold static target; shared derivation is not independent confirmation"
+            },
+            {
+              "id": "e5e8b60822cc544485c6c4b948c8166274717dbc5d95c03a62b51a70755e6b80",
+              "predicate": "DECLARES_FUNCTION",
+              "unit": "[\"DECLARES_FUNCTION\",\"maths.py::duplicate@4\"]",
+              "bindingValid": true,
+              "derivationSupported": true,
+              "semantic": "SUPPORTED",
+              "authorityViolation": false,
+              "reason": "source declaration, not implementation correctness"
+            }
+          ]
+        },
+        "producer": {
+          "index": {
+            "indexedFiles": 4,
+            "skippedFiles": 0,
+            "unchangedFiles": 0,
+            "deletedFiles": 0,
+            "chunks": 11,
+            "cacheHits": 0,
+            "cacheMisses": 0,
+            "diskReads": 8,
+            "buildMs": 271.43229999999994,
+            "invalidated": true,
+            "reason": "parser/model/config/Git identity changed",
+            "frameworks": [],
+            "diagnostics": 0
+          },
+          "generation": "6f98622d-8f6e-4fac-adad-b08203b714bc:1",
+          "parserFingerprint": "b07c9de0e3f76e8608b3ed5ad7beb6f4b34396e335cc52f0478f8d1491cbef5d",
+          "sourceSnapshot": "96c5fa5fe62844ae65e9ff8527af9520f9d00d65ae7dfb19a0d0cc21f5ee168b",
+          "coverage": {
+            "claims": 39,
+            "completeness": "UNVERIFIED",
+            "files": 4,
+            "incomplete": false,
+            "issues": []
+          }
+        },
+        "extractorVersions": {
+          "parsers": [
+            "python@0.25.0/web-tree-sitter@0.25.10/16108b50df4ee9a30168794252ab55e7c93bfc5765d7fa0aa3e335752c515f47/cce-ast-v1/scoped-bindings-v1",
+            "text-lines-v1"
+          ],
+          "algorithms": [
+            "cce-ast-v1"
+          ]
+        },
+        "occurrenceDiagnostics": {
+          "goldOccurrences": 4,
+          "nativeSyntaxOccurrences": 4,
+          "callsiteLocalization": "UNSUPPORTED"
+        }
+      },
+      "sourceFiles": [
+        {
+          "path": "maths.py",
+          "sha256": "c85ad8f8b70ca052fceb2045271f5831934a1bbb4afba313b7b8649f37fa13c1"
+        },
+        {
+          "path": "app.py",
+          "sha256": "d0f0527f5158d37a86f06c038ca4c3b32b387194aa8be8f1ca220c89b114140a"
+        }
+      ],
+      "goldSha256": "fc5c19905e8e8f8a2136cefa8b5a430c852bdc9da2ced81c198b5141b19560d3"
+    },
+    {
+      "status": "COMPLETED",
+      "evaluationKind": "dev",
+      "config": {
+        "retrieval": {
+          "backend": "hybrid-native"
+        },
+        "hybrid": {
+          "enableVector": false,
+          "enableGraph": true,
+          "enableCompression": false,
+          "symbolResolution": "scoped"
+        },
+        "quality": {
+          "profile": "hybrid-quality"
+        }
+      },
+      "elapsedMs": 1378.6562,
+      "result": {
+        "projectId": "py-dynamic",
+        "language": "python",
+        "entities": {
+          "tp": 7,
+          "fp": 0,
+          "fn": 0,
+          "expected": 7,
+          "predicted": 7,
+          "duplicates": 0,
+          "precision": 1,
+          "recall": 1,
+          "missing": [],
+          "extra": []
+        },
+        "entitiesByKind": {
+          "function": {
+            "tp": 3,
+            "fp": 0,
+            "fn": 0,
+            "expected": 3,
+            "predicted": 3,
+            "duplicates": 0,
+            "precision": 1,
+            "recall": 1,
+            "missing": [],
+            "extra": []
+          },
+          "method": {
+            "tp": 2,
+            "fp": 0,
+            "fn": 0,
+            "expected": 2,
+            "predicted": 2,
+            "duplicates": 0,
+            "precision": 1,
+            "recall": 1,
+            "missing": [],
+            "extra": []
+          },
+          "class": {
+            "tp": 2,
+            "fp": 0,
+            "fn": 0,
+            "expected": 2,
+            "predicted": 2,
+            "duplicates": 0,
+            "precision": 1,
+            "recall": 1,
+            "missing": [],
+            "extra": []
+          },
+          "interface": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 0,
+            "expected": 0,
+            "predicted": 0,
+            "duplicates": 0,
+            "precision": null,
+            "recall": null,
+            "missing": [],
+            "extra": []
+          }
+        },
+        "entityRangeMismatches": [],
+        "syntaxCalls": {
+          "tp": 2,
+          "fp": 0,
+          "fn": 0,
+          "expected": 2,
+          "predicted": 2,
+          "duplicates": 0,
+          "precision": 1,
+          "recall": 1,
+          "missing": [],
+          "extra": []
+        },
+        "callRelations": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "expected": 0,
+          "predicted": 0,
+          "duplicates": 0,
+          "precision": null,
+          "recall": null,
+          "missing": [],
+          "extra": []
+        },
+        "importRelations": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "expected": 0,
+          "predicted": 0,
+          "duplicates": 0,
+          "precision": null,
+          "recall": null,
+          "missing": [],
+          "extra": []
+        },
+        "inheritance": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "expected": 0,
+          "predicted": 0,
+          "duplicates": 0,
+          "precision": null,
+          "recall": null,
+          "missing": [],
+          "extra": []
+        },
+        "resolution": {
+          "eligible": 0,
+          "attempted": 0,
+          "correct": 0,
+          "wrong": 0,
+          "abstained": 0,
+          "accuracy": null,
+          "coverage": null,
+          "recall": null,
+          "unknownCases": 2,
+          "correctUnknown": 2,
+          "unsafeGuess": 0,
+          "missingUnknown": 0
+        },
+        "claims": {
+          "scored": 11,
+          "outOfScope": 20,
+          "validBinding": 9,
+          "supportedDerivation": 11,
+          "semanticSupported": 9,
+          "semanticUnknown": 2,
+          "semanticUnsupported": 0,
+          "authorityViolations": 0,
+          "bindingOnlyWouldAcceptWrong": 0,
+          "declarationAndSyntaxCoverage": {
+            "tp": 7,
+            "fp": 0,
+            "fn": 2,
+            "expected": 9,
+            "predicted": 7,
+            "duplicates": 0,
+            "precision": 1,
+            "recall": 0.7777777777777778,
+            "missing": [
+              "[\"DECLARES_FUNCTION\",\"dispatch.py::Left.execute@5\"]",
+              "[\"DECLARES_FUNCTION\",\"dispatch.py::Right.execute@9\"]"
+            ],
+            "extra": []
+          },
+          "staticKnownCoverage": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 0,
+            "expected": 0,
+            "predicted": 0,
+            "duplicates": 0,
+            "precision": null,
+            "recall": null,
+            "missing": [],
+            "extra": []
+          },
+          "byPredicate": [
+            {
+              "predicate": "DECLARES_FUNCTION",
+              "scored": 5,
+              "supported": 3,
+              "unknown": 0,
+              "unsupported": 2
+            },
+            {
+              "predicate": "DECLARES_TYPE",
+              "scored": 2,
+              "supported": 2,
+              "unknown": 0,
+              "unsupported": 0
+            },
+            {
+              "predicate": "CONTAINS_CALL",
+              "scored": 2,
+              "supported": 2,
+              "unknown": 0,
+              "unsupported": 0
+            },
+            {
+              "predicate": "STATICALLY_REFERENCES",
+              "scored": 2,
+              "supported": 0,
+              "unknown": 2,
+              "unsupported": 0
+            }
+          ],
+          "rows": [
+            {
+              "id": "12e6da213f54fc495fb4ecc2646faf604bcfb767794428ac21a823a23ab8ddb7",
+              "predicate": "DECLARES_FUNCTION",
+              "unit": "[\"DECLARES_FUNCTION\",\"dispatch.py::Left.execute@5\"]",
+              "bindingValid": false,
+              "derivationSupported": true,
+              "semantic": "SUPPORTED",
+              "authorityViolation": false,
+              "reason": "source declaration, not implementation correctness"
+            },
+            {
+              "id": "550e02934aa1dd86fadc2e355d4e5983c089c76ca26d3930bb0ba8db47a664f4",
+              "predicate": "DECLARES_FUNCTION",
+              "unit": "[\"DECLARES_FUNCTION\",\"dispatch.py::mark@1\"]",
+              "bindingValid": true,
+              "derivationSupported": true,
+              "semantic": "SUPPORTED",
+              "authorityViolation": false,
+              "reason": "source declaration, not implementation correctness"
+            },
+            {
+              "id": "65752611c4788fe998f0ca0ce85d88a08b0245a4d3e12ba793d5941fd37782e3",
+              "predicate": "CONTAINS_CALL",
+              "unit": "[\"CONTAINS_CALL\",\"dispatch.py::invoke@16\",\"callback\"]",
+              "bindingValid": true,
+              "derivationSupported": true,
+              "semantic": "SUPPORTED",
+              "authorityViolation": false,
+              "reason": "unique caller/expression syntax, not target correctness"
+            },
+            {
+              "id": "71e146f4ea3fb16091677ff4fb115730e35de236e7ebca068b2030d66805cbf0",
+              "predicate": "STATICALLY_REFERENCES",
+              "unit": "[\"STATICALLY_REFERENCES\",\"CALLS\",\"dispatch.py::dispatch@13\",null]",
+              "bindingValid": true,
+              "derivationSupported": true,
+              "semantic": "UNKNOWN",
+              "authorityViolation": false,
+              "reason": "gold static target; shared derivation is not independent confirmation"
+            },
+            {
+              "id": "a6798c8cbc2672fd09f157067f0077556ab2e2ed8ec0597872288bc5663f6331",
+              "predicate": "DECLARES_FUNCTION",
+              "unit": "[\"DECLARES_FUNCTION\",\"dispatch.py::invoke@16\"]",
+              "bindingValid": true,
+              "derivationSupported": true,
+              "semantic": "SUPPORTED",
+              "authorityViolation": false,
+              "reason": "source declaration, not implementation correctness"
+            },
+            {
+              "id": "adda085e91156146d592432d817c0479376768cc4c7f8529d275a3d54fc7a9dd",
+              "predicate": "DECLARES_TYPE",
+              "unit": "[\"DECLARES_TYPE\",\"dispatch.py::Left@4\"]",
+              "bindingValid": true,
+              "derivationSupported": true,
+              "semantic": "SUPPORTED",
+              "authorityViolation": false,
+              "reason": "source declaration, not implementation correctness"
+            },
+            {
+              "id": "b1b402524b48b7f7807073c50c56bdd22a566ea0373bd49b4305b973ad8e6578",
+              "predicate": "DECLARES_TYPE",
+              "unit": "[\"DECLARES_TYPE\",\"dispatch.py::Right@8\"]",
+              "bindingValid": true,
+              "derivationSupported": true,
+              "semantic": "SUPPORTED",
+              "authorityViolation": false,
+              "reason": "source declaration, not implementation correctness"
+            },
+            {
+              "id": "b87c3edac2ab1792f3200427db5135a4733200a40f3bc8060f5473ed2541a83a",
+              "predicate": "CONTAINS_CALL",
+              "unit": "[\"CONTAINS_CALL\",\"dispatch.py::dispatch@13\",\"receiver.execute\"]",
+              "bindingValid": true,
+              "derivationSupported": true,
+              "semantic": "SUPPORTED",
+              "authorityViolation": false,
+              "reason": "unique caller/expression syntax, not target correctness"
+            },
+            {
+              "id": "d313293727e922d6648b0143c34ae23de312d0b85f38e9fe024f90a4db16ba2a",
+              "predicate": "DECLARES_FUNCTION",
+              "unit": "[\"DECLARES_FUNCTION\",\"dispatch.py::Right.execute@9\"]",
+              "bindingValid": false,
+              "derivationSupported": true,
+              "semantic": "SUPPORTED",
+              "authorityViolation": false,
+              "reason": "source declaration, not implementation correctness"
+            },
+            {
+              "id": "fb9897cdc96a6d318a69edbf1125ca3052f04c804a2d5e7a66f4e008c4d9a00f",
+              "predicate": "DECLARES_FUNCTION",
+              "unit": "[\"DECLARES_FUNCTION\",\"dispatch.py::dispatch@13\"]",
+              "bindingValid": true,
+              "derivationSupported": true,
+              "semantic": "SUPPORTED",
+              "authorityViolation": false,
+              "reason": "source declaration, not implementation correctness"
+            },
+            {
+              "id": "fd4679aa81752d87831bf88d1554fa65eff596fe55eae996d3e84f5bb8eb95cd",
+              "predicate": "STATICALLY_REFERENCES",
+              "unit": "[\"STATICALLY_REFERENCES\",\"CALLS\",\"dispatch.py::invoke@16\",null]",
+              "bindingValid": true,
+              "derivationSupported": true,
+              "semantic": "UNKNOWN",
+              "authorityViolation": false,
+              "reason": "gold static target; shared derivation is not independent confirmation"
+            }
+          ]
+        },
+        "producer": {
+          "index": {
+            "indexedFiles": 3,
+            "skippedFiles": 0,
+            "unchangedFiles": 0,
+            "deletedFiles": 0,
+            "chunks": 10,
+            "cacheHits": 0,
+            "cacheMisses": 0,
+            "diskReads": 6,
+            "buildMs": 259.31500000000005,
+            "invalidated": true,
+            "reason": "parser/model/config/Git identity changed",
+            "frameworks": [],
+            "diagnostics": 0
+          },
+          "generation": "00cfdb56-a4b8-4b05-87fa-3d6cbb43b0ff:1",
+          "parserFingerprint": "b07c9de0e3f76e8608b3ed5ad7beb6f4b34396e335cc52f0478f8d1491cbef5d",
+          "sourceSnapshot": "fc5c87ef87c50c2b11270aca24644701dc55a36eb7b649ffd1a4f279a1847a5d",
+          "coverage": {
+            "claims": 31,
+            "completeness": "UNVERIFIED",
+            "files": 3,
+            "incomplete": false,
+            "issues": []
+          }
+        },
+        "extractorVersions": {
+          "parsers": [
+            "python@0.25.0/web-tree-sitter@0.25.10/16108b50df4ee9a30168794252ab55e7c93bfc5765d7fa0aa3e335752c515f47/cce-ast-v1/scoped-bindings-v1",
+            "text-lines-v1"
+          ],
+          "algorithms": [
+            "cce-ast-v1"
+          ]
+        },
+        "occurrenceDiagnostics": {
+          "goldOccurrences": 2,
+          "nativeSyntaxOccurrences": 2,
+          "callsiteLocalization": "UNSUPPORTED"
+        }
+      },
+      "sourceFiles": [
+        {
+          "path": "dispatch.py",
+          "sha256": "7329b9e09861b9f940e46f92e546928ee91d4af8ac6152c1f6ee1948dabbef14"
+        }
+      ],
+      "goldSha256": "17bfc72b60fc68f478f23af632fb86a76e1789193ddca2d41f55902e5d514adf"
+    },
+    {
+      "status": "COMPLETED",
+      "evaluationKind": "dev",
+      "config": {
+        "retrieval": {
+          "backend": "hybrid-native"
+        },
+        "hybrid": {
+          "enableVector": false,
+          "enableGraph": true,
+          "enableCompression": false,
+          "symbolResolution": "scoped"
+        },
+        "quality": {
+          "profile": "hybrid-quality"
+        }
+      },
+      "elapsedMs": 1391.1205,
+      "result": {
+        "projectId": "ts-static",
+        "language": "typescript",
+        "entities": {
+          "tp": 3,
+          "fp": 0,
+          "fn": 0,
+          "expected": 3,
+          "predicted": 3,
+          "duplicates": 0,
+          "precision": 1,
+          "recall": 1,
+          "missing": [],
+          "extra": []
+        },
+        "entitiesByKind": {
+          "function": {
+            "tp": 3,
+            "fp": 0,
+            "fn": 0,
+            "expected": 3,
+            "predicted": 3,
+            "duplicates": 0,
+            "precision": 1,
+            "recall": 1,
+            "missing": [],
+            "extra": []
+          },
+          "method": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 0,
+            "expected": 0,
+            "predicted": 0,
+            "duplicates": 0,
+            "precision": null,
+            "recall": null,
+            "missing": [],
+            "extra": []
+          },
+          "class": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 0,
+            "expected": 0,
+            "predicted": 0,
+            "duplicates": 0,
+            "precision": null,
+            "recall": null,
+            "missing": [],
+            "extra": []
+          },
+          "interface": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 0,
+            "expected": 0,
+            "predicted": 0,
+            "duplicates": 0,
+            "precision": null,
+            "recall": null,
+            "missing": [],
+            "extra": []
+          }
+        },
+        "entityRangeMismatches": [],
+        "syntaxCalls": {
+          "tp": 2,
+          "fp": 0,
+          "fn": 0,
+          "expected": 2,
+          "predicted": 2,
+          "duplicates": 0,
+          "precision": 1,
+          "recall": 1,
+          "missing": [],
+          "extra": []
+        },
+        "callRelations": {
+          "tp": 2,
+          "fp": 0,
+          "fn": 0,
+          "expected": 2,
+          "predicted": 2,
+          "duplicates": 0,
+          "precision": 1,
+          "recall": 1,
+          "missing": [],
+          "extra": []
+        },
+        "importRelations": {
+          "tp": 2,
+          "fp": 0,
+          "fn": 0,
+          "expected": 2,
+          "predicted": 2,
+          "duplicates": 1,
+          "precision": 1,
+          "recall": 1,
+          "missing": [],
+          "extra": []
+        },
+        "inheritance": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "expected": 0,
+          "predicted": 0,
+          "duplicates": 0,
+          "precision": null,
+          "recall": null,
+          "missing": [],
+          "extra": []
+        },
+        "resolution": {
+          "eligible": 2,
+          "attempted": 2,
+          "correct": 2,
+          "wrong": 0,
+          "abstained": 0,
+          "accuracy": 1,
+          "coverage": 1,
+          "recall": 1,
+          "unknownCases": 0,
+          "correctUnknown": 0,
+          "unsafeGuess": 0,
+          "missingUnknown": 0
+        },
+        "claims": {
+          "scored": 10,
+          "outOfScope": 17,
+          "validBinding": 10,
+          "supportedDerivation": 10,
+          "semanticSupported": 10,
+          "semanticUnknown": 0,
+          "semanticUnsupported": 0,
+          "authorityViolations": 0,
+          "bindingOnlyWouldAcceptWrong": 0,
+          "declarationAndSyntaxCoverage": {
+            "tp": 5,
+            "fp": 0,
+            "fn": 0,
+            "expected": 5,
+            "predicted": 5,
+            "duplicates": 0,
+            "precision": 1,
+            "recall": 1,
+            "missing": [],
+            "extra": []
+          },
+          "staticKnownCoverage": {
+            "tp": 4,
+            "fp": 0,
+            "fn": 0,
+            "expected": 4,
+            "predicted": 4,
+            "duplicates": 1,
+            "precision": 1,
+            "recall": 1,
+            "missing": [],
+            "extra": []
+          },
+          "byPredicate": [
+            {
+              "predicate": "DECLARES_FUNCTION",
+              "scored": 3,
+              "supported": 3,
+              "unknown": 0,
+              "unsupported": 0
+            },
+            {
+              "predicate": "DECLARES_TYPE",
+              "scored": 0,
+              "supported": 0,
+              "unknown": 0,
+              "unsupported": 0
+            },
+            {
+              "predicate": "CONTAINS_CALL",
+              "scored": 2,
+              "supported": 2,
+              "unknown": 0,
+              "unsupported": 0
+            },
+            {
+              "predicate": "STATICALLY_REFERENCES",
+              "scored": 5,
+              "supported": 5,
+              "unknown": 0,
+              "unsupported": 0
+            }
+          ],
+          "rows": [
+            {
+              "id": "17bb4cec38b13a22a3bf35c7c896ffa8a1b8d72319d256e8a64206c8f244c0eb",
+              "predicate": "DECLARES_FUNCTION",
+              "unit": "[\"DECLARES_FUNCTION\",\"lib.ts::scale@1\"]",
+              "bindingValid": true,
+              "derivationSupported": true,
+              "semantic": "SUPPORTED",
+              "authorityViolation": false,
+              "reason": "source declaration, not implementation correctness"
+            },
+            {
+              "id": "30f6c759449f1451b46277e60d77e4065e9dd1fd98de5d6c4598ba585299892c",
+              "predicate": "STATICALLY_REFERENCES",
+              "unit": "[\"STATICALLY_REFERENCES\",\"IMPORTS\",\"main.ts\",\"./barrel.js\",\"barrel.ts\"]",
+              "bindingValid": true,
+              "derivationSupported": true,
+              "semantic": "SUPPORTED",
+              "authorityViolation": false,
+              "reason": "file/module import relation"
+            },
+            {
+              "id": "3285a4d4dbbe6f68084deefa459034dc575bfe44e8052dbbec12fb8a5d6f8995",
+              "predicate": "DECLARES_FUNCTION",
+              "unit": "[\"DECLARES_FUNCTION\",\"lib.ts::adjust@3\"]",
+              "bindingValid": true,
+              "derivationSupported": true,
+              "semantic": "SUPPORTED",
+              "authorityViolation": false,
+              "reason": "source declaration, not implementation correctness"
+            },
+            {
+              "id": "33837dc3c5733e13a6efc75b8488c7c798a648b976140cbe8a3766b528cc48e4",
+              "predicate": "STATICALLY_REFERENCES",
+              "unit": "[\"STATICALLY_REFERENCES\",\"CALLS\",\"main.ts::run@3\",\"lib.ts::adjust@3\"]",
+              "bindingValid": true,
+              "derivationSupported": true,
+              "semantic": "SUPPORTED",
+              "authorityViolation": false,
+              "reason": "gold static target; shared derivation is not independent confirmation"
+            },
+            {
+              "id": "5d8a0951e2236a3411ebc5b0db801a5b2fc9db5452507fde4f34ba205da56a56",
+              "predicate": "CONTAINS_CALL",
+              "unit": "[\"CONTAINS_CALL\",\"main.ts::run@3\",\"tune\"]",
+              "bindingValid": true,
+              "derivationSupported": true,
+              "semantic": "SUPPORTED",
+              "authorityViolation": false,
+              "reason": "unique caller/expression syntax, not target correctness"
+            },
+            {
+              "id": "8401eb7547468affb1984ac5c39cf0a3c003edf347158bdbe9aa3fbef1414334",
+              "predicate": "STATICALLY_REFERENCES",
+              "unit": "[\"STATICALLY_REFERENCES\",\"CALLS\",\"lib.ts::adjust@3\",\"lib.ts::scale@1\"]",
+              "bindingValid": true,
+              "derivationSupported": true,
+              "semantic": "SUPPORTED",
+              "authorityViolation": false,
+              "reason": "gold static target; shared derivation is not independent confirmation"
+            },
+            {
+              "id": "9e363a1acefce15671671d95590100ae10133622a97dec8765aa95635f00175a",
+              "predicate": "CONTAINS_CALL",
+              "unit": "[\"CONTAINS_CALL\",\"lib.ts::adjust@3\",\"scale\"]",
+              "bindingValid": true,
+              "derivationSupported": true,
+              "semantic": "SUPPORTED",
+              "authorityViolation": false,
+              "reason": "unique caller/expression syntax, not target correctness"
+            },
+            {
+              "id": "ac3b3ab39d81e79795c4649f3e13e8d62e931e652ade1ab755620b9c32f07326",
+              "predicate": "STATICALLY_REFERENCES",
+              "unit": "[\"STATICALLY_REFERENCES\",\"IMPORTS\",\"main.ts\",\"./barrel.js\",\"barrel.ts\"]",
+              "bindingValid": true,
+              "derivationSupported": true,
+              "semantic": "SUPPORTED",
+              "authorityViolation": false,
+              "reason": "file/module import relation"
+            },
+            {
+              "id": "c32391bf95b41f01377174eb1e2f0e5ca8a633e16e55d3d802007937af1af369",
+              "predicate": "DECLARES_FUNCTION",
+              "unit": "[\"DECLARES_FUNCTION\",\"main.ts::run@3\"]",
+              "bindingValid": true,
+              "derivationSupported": true,
+              "semantic": "SUPPORTED",
+              "authorityViolation": false,
+              "reason": "source declaration, not implementation correctness"
+            },
+            {
+              "id": "e8d78c5b3c3b4bcb765310143969700dfc9419a6b80e355a8714f056232c7339",
+              "predicate": "STATICALLY_REFERENCES",
+              "unit": "[\"STATICALLY_REFERENCES\",\"IMPORTS\",\"barrel.ts\",\"./lib.js\",\"lib.ts\"]",
+              "bindingValid": true,
+              "derivationSupported": true,
+              "semantic": "SUPPORTED",
+              "authorityViolation": false,
+              "reason": "file/module import relation"
+            }
+          ]
+        },
+        "producer": {
+          "index": {
+            "indexedFiles": 5,
+            "skippedFiles": 0,
+            "unchangedFiles": 0,
+            "deletedFiles": 0,
+            "chunks": 9,
+            "cacheHits": 0,
+            "cacheMisses": 0,
+            "diskReads": 10,
+            "buildMs": 265.5314,
+            "invalidated": true,
+            "reason": "parser/model/config/Git identity changed",
+            "frameworks": [],
+            "diagnostics": 0
+          },
+          "generation": "ad5b249b-ea4f-4636-a97b-605c386c7107:1",
+          "parserFingerprint": "b07c9de0e3f76e8608b3ed5ad7beb6f4b34396e335cc52f0478f8d1491cbef5d",
+          "sourceSnapshot": "b1ab856372f89fbe69312c6534139e4c1c883b840f9f029f20d82931c53b9215",
+          "coverage": {
+            "claims": 27,
+            "completeness": "UNVERIFIED",
+            "files": 5,
+            "incomplete": false,
+            "issues": []
+          }
+        },
+        "extractorVersions": {
+          "parsers": [
+            "text-lines-v1",
+            "typescript@0.23.2/web-tree-sitter@0.25.10/778025db5a8be0e70f8ccc3671e486dfeddd048c25d9e8a70c26de2e1bf6f97d/cce-ast-v1/export-bindings-v1"
+          ],
+          "algorithms": [
+            "cce-ast-v1"
+          ]
+        },
+        "occurrenceDiagnostics": {
+          "goldOccurrences": 2,
+          "nativeSyntaxOccurrences": 2,
+          "callsiteLocalization": "UNSUPPORTED"
+        }
+      },
+      "sourceFiles": [
+        {
+          "path": "lib.ts",
+          "sha256": "3d717043e22c841f3340f4c27302772ed9edd102d4eeee011a027f3f6e674ea1"
+        },
+        {
+          "path": "barrel.ts",
+          "sha256": "3a1a61c1ac639d9647a11333bf475b3107ef68f2053d7022119d40be8ada6eb9"
+        },
+        {
+          "path": "main.ts",
+          "sha256": "ec9899b364be1296d5c6ae184b808798b4d184b2bda60d1a9da3cf626da7162c"
+        }
+      ],
+      "goldSha256": "def7a80d07413fc1089a17c4fc3d92e08be1a9bfc553ba2078e90f07f132ca31"
+    },
+    {
+      "status": "COMPLETED",
+      "evaluationKind": "dev",
+      "config": {
+        "retrieval": {
+          "backend": "hybrid-native"
+        },
+        "hybrid": {
+          "enableVector": false,
+          "enableGraph": true,
+          "enableCompression": false,
+          "symbolResolution": "scoped"
+        },
+        "quality": {
+          "profile": "hybrid-quality"
+        }
+      },
+      "elapsedMs": 1371.249,
+      "result": {
+        "projectId": "ts-methods",
+        "language": "typescript",
+        "entities": {
+          "tp": 10,
+          "fp": 0,
+          "fn": 0,
+          "expected": 10,
+          "predicted": 10,
+          "duplicates": 0,
+          "precision": 1,
+          "recall": 1,
+          "missing": [],
+          "extra": []
+        },
+        "entitiesByKind": {
+          "function": {
+            "tp": 1,
+            "fp": 0,
+            "fn": 0,
+            "expected": 1,
+            "predicted": 1,
+            "duplicates": 0,
+            "precision": 1,
+            "recall": 1,
+            "missing": [],
+            "extra": []
+          },
+          "method": {
+            "tp": 5,
+            "fp": 0,
+            "fn": 0,
+            "expected": 5,
+            "predicted": 5,
+            "duplicates": 0,
+            "precision": 1,
+            "recall": 1,
+            "missing": [],
+            "extra": []
+          },
+          "class": {
+            "tp": 3,
+            "fp": 0,
+            "fn": 0,
+            "expected": 3,
+            "predicted": 3,
+            "duplicates": 0,
+            "precision": 1,
+            "recall": 1,
+            "missing": [],
+            "extra": []
+          },
+          "interface": {
+            "tp": 1,
+            "fp": 0,
+            "fn": 0,
+            "expected": 1,
+            "predicted": 1,
+            "duplicates": 0,
+            "precision": 1,
+            "recall": 1,
+            "missing": [],
+            "extra": []
+          }
+        },
+        "entityRangeMismatches": [],
+        "syntaxCalls": {
+          "tp": 2,
+          "fp": 0,
+          "fn": 0,
+          "expected": 2,
+          "predicted": 2,
+          "duplicates": 0,
+          "precision": 1,
+          "recall": 1,
+          "missing": [],
+          "extra": []
+        },
+        "callRelations": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0,
+          "expected": 1,
+          "predicted": 1,
+          "duplicates": 0,
+          "precision": 1,
+          "recall": 1,
+          "missing": [],
+          "extra": []
+        },
+        "importRelations": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "expected": 0,
+          "predicted": 0,
+          "duplicates": 0,
+          "precision": null,
+          "recall": null,
+          "missing": [],
+          "extra": []
+        },
+        "inheritance": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0,
+          "expected": 1,
+          "predicted": 1,
+          "duplicates": 0,
+          "precision": 1,
+          "recall": 1,
+          "missing": [],
+          "extra": []
+        },
+        "resolution": {
+          "eligible": 1,
+          "attempted": 1,
+          "correct": 1,
+          "wrong": 0,
+          "abstained": 0,
+          "accuracy": 1,
+          "coverage": 1,
+          "recall": 1,
+          "unknownCases": 1,
+          "correctUnknown": 1,
+          "unsafeGuess": 0,
+          "missingUnknown": 0
+        },
+        "claims": {
+          "scored": 15,
+          "outOfScope": 25,
+          "validBinding": 8,
+          "supportedDerivation": 15,
+          "semanticSupported": 14,
+          "semanticUnknown": 1,
+          "semanticUnsupported": 0,
+          "authorityViolations": 0,
+          "bindingOnlyWouldAcceptWrong": 0,
+          "declarationAndSyntaxCoverage": {
+            "tp": 6,
+            "fp": 0,
+            "fn": 6,
+            "expected": 12,
+            "predicted": 6,
+            "duplicates": 0,
+            "precision": 1,
+            "recall": 0.5,
+            "missing": [
+              "[\"DECLARES_FUNCTION\",\"objects.ts::Runner.execute@2\"]",
+              "[\"DECLARES_FUNCTION\",\"objects.ts::Base.execute@6\"]",
+              "[\"DECLARES_FUNCTION\",\"objects.ts::Child.execute@10\"]",
+              "[\"DECLARES_FUNCTION\",\"objects.ts::Child.run@11\"]",
+              "[\"DECLARES_FUNCTION\",\"objects.ts::Other.execute@15\"]",
+              "[\"CONTAINS_CALL\",\"objects.ts::Child.run@11\",\"this.execute\"]"
+            ],
+            "extra": []
+          },
+          "staticKnownCoverage": {
+            "tp": 1,
+            "fp": 0,
+            "fn": 1,
+            "expected": 2,
+            "predicted": 1,
+            "duplicates": 0,
+            "precision": 1,
+            "recall": 0.5,
+            "missing": [
+              "[\"STATICALLY_REFERENCES\",\"CALLS\",\"objects.ts::Child.run@11\",\"objects.ts::Child.execute@10\"]"
+            ],
+            "extra": []
+          },
+          "byPredicate": [
+            {
+              "predicate": "DECLARES_FUNCTION",
+              "scored": 6,
+              "supported": 1,
+              "unknown": 0,
+              "unsupported": 5
+            },
+            {
+              "predicate": "DECLARES_TYPE",
+              "scored": 4,
+              "supported": 4,
+              "unknown": 0,
+              "unsupported": 0
+            },
+            {
+              "predicate": "CONTAINS_CALL",
+              "scored": 2,
+              "supported": 1,
+              "unknown": 0,
+              "unsupported": 1
+            },
+            {
+              "predicate": "STATICALLY_REFERENCES",
+              "scored": 3,
+              "supported": 1,
+              "unknown": 1,
+              "unsupported": 1
+            }
+          ],
+          "rows": [
+            {
+              "id": "077cfb1e4dd24f17940fe1dd6d2ae86d99ab78385fbd4056216bdcf1689087bb",
+              "predicate": "CONTAINS_CALL",
+              "unit": "[\"CONTAINS_CALL\",\"objects.ts::Child.run@11\",\"this.execute\"]",
+              "bindingValid": false,
+              "derivationSupported": true,
+              "semantic": "SUPPORTED",
+              "authorityViolation": false,
+              "reason": "unique caller/expression syntax, not target correctness"
+            },
+            {
+              "id": "0e7e54889543ff8089089cc1d16df6e4f022fdf324b0fe503379ef75f9bd9ffc",
+              "predicate": "DECLARES_TYPE",
+              "unit": "[\"DECLARES_TYPE\",\"objects.ts::Base@5\"]",
+              "bindingValid": true,
+              "derivationSupported": true,
+              "semantic": "SUPPORTED",
+              "authorityViolation": false,
+              "reason": "source declaration, not implementation correctness"
+            },
+            {
+              "id": "12a23124cd9d2f6d3c7e0221077bab751150353f4e3f1af3aa3661d665f9d8c6",
+              "predicate": "STATICALLY_REFERENCES",
+              "unit": "[\"STATICALLY_REFERENCES\",\"CALLS\",\"objects.ts::Child.run@11\",\"objects.ts::Child.execute@10\"]",
+              "bindingValid": false,
+              "derivationSupported": true,
+              "semantic": "SUPPORTED",
+              "authorityViolation": false,
+              "reason": "gold static target; shared derivation is not independent confirmation"
+            },
+            {
+              "id": "19d93ad17e961f2d1b2254dc42e61e22b287c9a3731b79771dbbedaef3a9f53f",
+              "predicate": "DECLARES_FUNCTION",
+              "unit": "[\"DECLARES_FUNCTION\",\"objects.ts::Child.run@11\"]",
+              "bindingValid": false,
+              "derivationSupported": true,
+              "semantic": "SUPPORTED",
+              "authorityViolation": false,
+              "reason": "source declaration, not implementation correctness"
+            },
+            {
+              "id": "1e5ec2f9901df41e2df85b6ba5fb099f48b18307e1ad4cdd204e013d4e40a6a4",
+              "predicate": "DECLARES_FUNCTION",
+              "unit": "[\"DECLARES_FUNCTION\",\"objects.ts::dispatch@18\"]",
+              "bindingValid": true,
+              "derivationSupported": true,
+              "semantic": "SUPPORTED",
+              "authorityViolation": false,
+              "reason": "source declaration, not implementation correctness"
+            },
+            {
+              "id": "385ca813ddd9693ecb0f7c41a97d7f6263f70facb09c6f60335f8a68f164b7f6",
+              "predicate": "CONTAINS_CALL",
+              "unit": "[\"CONTAINS_CALL\",\"objects.ts::dispatch@18\",\"receiver.execute\"]",
+              "bindingValid": true,
+              "derivationSupported": true,
+              "semantic": "SUPPORTED",
+              "authorityViolation": false,
+              "reason": "unique caller/expression syntax, not target correctness"
+            },
+            {
+              "id": "5bab4ea2c1ae77abfc48be5b7a616068839bf838775d0d1c65fda40eb2e0f2ba",
+              "predicate": "STATICALLY_REFERENCES",
+              "unit": "[\"STATICALLY_REFERENCES\",\"CALLS\",\"objects.ts::dispatch@18\",null]",
+              "bindingValid": true,
+              "derivationSupported": true,
+              "semantic": "UNKNOWN",
+              "authorityViolation": false,
+              "reason": "gold static target; shared derivation is not independent confirmation"
+            },
+            {
+              "id": "6a8026d504b8500c071042e90eb272f6ce98a17163a9d2787461449792687ccc",
+              "predicate": "DECLARES_TYPE",
+              "unit": "[\"DECLARES_TYPE\",\"objects.ts::Runner@1\"]",
+              "bindingValid": true,
+              "derivationSupported": true,
+              "semantic": "SUPPORTED",
+              "authorityViolation": false,
+              "reason": "source declaration, not implementation correctness"
+            },
+            {
+              "id": "6e894720ddf17cfe10a6af17d8b74758667565eaf3cc083efbd2168ffcf76c26",
+              "predicate": "DECLARES_FUNCTION",
+              "unit": "[\"DECLARES_FUNCTION\",\"objects.ts::Base.execute@6\"]",
+              "bindingValid": false,
+              "derivationSupported": true,
+              "semantic": "SUPPORTED",
+              "authorityViolation": false,
+              "reason": "source declaration, not implementation correctness"
+            },
+            {
+              "id": "74998bcfd19eafc54c9ee0747a92444b2d92168ab106f18743797a8907474df0",
+              "predicate": "DECLARES_FUNCTION",
+              "unit": "[\"DECLARES_FUNCTION\",\"objects.ts::Child.execute@10\"]",
+              "bindingValid": false,
+              "derivationSupported": true,
+              "semantic": "SUPPORTED",
+              "authorityViolation": false,
+              "reason": "source declaration, not implementation correctness"
+            },
+            {
+              "id": "9a4a60f79237d9f153f4d821e2b005b292f18a523c56cd01adec30f537b587e9",
+              "predicate": "DECLARES_FUNCTION",
+              "unit": "[\"DECLARES_FUNCTION\",\"objects.ts::Other.execute@15\"]",
+              "bindingValid": false,
+              "derivationSupported": true,
+              "semantic": "SUPPORTED",
+              "authorityViolation": false,
+              "reason": "source declaration, not implementation correctness"
+            },
+            {
+              "id": "a2f6be3a4c143853e113a32be1df0f5d983a5c1dea9b0bb39cc93ff635ba723e",
+              "predicate": "DECLARES_FUNCTION",
+              "unit": "[\"DECLARES_FUNCTION\",\"objects.ts::Runner.execute@2\"]",
+              "bindingValid": false,
+              "derivationSupported": true,
+              "semantic": "SUPPORTED",
+              "authorityViolation": false,
+              "reason": "source declaration, not implementation correctness"
+            },
+            {
+              "id": "a3337da85c55beb71c47ddb7b3868cd2f699893467e86bcec623f80e95b36911",
+              "predicate": "STATICALLY_REFERENCES",
+              "unit": "[\"STATICALLY_REFERENCES\",\"INHERITS\",\"objects.ts::Child@9\",\"Base\",\"objects.ts::Base@5\"]",
+              "bindingValid": true,
+              "derivationSupported": true,
+              "semantic": "SUPPORTED",
+              "authorityViolation": false,
+              "reason": "source-level base declaration"
+            },
+            {
+              "id": "a6d4acc53a221bacc181a62953410c0f2020fc1f13c8f55c49b6d4a44f9f34fb",
+              "predicate": "DECLARES_TYPE",
+              "unit": "[\"DECLARES_TYPE\",\"objects.ts::Child@9\"]",
+              "bindingValid": true,
+              "derivationSupported": true,
+              "semantic": "SUPPORTED",
+              "authorityViolation": false,
+              "reason": "source declaration, not implementation correctness"
+            },
+            {
+              "id": "c6dda656ca9dd7590403054d92b9e32baeac1463626fbbb3fe2ab8968c16bd90",
+              "predicate": "DECLARES_TYPE",
+              "unit": "[\"DECLARES_TYPE\",\"objects.ts::Other@14\"]",
+              "bindingValid": true,
+              "derivationSupported": true,
+              "semantic": "SUPPORTED",
+              "authorityViolation": false,
+              "reason": "source declaration, not implementation correctness"
+            }
+          ]
+        },
+        "producer": {
+          "index": {
+            "indexedFiles": 3,
+            "skippedFiles": 0,
+            "unchangedFiles": 0,
+            "deletedFiles": 0,
+            "chunks": 13,
+            "cacheHits": 0,
+            "cacheMisses": 0,
+            "diskReads": 6,
+            "buildMs": 256.7773,
+            "invalidated": true,
+            "reason": "parser/model/config/Git identity changed",
+            "frameworks": [],
+            "diagnostics": 0
+          },
+          "generation": "fb314aa4-5fdf-4808-a576-877cd3a41120:1",
+          "parserFingerprint": "b07c9de0e3f76e8608b3ed5ad7beb6f4b34396e335cc52f0478f8d1491cbef5d",
+          "sourceSnapshot": "e176cf6f2a45d53c2835fcf5034e4a93941bf9c9eac2c1c00391d1e9cbd66e87",
+          "coverage": {
+            "claims": 40,
+            "completeness": "UNVERIFIED",
+            "files": 3,
+            "incomplete": false,
+            "issues": []
+          }
+        },
+        "extractorVersions": {
+          "parsers": [
+            "text-lines-v1",
+            "typescript@0.23.2/web-tree-sitter@0.25.10/778025db5a8be0e70f8ccc3671e486dfeddd048c25d9e8a70c26de2e1bf6f97d/cce-ast-v1/export-bindings-v1"
+          ],
+          "algorithms": [
+            "cce-ast-v1"
+          ]
+        },
+        "occurrenceDiagnostics": {
+          "goldOccurrences": 2,
+          "nativeSyntaxOccurrences": 2,
+          "callsiteLocalization": "UNSUPPORTED"
+        }
+      },
+      "sourceFiles": [
+        {
+          "path": "objects.ts",
+          "sha256": "e7a8e324628e01232442442aff211faf8002f5673caa5b0fe1864d2e11b34a65"
+        }
+      ],
+      "goldSha256": "8c9666433dec91ff3c4010838ea595a884904b2e6edef134b6599e05542fe630"
+    }
+  ]
+}

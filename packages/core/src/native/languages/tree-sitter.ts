@@ -6,7 +6,7 @@ import { promisify } from 'node:util';
 import { Parser, Language, type Node } from 'web-tree-sitter';
 import { sha256 } from '../../workspace.ts';
 import { CHUNKING_VERSION, emptySyntax, symbolId, TextLanguageAdapter } from '../registry.ts';
-import type { CodeChunk, LanguageAdapter, ParsedFile, ImportFact, CallFact, ExpressionFact, SyntaxFacts } from '../contracts.ts';
+import type { CodeChunk, LanguageAdapter, ParsedFile, ImportFact, CallFact, ExpressionFact, SyntaxFacts, CallableDeclarationFact } from '../contracts.ts';
 const read = promisify(readFile);
 const assets = new URL('../../../assets/grammars/', import.meta.url);
 const manifest = JSON.parse(readFileSync(new URL('manifest.json', assets), 'utf8')) as {
@@ -17,8 +17,9 @@ const languages = new Map<string, Promise<Language>>();
 export interface Declaration {
   name: string; kind: string; definition: Node; display: Node; body: Node | null;
   decorators: string[]; bases: string[]; async: boolean;
+  callable?: CallableDeclarationFact;
 }
-export interface ExportBinding {name:string;local:string|null;module:string|null;imported:string|null}
+export interface ExportBinding {name:string;local:string|null;module:string|null;imported:string|null;typeOnly?:boolean;overloadSignature?:boolean}
 export abstract class TreeSitterAdapter implements LanguageAdapter {
   abstract readonly id: string;
   abstract detects(file: string): boolean;
@@ -30,6 +31,8 @@ export abstract class TreeSitterAdapter implements LanguageAdapter {
   protected abstract call(node: Node): CallFact | null;
   protected abstract expression(node: Node): ExpressionFact;
   protected exports(_node:Node):ExportBinding[]{return[];}
+  protected boundNames(_node:Node|null):string[]{return[];}
+  protected bindings(_node:Node):string[]{return[];}
   protected get bindingTracking():boolean{return false;}
   get version(): string {
     const record = manifest.grammars.find(r => r.language === this.id);
@@ -87,7 +90,8 @@ export abstract class TreeSitterAdapter implements LanguageAdapter {
           scope.signature = d.body ? source.slice(d.display.startIndex, d.body.startIndex).trimEnd() : d.display.text;
           scope.metadata.signatureBounds = { start: d.definition.startIndex, end: d.body?.startIndex ?? d.definition.endIndex };
           scope.syntax.bases = d.bases; scope.syntax.decorators = d.decorators; scope.metadata.async = d.async;
-          if(this.bindingTracking)scope.metadata.parameterNames=named(field(d.definition,'parameters')).flatMap(n=>{const m=/^(?:\.{3}|\*{0,2})([A-Za-z_$][\w$]*)/.exec(n.text);return m?[m[1]!]:[];});
+          if(this.bindingTracking&&d.callable)scope.callable=d.callable;
+          if(this.bindingTracking)scope.metadata.parameterNames=named(field(d.definition,'parameters')).flatMap(n=>this.boundNames(n));
           const statement = d.body?.firstNamedChild;
           if (statement?.type === 'expression_statement' && statement.firstNamedChild?.type === 'string') scope.docstring = this.expression(statement.firstNamedChild).value ?? statement.text;
           else {
@@ -102,9 +106,12 @@ export abstract class TreeSitterAdapter implements LanguageAdapter {
           scope = make(target, 'import', label, parent); scope.syntax.imports = imported;
           module.syntax.imports.push(...imported);
         }
+        if(this.bindingTracking&&!declaration&&['function','method'].includes(parent.kind)){
+          const names=this.bindings(target);
+          if(names.length)parent.metadata.localNames=[...new Set([...(parent.metadata.localNames as string[]??[]),...names])];
+        }
         const assignment = this.assignment(target);
         if (assignment) {
-          if(this.bindingTracking&&!declaration&&['function','method'].includes(parent.kind)&&/^[A-Za-z_$][\w$]*$/.test(assignment.target))parent.metadata.localNames=[...(parent.metadata.localNames as string[]??[]),assignment.target];
           if (!declaration && ['module', 'class', 'interface'].includes(parent.kind)) scope = make(target, 'property', assignment.target, parent);
           scope.syntax.assignment = assignment;
         }

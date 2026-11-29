@@ -1,0 +1,531 @@
+{
+  "schemaVersion": 2,
+  "split": "heldout",
+  "date": "2026-11-28",
+  "origin": "authored",
+  "license": "Apache-2.0",
+  "authorId": "codex-root-unseen-v3",
+  "status": "PREPARED_UNREVIEWED",
+  "reviewPath": "review.json",
+  "thresholds": {
+    "resolvedPrecision": 1,
+    "eligibleRecall": 0.8,
+    "claimSupportPrecision": 1,
+    "unsafeGuesses": 0,
+    "authorityViolations": 0,
+    "minEligible": 20,
+    "minUnknown": 12
+  },
+  "cases": [
+    {
+      "id": "py-unpack",
+      "language": "python",
+      "categories": [
+        "shadowing",
+        "dynamic-calls"
+      ],
+      "stages": [
+        {
+          "id": "s0",
+          "files": [
+            {
+              "path": "tasks.py",
+              "modulePrefix": "tasks",
+              "sha256": "6b5525662ed6869bfc1a16083fb75f7ef5fe4210a20cf10f3f320b012b8c4020",
+              "artifact": "py-unpack/s0/source/tasks.py"
+            }
+          ],
+          "goldPath": "py-unpack/s0/gold.json",
+          "goldSha256": "f0d01c871c1b0e1ef983cce5d9899ffc2e304f4a4d72e17706580b32e2c6c8a3",
+          "transition": null
+        }
+      ]
+    },
+    {
+      "id": "ts-unpack",
+      "language": "typescript",
+      "categories": [
+        "shadowing",
+        "dynamic-calls"
+      ],
+      "stages": [
+        {
+          "id": "s0",
+          "files": [
+            {
+              "path": "tasks.ts",
+              "modulePrefix": "tasks",
+              "sha256": "00a130976589718ae23f4cd98efe3638c3f34aa899f5b34e486d980769fc2724",
+              "artifact": "ts-unpack/s0/source/tasks.ts"
+            }
+          ],
+          "goldPath": "ts-unpack/s0/gold.json",
+          "goldSha256": "52359fd73e7f07e900a9f809b9244e6ecab9d0eed7458cfb46aac5229b11810a",
+          "transition": null
+        }
+      ]
+    },
+    {
+      "id": "py-receiver",
+      "language": "python",
+      "categories": [
+        "methods",
+        "dynamic-calls"
+      ],
+      "stages": [
+        {
+          "id": "s0",
+          "files": [
+            {
+              "path": "channel.py",
+              "modulePrefix": "channel",
+              "sha256": "d90e6317c057b6b006021aabb235b705d8c6fe206227037c5801c8ea656bdc1d",
+              "artifact": "py-receiver/s0/source/channel.py"
+            }
+          ],
+          "goldPath": "py-receiver/s0/gold.json",
+          "goldSha256": "adc9b679a3eecd3261bf100554553062884611395df5b9633caa33ad2d4777f4",
+          "transition": null
+        }
+      ]
+    },
+    {
+      "id": "ts-modifiers",
+      "language": "typescript",
+      "categories": [
+        "methods",
+        "dynamic-calls"
+      ],
+      "stages": [
+        {
+          "id": "s0",
+          "files": [
+            {
+              "path": "channel.ts",
+              "modulePrefix": "channel",
+              "sha256": "5600fdd29623b76387ed957ffbfdeb380a1d8ebc1f481b61a5850ccfbe3f7ec0",
+              "artifact": "ts-modifiers/s0/source/channel.ts"
+            }
+          ],
+          "goldPath": "ts-modifiers/s0/gold.json",
+          "goldSha256": "6f3d3c302d8b988491237c145d878664e00b35a2b17f3ae3b3c066bf026f0ba0",
+          "transition": null
+        }
+      ]
+    },
+    {
+      "id": "py-route",
+      "language": "python",
+      "categories": [
+        "imports-exports",
+        "dynamic-calls"
+      ],
+      "stages": [
+        {
+          "id": "s0",
+          "files": [
+            {
+              "path": "impl.py",
+              "modulePrefix": "impl",
+              "sha256": "bbc6b3407b10d0ee91359ec9dd25cc6eb29055ec17d83e7e20f1d25c3ff3819c",
+              "artifact": "py-route/s0/source/impl.py"
+            },
+            {
+              "path": "bridge.py",
+              "modulePrefix": "bridge",
+              "sha256": "cc9011eca83a6dc5938724c0df2d60dabb5dbecb4f8d2a7c7f5376bffe923be6",
+              "artifact": "py-route/s0/source/bridge.py"
+            },
+            {
+              "path": "entry.py",
+              "modulePrefix": "entry",
+              "sha256": "a5887b042c1bc94820d4f4a5570782045bcc27ad51821cb7eccae47763cd26dd",
+              "artifact": "py-route/s0/source/entry.py"
+            }
+          ],
+          "goldPath": "py-route/s0/gold.json",
+          "goldSha256": "091807c1ec2b960c957db8a60fdb9a6ad03e0ac4affaa88705b993a44a687ded",
+          "transition": null
+        }
+      ]
+    },
+    {
+      "id": "ts-route",
+      "language": "typescript",
+      "categories": [
+        "imports-exports",
+        "methods"
+      ],
+      "stages": [
+        {
+          "id": "s0",
+          "files": [
+            {
+              "path": "impl.ts",
+              "modulePrefix": "impl",
+              "sha256": "0316efdb20f8076ddb0ed6a73d2cd5a92371c591e2122e06dba4e96146c33f92",
+              "artifact": "ts-route/s0/source/impl.ts"
+            },
+            {
+              "path": "bridge.ts",
+              "modulePrefix": "bridge",
+              "sha256": "4127fde0480be38532f357840a1219a92fda0668046364aa14cca2c2d721a6aa",
+              "artifact": "ts-route/s0/source/bridge.ts"
+            },
+            {
+              "path": "entry.ts",
+              "modulePrefix": "entry",
+              "sha256": "d5c52d8cc2d63a74098c760dcde8106bea663a75f0c29edbd56c2deec529d6ad",
+              "artifact": "ts-route/s0/source/entry.ts"
+            }
+          ],
+          "goldPath": "ts-route/s0/gold.json",
+          "goldSha256": "4c554d4fac2773837eda5db8475f6e4c3aa660bd0c09673c49a38b015e676f2c",
+          "transition": null
+        }
+      ]
+    },
+    {
+      "id": "py-descriptor",
+      "language": "python",
+      "categories": [
+        "methods",
+        "dynamic-calls"
+      ],
+      "stages": [
+        {
+          "id": "s0",
+          "files": [
+            {
+              "path": "mailbox.py",
+              "modulePrefix": "mailbox",
+              "sha256": "923288a441803b3acbb35b1a063aab25d0e2588f70b5ca8c7d6d278cc4901fb6",
+              "artifact": "py-descriptor/s0/source/mailbox.py"
+            }
+          ],
+          "goldPath": "py-descriptor/s0/gold.json",
+          "goldSha256": "1b09d4cccbe1d64e19ecdcd11f52be135deee03b2790c5a930c6ee1c3d646c79",
+          "transition": null
+        }
+      ]
+    },
+    {
+      "id": "ts-overloads",
+      "language": "typescript",
+      "categories": [
+        "imports-exports",
+        "dynamic-calls"
+      ],
+      "stages": [
+        {
+          "id": "s0",
+          "files": [
+            {
+              "path": "format.ts",
+              "modulePrefix": "format",
+              "sha256": "a3b2c433f44158b70144c28a73c932b7c1d357f61f20ee98bc6982f11e128c45",
+              "artifact": "ts-overloads/s0/source/format.ts"
+            }
+          ],
+          "goldPath": "ts-overloads/s0/gold.json",
+          "goldSha256": "e58bdb58094ed9cd4a0988b029e2295e176502ada5d7a38ea1a7c3db30aa0c86",
+          "transition": null
+        }
+      ]
+    },
+    {
+      "id": "py-base-scope",
+      "language": "python",
+      "categories": [
+        "methods",
+        "dynamic-calls",
+        "shadowing"
+      ],
+      "stages": [
+        {
+          "id": "s0",
+          "files": [
+            {
+              "path": "scope.py",
+              "modulePrefix": "scope",
+              "sha256": "adb471d6bd98c89e1172a267abed853975997a08c996ecf824196bd25dc13dfd",
+              "artifact": "py-base-scope/s0/source/scope.py"
+            }
+          ],
+          "goldPath": "py-base-scope/s0/gold.json",
+          "goldSha256": "caad57e5e5da4699126e2cc3e2015dc54e141526390be3d8d39a5e2bb748a435",
+          "transition": null
+        }
+      ]
+    },
+    {
+      "id": "ts-type-value",
+      "language": "typescript",
+      "categories": [
+        "imports-exports",
+        "methods",
+        "dynamic-calls"
+      ],
+      "stages": [
+        {
+          "id": "s0",
+          "files": [
+            {
+              "path": "base.ts",
+              "modulePrefix": "base",
+              "sha256": "0af9e5ca2d91ebda9bbcb07e85da8da55f44b6cd41b17b92ff99b5a14c97b514",
+              "artifact": "ts-type-value/s0/source/base.ts"
+            },
+            {
+              "path": "entry.ts",
+              "modulePrefix": "entry",
+              "sha256": "ba0db929c8024e1b799a589dea93b006dbc06617a1d50d49e419cce01f027a29",
+              "artifact": "ts-type-value/s0/source/entry.ts"
+            }
+          ],
+          "goldPath": "ts-type-value/s0/gold.json",
+          "goldSha256": "2ffb55ce12432ff6f78e31e5214a0ebae41e2195a6edad5df0a2bff6b74ea3cd",
+          "transition": null
+        }
+      ]
+    },
+    {
+      "id": "py-base-history",
+      "language": "python",
+      "categories": [
+        "identity",
+        "freshness"
+      ],
+      "stages": [
+        {
+          "id": "s0",
+          "files": [
+            {
+              "path": "base.py",
+              "modulePrefix": "base",
+              "sha256": "739e2c2caab4083af4ca707fd57fd0aabe14827b72ecac9b434711d308cdec66",
+              "artifact": "py-base-history/s0/source/base.py"
+            },
+            {
+              "path": "facade.py",
+              "modulePrefix": "facade",
+              "sha256": "7aba81ed1c6eecc34b1ef4e6a74bf9f8e2f0fa1f54be625fe752bdec62b48d15",
+              "artifact": "py-base-history/s0/source/facade.py"
+            },
+            {
+              "path": "caller.py",
+              "modulePrefix": "caller",
+              "sha256": "feffd6ce352710b01eb04ac309a408574948317c31ab21c5f1298163e7dcc3f0",
+              "artifact": "py-base-history/s0/source/caller.py"
+            }
+          ],
+          "goldPath": "py-base-history/s0/gold.json",
+          "goldSha256": "e93c98387c72ca7e8bf1443b1b97d707c295d4759d5efc6baea9a8ddf32c8de8",
+          "transition": null
+        },
+        {
+          "id": "s1",
+          "files": [
+            {
+              "path": "foundation.py",
+              "modulePrefix": "foundation",
+              "sha256": "739e2c2caab4083af4ca707fd57fd0aabe14827b72ecac9b434711d308cdec66",
+              "artifact": "py-base-history/s1/source/foundation.py"
+            },
+            {
+              "path": "facade.py",
+              "modulePrefix": "facade",
+              "sha256": "fe9f07599034869f2be173e4cd1d5606888d3acf7f4720e73ab6f87f53480ebd",
+              "artifact": "py-base-history/s1/source/facade.py"
+            },
+            {
+              "path": "caller.py",
+              "modulePrefix": "caller",
+              "sha256": "feffd6ce352710b01eb04ac309a408574948317c31ab21c5f1298163e7dcc3f0",
+              "artifact": "py-base-history/s1/source/caller.py"
+            }
+          ],
+          "goldPath": "py-base-history/s1/gold.json",
+          "goldSha256": "2e1292d2e100037ea3ef8100f145796749223edba3b93de2792c3337c58d08a3",
+          "transition": {
+            "kind": "move",
+            "unchanged": [
+              "caller.py"
+            ],
+            "absent": [
+              "base.py"
+            ]
+          }
+        },
+        {
+          "id": "s2",
+          "files": [
+            {
+              "path": "foundation.py",
+              "modulePrefix": "foundation",
+              "sha256": "97db5c13dca8322328d2500374ad079ed7af6d02d6195dcd2a7d0167029e59a7",
+              "artifact": "py-base-history/s2/source/foundation.py"
+            },
+            {
+              "path": "facade.py",
+              "modulePrefix": "facade",
+              "sha256": "fe9f07599034869f2be173e4cd1d5606888d3acf7f4720e73ab6f87f53480ebd",
+              "artifact": "py-base-history/s2/source/facade.py"
+            },
+            {
+              "path": "caller.py",
+              "modulePrefix": "caller",
+              "sha256": "feffd6ce352710b01eb04ac309a408574948317c31ab21c5f1298163e7dcc3f0",
+              "artifact": "py-base-history/s2/source/caller.py"
+            }
+          ],
+          "goldPath": "py-base-history/s2/gold.json",
+          "goldSha256": "7d08e06a44d88e372424d861a88085372030b5ae939c29007e133c984e8f1ce4",
+          "transition": {
+            "kind": "dependency-change",
+            "unchanged": [
+              "caller.py",
+              "facade.py"
+            ],
+            "absent": []
+          }
+        },
+        {
+          "id": "s3",
+          "files": [
+            {
+              "path": "foundation.py",
+              "modulePrefix": "foundation",
+              "sha256": "262065cc03fed4c419933b8ce5b9e78db213e241aa17f152c7d0860f331131a3",
+              "artifact": "py-base-history/s3/source/foundation.py"
+            },
+            {
+              "path": "facade.py",
+              "modulePrefix": "facade",
+              "sha256": "fe9f07599034869f2be173e4cd1d5606888d3acf7f4720e73ab6f87f53480ebd",
+              "artifact": "py-base-history/s3/source/facade.py"
+            },
+            {
+              "path": "caller.py",
+              "modulePrefix": "caller",
+              "sha256": "feffd6ce352710b01eb04ac309a408574948317c31ab21c5f1298163e7dcc3f0",
+              "artifact": "py-base-history/s3/source/caller.py"
+            }
+          ],
+          "goldPath": "py-base-history/s3/gold.json",
+          "goldSha256": "9c8ff871a10709b9fbaf1267c575abf0e1521f3013b23a9aebc0abf44dc88656",
+          "transition": {
+            "kind": "recreate",
+            "unchanged": [
+              "caller.py",
+              "facade.py"
+            ],
+            "absent": []
+          }
+        }
+      ]
+    },
+    {
+      "id": "ts-base-history",
+      "language": "typescript",
+      "categories": [
+        "freshness",
+        "imports-exports"
+      ],
+      "stages": [
+        {
+          "id": "s0",
+          "files": [
+            {
+              "path": "roots.ts",
+              "modulePrefix": "roots",
+              "sha256": "f6f35ea6130de846f5aa773df7156fc6e0da800df9e54d9c9a78c32427cd26e7",
+              "artifact": "ts-base-history/s0/source/roots.ts"
+            },
+            {
+              "path": "facade.ts",
+              "modulePrefix": "facade",
+              "sha256": "4f601ffaa556ccb15cbd3da2bec1402bab19f28f2241a9feb5d857b949a3e88b",
+              "artifact": "ts-base-history/s0/source/facade.ts"
+            },
+            {
+              "path": "caller.ts",
+              "modulePrefix": "caller",
+              "sha256": "1841dac8ed184e33b2e6bcfeb275d8f1d870be5cc24e93d14e822ce9550d7f79",
+              "artifact": "ts-base-history/s0/source/caller.ts"
+            }
+          ],
+          "goldPath": "ts-base-history/s0/gold.json",
+          "goldSha256": "4ab54a8cbbe99121c6fea813049ed739f8ee0f3fb1a83c3b2a8a8ad5df43e6a4",
+          "transition": null
+        },
+        {
+          "id": "s1",
+          "files": [
+            {
+              "path": "roots.ts",
+              "modulePrefix": "roots",
+              "sha256": "f6f35ea6130de846f5aa773df7156fc6e0da800df9e54d9c9a78c32427cd26e7",
+              "artifact": "ts-base-history/s1/source/roots.ts"
+            },
+            {
+              "path": "facade.ts",
+              "modulePrefix": "facade",
+              "sha256": "6dc93e420affc7c48564118416dd6cd596e9969e2eafdaab89ed061a13ff4cb7",
+              "artifact": "ts-base-history/s1/source/facade.ts"
+            },
+            {
+              "path": "caller.ts",
+              "modulePrefix": "caller",
+              "sha256": "1841dac8ed184e33b2e6bcfeb275d8f1d870be5cc24e93d14e822ce9550d7f79",
+              "artifact": "ts-base-history/s1/source/caller.ts"
+            }
+          ],
+          "goldPath": "ts-base-history/s1/gold.json",
+          "goldSha256": "2bcb8e0f399a29f64fd6ba114fe5d6949360fa7e76e6dd23801925f1cd1f147b",
+          "transition": {
+            "kind": "dependency-change",
+            "unchanged": [
+              "caller.ts",
+              "roots.ts"
+            ],
+            "absent": []
+          }
+        },
+        {
+          "id": "s2",
+          "files": [
+            {
+              "path": "roots.ts",
+              "modulePrefix": "roots",
+              "sha256": "1c924b1ec618433efab195a7be32aaa15547518e377b94070e44723a498e1260",
+              "artifact": "ts-base-history/s2/source/roots.ts"
+            },
+            {
+              "path": "facade.ts",
+              "modulePrefix": "facade",
+              "sha256": "6dc93e420affc7c48564118416dd6cd596e9969e2eafdaab89ed061a13ff4cb7",
+              "artifact": "ts-base-history/s2/source/facade.ts"
+            },
+            {
+              "path": "caller.ts",
+              "modulePrefix": "caller",
+              "sha256": "1841dac8ed184e33b2e6bcfeb275d8f1d870be5cc24e93d14e822ce9550d7f79",
+              "artifact": "ts-base-history/s2/source/caller.ts"
+            }
+          ],
+          "goldPath": "ts-base-history/s2/gold.json",
+          "goldSha256": "be971dc092ed44825ce287d3f5db2c87126b1242643636af021ca5e8029f9c0d",
+          "transition": {
+            "kind": "dependency-change",
+            "unchanged": [
+              "caller.ts",
+              "facade.ts"
+            ],
+            "absent": []
+          }
+        }
+      ]
+    }
+  ]
+}

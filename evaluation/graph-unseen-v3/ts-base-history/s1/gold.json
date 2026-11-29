@@ -1,0 +1,83 @@
+{
+  "schemaVersion": 2,
+  "split": "heldout",
+  "projectId": "ts-base-history",
+  "stageId": "s1",
+  "language": "typescript",
+  "entities": [
+    {
+      "id": "roots.ts::Alpha@1",
+      "path": "roots.ts",
+      "name": "Alpha",
+      "kind": "class",
+      "definitionLine": 1,
+      "endLine": 1,
+      "evidenceStartLine": 1,
+      "role": "implementation"
+    },
+    {
+      "id": "roots.ts::Alpha.lookup@1",
+      "path": "roots.ts",
+      "name": "Alpha.lookup",
+      "kind": "method",
+      "definitionLine": 1,
+      "endLine": 1,
+      "evidenceStartLine": 1,
+      "role": "implementation"
+    },
+    {
+      "id": "roots.ts::Beta@2",
+      "path": "roots.ts",
+      "name": "Beta",
+      "kind": "class",
+      "definitionLine": 2,
+      "endLine": 2,
+      "evidenceStartLine": 2,
+      "role": "implementation"
+    },
+    {
+      "id": "roots.ts::Beta.lookup@2",
+      "path": "roots.ts",
+      "name": "Beta.lookup",
+      "kind": "method",
+      "definitionLine": 2,
+      "endLine": 2,
+      "evidenceStartLine": 2,
+      "role": "implementation"
+    },
+    {
+      "id": "caller.ts::Request@2",
+      "path": "caller.ts",
+      "name": "Request",
+      "kind": "class",
+      "definitionLine": 2,
+      "endLine": 4,
+      "evidenceStartLine": 2,
+      "role": "implementation"
+    },
+    {
+      "id": "caller.ts::Request.run@3",
+      "path": "caller.ts",
+      "name": "Request.run",
+      "kind": "method",
+      "definitionLine": 3,
+      "endLine": 3,
+      "evidenceStartLine": 3,
+      "role": "implementation"
+    }
+  ],
+  "calls": [
+    {
+      "id": "caller.ts::Request.run@3::this.lookup",
+      "caller": "caller.ts::Request.run@3",
+      "expression": "this.lookup",
+      "occurrences": 1,
+      "target": "roots.ts::Beta.lookup@2",
+      "basis": "unique-static",
+      "rationale": "Target follows current re-export while caller SHA remains unchanged.",
+      "category": "freshness"
+    }
+  ],
+  "imports": [],
+  "inheritance": []
+}

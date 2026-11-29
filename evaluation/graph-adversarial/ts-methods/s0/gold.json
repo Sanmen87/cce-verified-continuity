@@ -1,0 +1,173 @@
+{
+  "schemaVersion": 2,
+  "projectId": "ts-methods",
+  "stageId": "s0",
+  "split": "heldout",
+  "language": "typescript",
+  "entities": [
+    {
+      "id": "objects.ts::Base@1",
+      "path": "objects.ts",
+      "name": "Base",
+      "kind": "class",
+      "definitionLine": 1,
+      "endLine": 4,
+      "evidenceStartLine": 1,
+      "role": "implementation"
+    },
+    {
+      "id": "objects.ts::Base.execute@2",
+      "path": "objects.ts",
+      "name": "Base.execute",
+      "kind": "method",
+      "definitionLine": 2,
+      "endLine": 2,
+      "evidenceStartLine": 2,
+      "role": "implementation"
+    },
+    {
+      "id": "objects.ts::Base.helper@3",
+      "path": "objects.ts",
+      "name": "Base.helper",
+      "kind": "method",
+      "definitionLine": 3,
+      "endLine": 3,
+      "evidenceStartLine": 3,
+      "role": "implementation"
+    },
+    {
+      "id": "objects.ts::Child@5",
+      "path": "objects.ts",
+      "name": "Child",
+      "kind": "class",
+      "definitionLine": 5,
+      "endLine": 8,
+      "evidenceStartLine": 5,
+      "role": "implementation"
+    },
+    {
+      "id": "objects.ts::Child.execute@6",
+      "path": "objects.ts",
+      "name": "Child.execute",
+      "kind": "method",
+      "definitionLine": 6,
+      "endLine": 6,
+      "evidenceStartLine": 6,
+      "role": "implementation"
+    },
+    {
+      "id": "objects.ts::Child.run@7",
+      "path": "objects.ts",
+      "name": "Child.run",
+      "kind": "method",
+      "definitionLine": 7,
+      "endLine": 7,
+      "evidenceStartLine": 7,
+      "role": "implementation"
+    },
+    {
+      "id": "objects.ts::Other@9",
+      "path": "objects.ts",
+      "name": "Other",
+      "kind": "class",
+      "definitionLine": 9,
+      "endLine": 11,
+      "evidenceStartLine": 9,
+      "role": "implementation"
+    },
+    {
+      "id": "objects.ts::Other.execute@10",
+      "path": "objects.ts",
+      "name": "Other.execute",
+      "kind": "method",
+      "definitionLine": 10,
+      "endLine": 10,
+      "evidenceStartLine": 10,
+      "role": "implementation"
+    },
+    {
+      "id": "objects.ts::dynamic@12",
+      "path": "objects.ts",
+      "name": "dynamic",
+      "kind": "function",
+      "definitionLine": 12,
+      "endLine": 12,
+      "evidenceStartLine": 12,
+      "role": "implementation"
+    },
+    {
+      "id": "objects.ts::callback@13",
+      "path": "objects.ts",
+      "name": "callback",
+      "kind": "function",
+      "definitionLine": 13,
+      "endLine": 13,
+      "evidenceStartLine": 13,
+      "role": "implementation"
+    }
+  ],
+  "calls": [
+    {
+      "id": "objects.ts::Base.helper@3::this.execute",
+      "caller": "objects.ts::Base.helper@3",
+      "expression": "this.execute",
+      "occurrences": 1,
+      "target": "objects.ts::Base.execute@2",
+      "basis": "unique-static",
+      "rationale": "Source-level lexical Base member; runtime overriding not asserted.",
+      "category": "methods"
+    },
+    {
+      "id": "objects.ts::Child.run@7::this.execute",
+      "caller": "objects.ts::Child.run@7",
+      "expression": "this.execute",
+      "occurrences": 1,
+      "target": "objects.ts::Child.execute@6",
+      "basis": "unique-static",
+      "rationale": "Source-level Child override.",
+      "category": "methods"
+    },
+    {
+      "id": "objects.ts::Child.run@7::this.helper",
+      "caller": "objects.ts::Child.run@7",
+      "expression": "this.helper",
+      "occurrences": 1,
+      "target": "objects.ts::Base.helper@3",
+      "basis": "unique-static",
+      "rationale": "Explicit single-base inherited member.",
+      "category": "methods"
+    },
+    {
+      "id": "objects.ts::Child.run@7::super.execute",
+      "caller": "objects.ts::Child.run@7",
+      "expression": "super.execute",
+      "occurrences": 1,
+      "target": "objects.ts::Base.execute@2",
+      "basis": "unique-static",
+      "rationale": "Explicit super lookup selects the base method at source level.",
+      "category": "methods"
+    },
+    {
+      "id": "objects.ts::dynamic@12::receiver.execute",
+      "caller": "objects.ts::dynamic@12",
+      "expression": "receiver.execute",
+      "occurrences": 1,
+      "target": null,
+      "basis": "unknown",
+      "rationale": "Structural callable property has no uniquely identified implementation declaration.",
+      "category": "dynamic-calls"
+    },
+    {
+      "id": "objects.ts::callback@13::run",
+      "caller": "objects.ts::callback@13",
+      "expression": "run",
+      "occurrences": 1,
+      "target": null,
+      "basis": "unknown",
+      "rationale": "Unknown callable parameter.",
+      "category": "dynamic-calls"
+    }
+  ],
+  "imports": [],
+  "inheritance": []
+}

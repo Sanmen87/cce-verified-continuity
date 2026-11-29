@@ -1,0 +1,133 @@
+{
+  "schemaVersion": 2,
+  "split": "heldout",
+  "projectId": "ts-type-value",
+  "stageId": "s0",
+  "language": "typescript",
+  "entities": [
+    {
+      "id": "base.ts::Parent@1",
+      "path": "base.ts",
+      "name": "Parent",
+      "kind": "class",
+      "definitionLine": 1,
+      "endLine": 3,
+      "evidenceStartLine": 1,
+      "role": "implementation"
+    },
+    {
+      "id": "base.ts::Parent.calculate@2",
+      "path": "base.ts",
+      "name": "Parent.calculate",
+      "kind": "method",
+      "definitionLine": 2,
+      "endLine": 2,
+      "evidenceStartLine": 2,
+      "role": "implementation"
+    },
+    {
+      "id": "entry.ts::Broken@3",
+      "path": "entry.ts",
+      "name": "Broken",
+      "kind": "class",
+      "definitionLine": 3,
+      "endLine": 5,
+      "evidenceStartLine": 3,
+      "role": "implementation"
+    },
+    {
+      "id": "entry.ts::Broken.run@4",
+      "path": "entry.ts",
+      "name": "Broken.run",
+      "kind": "method",
+      "definitionLine": 4,
+      "endLine": 4,
+      "evidenceStartLine": 4,
+      "role": "implementation"
+    },
+    {
+      "id": "entry.ts::Valid@6",
+      "path": "entry.ts",
+      "name": "Valid",
+      "kind": "class",
+      "definitionLine": 6,
+      "endLine": 8,
+      "evidenceStartLine": 6,
+      "role": "implementation"
+    },
+    {
+      "id": "entry.ts::Valid.run@7",
+      "path": "entry.ts",
+      "name": "Valid.run",
+      "kind": "method",
+      "definitionLine": 7,
+      "endLine": 7,
+      "evidenceStartLine": 7,
+      "role": "implementation"
+    },
+    {
+      "id": "entry.ts::Shape@9",
+      "path": "entry.ts",
+      "name": "Shape",
+      "kind": "interface",
+      "definitionLine": 9,
+      "endLine": 11,
+      "evidenceStartLine": 9,
+      "role": "declaration-only"
+    },
+    {
+      "id": "entry.ts::Shape.calculate@10",
+      "path": "entry.ts",
+      "name": "Shape.calculate",
+      "kind": "method",
+      "definitionLine": 10,
+      "endLine": 10,
+      "evidenceStartLine": 10,
+      "role": "declaration-only"
+    },
+    {
+      "id": "entry.ts::outside@12",
+      "path": "entry.ts",
+      "name": "outside",
+      "kind": "function",
+      "definitionLine": 12,
+      "endLine": 12,
+      "evidenceStartLine": 12,
+      "role": "implementation"
+    }
+  ],
+  "calls": [
+    {
+      "id": "entry.ts::Broken.run@4::this.calculate",
+      "caller": "entry.ts::Broken.run@4",
+      "expression": "this.calculate",
+      "occurrences": 1,
+      "target": null,
+      "basis": "unknown",
+      "rationale": "Type-only import is erased and cannot supply a value base; this intentionally invalid value use has no valid concrete target.",
+      "category": "imports-exports"
+    },
+    {
+      "id": "entry.ts::Valid.run@7::this.calculate",
+      "caller": "entry.ts::Valid.run@7",
+      "expression": "this.calculate",
+      "occurrences": 1,
+      "target": "base.ts::Parent.calculate@2",
+      "basis": "unique-static",
+      "rationale": "Value import supplies a unique concrete base.",
+      "category": "methods"
+    },
+    {
+      "id": "entry.ts::outside@12::receiver.calculate",
+      "caller": "entry.ts::outside@12",
+      "expression": "receiver.calculate",
+      "occurrences": 1,
+      "target": null,
+      "basis": "unknown",
+      "rationale": "Interface shape does not identify a concrete implementation.",
+      "category": "dynamic-calls"
+    }
+  ],
+  "imports": [],
+  "inheritance": []
+}

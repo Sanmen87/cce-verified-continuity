@@ -1,0 +1,53 @@
+{
+  "schemaVersion": 2,
+  "projectId": "ts-dependency",
+  "stageId": "s0",
+  "split": "heldout",
+  "language": "typescript",
+  "entities": [
+    {
+      "id": "core.ts::left@1",
+      "path": "core.ts",
+      "name": "left",
+      "kind": "function",
+      "definitionLine": 1,
+      "endLine": 1,
+      "evidenceStartLine": 1,
+      "role": "implementation"
+    },
+    {
+      "id": "core.ts::right@2",
+      "path": "core.ts",
+      "name": "right",
+      "kind": "function",
+      "definitionLine": 2,
+      "endLine": 2,
+      "evidenceStartLine": 2,
+      "role": "implementation"
+    },
+    {
+      "id": "caller.ts::run@2",
+      "path": "caller.ts",
+      "name": "run",
+      "kind": "function",
+      "definitionLine": 2,
+      "endLine": 2,
+      "evidenceStartLine": 2,
+      "role": "implementation"
+    }
+  ],
+  "calls": [
+    {
+      "id": "caller.ts::run@2::go",
+      "caller": "caller.ts::run@2",
+      "expression": "go",
+      "occurrences": 1,
+      "target": "core.ts::left@1",
+      "basis": "unique-static",
+      "rationale": "Binding follows current dependency export, even when caller SHA stays unchanged.",
+      "category": "freshness"
+    }
+  ],
+  "imports": [],
+  "inheritance": []
+}

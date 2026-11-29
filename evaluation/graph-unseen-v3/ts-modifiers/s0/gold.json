@@ -1,0 +1,143 @@
+{
+  "schemaVersion": 2,
+  "split": "heldout",
+  "projectId": "ts-modifiers",
+  "stageId": "s0",
+  "language": "typescript",
+  "entities": [
+    {
+      "id": "channel.ts::Channel@1",
+      "path": "channel.ts",
+      "name": "Channel",
+      "kind": "class",
+      "definitionLine": 1,
+      "endLine": 4,
+      "evidenceStartLine": 1,
+      "role": "implementation"
+    },
+    {
+      "id": "channel.ts::Channel.known@2",
+      "path": "channel.ts",
+      "name": "Channel.known",
+      "kind": "method",
+      "definitionLine": 2,
+      "endLine": 2,
+      "evidenceStartLine": 2,
+      "role": "implementation"
+    },
+    {
+      "id": "channel.ts::Channel.baseOnly@3",
+      "path": "channel.ts",
+      "name": "Channel.baseOnly",
+      "kind": "method",
+      "definitionLine": 3,
+      "endLine": 3,
+      "evidenceStartLine": 3,
+      "role": "implementation"
+    },
+    {
+      "id": "channel.ts::Child@5",
+      "path": "channel.ts",
+      "name": "Child",
+      "kind": "class",
+      "definitionLine": 5,
+      "endLine": 9,
+      "evidenceStartLine": 5,
+      "role": "implementation"
+    },
+    {
+      "id": "channel.ts::Child.known@6",
+      "path": "channel.ts",
+      "name": "Child.known",
+      "kind": "method",
+      "definitionLine": 6,
+      "endLine": 6,
+      "evidenceStartLine": 6,
+      "role": "implementation"
+    },
+    {
+      "id": "channel.ts::Child.run@7",
+      "path": "channel.ts",
+      "name": "Child.run",
+      "kind": "method",
+      "definitionLine": 7,
+      "endLine": 7,
+      "evidenceStartLine": 7,
+      "role": "implementation"
+    },
+    {
+      "id": "channel.ts::Child.relay@8",
+      "path": "channel.ts",
+      "name": "Child.relay",
+      "kind": "method",
+      "definitionLine": 8,
+      "endLine": 8,
+      "evidenceStartLine": 8,
+      "role": "implementation"
+    },
+    {
+      "id": "channel.ts::external@10",
+      "path": "channel.ts",
+      "name": "external",
+      "kind": "function",
+      "definitionLine": 10,
+      "endLine": 10,
+      "evidenceStartLine": 10,
+      "role": "implementation"
+    }
+  ],
+  "calls": [
+    {
+      "id": "channel.ts::Child.run@7::this.baseOnly",
+      "caller": "channel.ts::Child.run@7",
+      "expression": "this.baseOnly",
+      "occurrences": 1,
+      "target": "channel.ts::Channel.baseOnly@3",
+      "basis": "unique-static",
+      "rationale": "Protected is accessible inside subclass; body identifies the unique inherited implementation.",
+      "category": "methods"
+    },
+    {
+      "id": "channel.ts::Child.run@7::super.known",
+      "caller": "channel.ts::Child.run@7",
+      "expression": "super.known",
+      "occurrences": 1,
+      "target": "channel.ts::Channel.known@2",
+      "basis": "unique-static",
+      "rationale": "Explicit super selects parent body despite child override; public does not create ambiguity.",
+      "category": "methods"
+    },
+    {
+      "id": "channel.ts::Child.run@7::this.known",
+      "caller": "channel.ts::Child.run@7",
+      "expression": "this.known",
+      "occurrences": 1,
+      "target": "channel.ts::Child.known@6",
+      "basis": "unique-static",
+      "rationale": "Child override wins.",
+      "category": "methods"
+    },
+    {
+      "id": "channel.ts::Child.relay@8::this.baseOnly",
+      "caller": "channel.ts::Child.relay@8",
+      "expression": "this.baseOnly",
+      "occurrences": 1,
+      "target": "channel.ts::Channel.baseOnly@3",
+      "basis": "unique-static",
+      "rationale": "Public caller modifier does not change inherited declaration binding.",
+      "category": "methods"
+    },
+    {
+      "id": "channel.ts::external@10::value.known",
+      "caller": "channel.ts::external@10",
+      "expression": "value.known",
+      "occurrences": 1,
+      "target": null,
+      "basis": "unknown",
+      "rationale": "Structural receiver has no unique implementation.",
+      "category": "dynamic-calls"
+    }
+  ],
+  "imports": [],
+  "inheritance": []
+}

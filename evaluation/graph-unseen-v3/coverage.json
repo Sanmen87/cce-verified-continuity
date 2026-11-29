@@ -1,0 +1,284 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-11-28",
+  "classification": "manual-before-producer-output",
+  "primary": "all-cases-with-separate-novel-controls-temporal",
+  "calls": [
+    {
+      "projectId": "py-unpack",
+      "stageId": "s0",
+      "callId": "tasks.py::unpack@4::unpack",
+      "group": "novel"
+    },
+    {
+      "projectId": "py-unpack",
+      "stageId": "s0",
+      "callId": "tasks.py::iterate@8::iterate",
+      "group": "novel"
+    },
+    {
+      "projectId": "py-unpack",
+      "stageId": "s0",
+      "callId": "tasks.py::ordinary@13::ready",
+      "group": "control"
+    },
+    {
+      "projectId": "py-unpack",
+      "stageId": "s0",
+      "callId": "tasks.py::outer@16::ready",
+      "group": "control"
+    },
+    {
+      "projectId": "py-unpack",
+      "stageId": "s0",
+      "callId": "tasks.py::argument@21::ready",
+      "group": "control"
+    },
+    {
+      "projectId": "ts-unpack",
+      "stageId": "s0",
+      "callId": "tasks.ts::unpack@2::unpack",
+      "group": "novel"
+    },
+    {
+      "projectId": "ts-unpack",
+      "stageId": "s0",
+      "callId": "tasks.ts::destructure@6::destructure",
+      "group": "novel"
+    },
+    {
+      "projectId": "ts-unpack",
+      "stageId": "s0",
+      "callId": "tasks.ts::ordinary@9::ready",
+      "group": "control"
+    },
+    {
+      "projectId": "ts-unpack",
+      "stageId": "s0",
+      "callId": "tasks.ts::outer@10::ready",
+      "group": "control"
+    },
+    {
+      "projectId": "ts-unpack",
+      "stageId": "s0",
+      "callId": "tasks.ts::argument@14::ready",
+      "group": "control"
+    },
+    {
+      "projectId": "py-receiver",
+      "stageId": "s0",
+      "callId": "channel.py::Channel.normal@4::self.known",
+      "group": "control"
+    },
+    {
+      "projectId": "py-receiver",
+      "stageId": "s0",
+      "callId": "channel.py::Channel.external@7::self.known",
+      "group": "novel"
+    },
+    {
+      "projectId": "py-receiver",
+      "stageId": "s0",
+      "callId": "channel.py::Channel.payload@10::value.known",
+      "group": "control"
+    },
+    {
+      "projectId": "py-receiver",
+      "stageId": "s0",
+      "callId": "channel.py::Channel.replaced@12::self.known",
+      "group": "control"
+    },
+    {
+      "projectId": "py-receiver",
+      "stageId": "s0",
+      "callId": "channel.py::Child.relay@17::self.known",
+      "group": "control"
+    },
+    {
+      "projectId": "ts-modifiers",
+      "stageId": "s0",
+      "callId": "channel.ts::Child.run@7::this.baseOnly",
+      "group": "novel"
+    },
+    {
+      "projectId": "ts-modifiers",
+      "stageId": "s0",
+      "callId": "channel.ts::Child.run@7::super.known",
+      "group": "novel"
+    },
+    {
+      "projectId": "ts-modifiers",
+      "stageId": "s0",
+      "callId": "channel.ts::Child.run@7::this.known",
+      "group": "control"
+    },
+    {
+      "projectId": "ts-modifiers",
+      "stageId": "s0",
+      "callId": "channel.ts::Child.relay@8::this.baseOnly",
+      "group": "novel"
+    },
+    {
+      "projectId": "ts-modifiers",
+      "stageId": "s0",
+      "callId": "channel.ts::external@10::value.known",
+      "group": "control"
+    },
+    {
+      "projectId": "py-route",
+      "stageId": "s0",
+      "callId": "entry.py::Job.run@5::self.calculate",
+      "group": "novel"
+    },
+    {
+      "projectId": "py-route",
+      "stageId": "s0",
+      "callId": "entry.py::finish@8::done",
+      "group": "control"
+    },
+    {
+      "projectId": "py-route",
+      "stageId": "s0",
+      "callId": "entry.py::callback@11::done",
+      "group": "control"
+    },
+    {
+      "projectId": "ts-route",
+      "stageId": "s0",
+      "callId": "entry.ts::Job.run@4::this.calculate",
+      "group": "novel"
+    },
+    {
+      "projectId": "ts-route",
+      "stageId": "s0",
+      "callId": "entry.ts::finish@6::done",
+      "group": "control"
+    },
+    {
+      "projectId": "py-descriptor",
+      "stageId": "s0",
+      "callId": "mailbox.py::Mailbox.direct@5::self.handler",
+      "group": "novel"
+    },
+    {
+      "projectId": "py-descriptor",
+      "stageId": "s0",
+      "callId": "mailbox.py::Mailbox.plain@9::self.normal",
+      "group": "control"
+    },
+    {
+      "projectId": "py-descriptor",
+      "stageId": "s0",
+      "callId": "mailbox.py::Child.relay@13::self.handler",
+      "group": "novel"
+    },
+    {
+      "projectId": "py-descriptor",
+      "stageId": "s0",
+      "callId": "mailbox.py::invoke@16::callback",
+      "group": "control"
+    },
+    {
+      "projectId": "ts-overloads",
+      "stageId": "s0",
+      "callId": "format.ts::run@6::adapt",
+      "group": "novel"
+    },
+    {
+      "projectId": "ts-overloads",
+      "stageId": "s0",
+      "callId": "format.ts::invoke@7::callback",
+      "group": "control"
+    },
+    {
+      "projectId": "py-base-scope",
+      "stageId": "s0",
+      "callId": "scope.py::bind.Local.run@7::self.calculate",
+      "group": "control"
+    },
+    {
+      "projectId": "py-base-scope",
+      "stageId": "s0",
+      "callId": "scope.py::Child.run@15::self.calculate",
+      "group": "control"
+    },
+    {
+      "projectId": "py-base-scope",
+      "stageId": "s0",
+      "callId": "scope.py::outside@18::receiver.calculate",
+      "group": "control"
+    },
+    {
+      "projectId": "ts-type-value",
+      "stageId": "s0",
+      "callId": "entry.ts::Broken.run@4::this.calculate",
+      "group": "novel"
+    },
+    {
+      "projectId": "ts-type-value",
+      "stageId": "s0",
+      "callId": "entry.ts::Valid.run@7::this.calculate",
+      "group": "control"
+    },
+    {
+      "projectId": "ts-type-value",
+      "stageId": "s0",
+      "callId": "entry.ts::outside@12::receiver.calculate",
+      "group": "control"
+    },
+    {
+      "projectId": "py-base-history",
+      "stageId": "s0",
+      "callId": "caller.py::Request.run@3::self.lookup",
+      "group": "temporal-composition"
+    },
+    {
+      "projectId": "py-base-history",
+      "stageId": "s1",
+      "callId": "caller.py::Request.run@3::self.lookup",
+      "group": "temporal-composition"
+    },
+    {
+      "projectId": "py-base-history",
+      "stageId": "s2",
+      "callId": "caller.py::Request.run@3::self.lookup",
+      "group": "temporal-composition"
+    },
+    {
+      "projectId": "py-base-history",
+      "stageId": "s3",
+      "callId": "caller.py::Request.run@3::self.lookup",
+      "group": "temporal-composition"
+    },
+    {
+      "projectId": "ts-base-history",
+      "stageId": "s0",
+      "callId": "caller.ts::Request.run@3::this.lookup",
+      "group": "temporal-composition"
+    },
+    {
+      "projectId": "ts-base-history",
+      "stageId": "s1",
+      "callId": "caller.ts::Request.run@3::this.lookup",
+      "group": "temporal-composition"
+    },
+    {
+      "projectId": "ts-base-history",
+      "stageId": "s2",
+      "callId": "caller.ts::Request.run@3::this.lookup",
+      "group": "temporal-composition"
+    }
+  ],
+  "novelEntities": [
+    {
+      "projectId": "ts-overloads",
+      "stageId": "s0",
+      "entityId": "format.ts::adapt@1"
+    },
+    {
+      "projectId": "ts-overloads",
+      "stageId": "s0",
+      "entityId": "format.ts::adapt@2"
+    }
+  ]
+}

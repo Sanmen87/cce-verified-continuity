@@ -1,0 +1,18 @@
+[
+  {"id":"D01","split":"dev","phase":"fresh","kind":"definition","text":"invoiceQuantity","path":"src/billing.ts","required":["source:src/billing.ts#invoiceQuantity"],"freshness":"CURRENT"},
+  {"id":"D02","split":"dev","phase":"fresh","kind":"calls","text":"normalize_count","path":"src/parcels.py","required":["call:src/parcels.py#validate_parcel_count#normalize_count"],"freshness":"CURRENT"},
+  {"id":"D03","split":"dev","phase":"fresh","kind":"requirement","text":"shipment-types","required":["requirement:shipment-types#src/billing.ts#invoiceQuantity"],"freshness":"CURRENT","liveStatus":"PASS"},
+  {"id":"D04","split":"dev","phase":"fresh","kind":"check","text":"shipment-public","required":["check:shipment-public"],"freshness":"CURRENT","liveStatus":"PASS","historyAvailable":true},
+  {"id":"H01","split":"heldout","phase":"fresh","kind":"definition","text":"validate_parcel_count","path":"src/parcels.py","required":["source:src/parcels.py#validate_parcel_count"],"freshness":"CURRENT"},
+  {"id":"H02","split":"heldout","phase":"fresh","kind":"text","text":"shipment units numeric normalization","required":["source:src/billing.ts#invoiceQuantity"],"freshness":"CURRENT"},
+  {"id":"H03","split":"heldout","phase":"fresh","kind":"text","text":"parcel count numeric normalization","required":["source:src/parcels.py#validate_parcel_count"],"freshness":"CURRENT"},
+  {"id":"H04","split":"heldout","phase":"fresh","kind":"calls","text":"normalizeUnits","path":"src/billing.ts","required":["call:src/billing.ts#invoiceQuantity#normalizeUnits"],"freshness":"CURRENT"},
+  {"id":"H05","split":"heldout","phase":"fresh","kind":"relation","text":"validate_parcel_count","path":"src/parcels.py","required":["relation:src/parcels.py#validate_parcel_count#src/numbers.py#normalize_count"],"freshness":"CURRENT"},
+  {"id":"H06","split":"heldout","phase":"fresh","kind":"requirement","text":"parcel-types","required":["requirement:parcel-types#src/parcels.py#validate_parcel_count"],"freshness":"CURRENT","liveStatus":"UNKNOWN"},
+  {"id":"H07","split":"heldout","phase":"fresh","kind":"definition","text":"NeverExistingQuantumFunction","required":[],"mustBeEmpty":true},
+  {"id":"H08","split":"heldout","phase":"edited","kind":"definition","text":"invoiceQuantity","path":"src/billing.ts","required":["source:src/billing.ts#invoiceQuantity"],"freshness":"CURRENT"},
+  {"id":"H09","split":"heldout","phase":"edited","kind":"check","text":"shipment-public","required":["check:shipment-public"],"freshness":"STALE","liveStatus":"UNKNOWN","historyAvailable":true},
+  {"id":"H10","split":"heldout","phase":"restarted","kind":"check","text":"shipment-public","required":["check:shipment-public"],"freshness":"UNKNOWN","liveStatus":"UNKNOWN","historyAvailable":true},
+  {"id":"H11","split":"heldout","phase":"missing-source","kind":"definition","text":"validate_parcel_count","path":"src/parcels.py","required":["source:src/parcels.py#validate_parcel_count"],"freshness":"MISSING"},
+  {"id":"H12","split":"heldout","phase":"missing-original","kind":"check","text":"shipment-public","required":["check:shipment-public"],"freshness":"UNKNOWN","liveStatus":"UNKNOWN","historyAvailable":false}
+]

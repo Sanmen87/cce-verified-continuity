@@ -11,6 +11,7 @@ import type { CodeChunk, EmbeddingProvider, ParsedFile, FrameworkAdapter } from 
 import type { NativeStore } from './store.ts';
 import type { AdapterRegistry } from './registry.ts';
 import { buildGraph } from './graph.ts';
+import { SCOPED_RESOLUTION_VERSION } from './scoped-resolver.ts';
 import { containsSecret } from './secrets.ts';
 import { validateVector } from './vectors.ts';
 export interface NativeIndexOptions {
@@ -34,6 +35,11 @@ export class NativeIndexManager {
     this.workspace = workspace; this.inventory = inventory; this.store = store; this.registry = registry; this.options = options;
   }
   cacheKey(text: string): string { return sha256(JSON.stringify([this.options.embedding?.id ?? 'none', this.options.embedding?.dimension ?? 0, this.options.embedding?.preprocessing ?? 'none', sha256(text)])); }
+  /** Parser and resolver semantics; excludes Git/source identity and is stable in legacy mode. */
+  extractorFingerprint(): string {
+    const parser = this.registry.fingerprint();
+    return this.options.symbolResolution === 'scoped' ? sha256(JSON.stringify([parser, SCOPED_RESOLUTION_VERSION])) : parser;
+  }
   async refresh(force = false): Promise<NativeIndexResult> {
     if (this.updating) { const result = await this.updating; return force ? this.refresh(true) : result; }
     this.updating = this.update(force); try { this.lastResult = await this.updating; return this.lastResult; } finally { this.updating = undefined; }
@@ -60,8 +66,8 @@ export class NativeIndexManager {
     const manifests = Object.fromEntries([...sources].filter(([file]) => /(?:^|\/)(?:package\.json|pyproject\.toml|requirements[^/]*\.txt|go\.mod|pom\.xml)$/.test(file)).map(([file, source]) => [file, source.text]));
     this.frameworks = this.registry.detectFrameworks({ files: [...sources.keys()], manifests });
     const snapshot = await gitSnapshot(this.workspace, this.options.stateDir);
-    const fingerprint = sha256(JSON.stringify([this.registry.fingerprint(), this.options.embedding?.id ?? null, this.options.embedding?.dimension ?? 0,
-      this.options.enableGraph, snapshot.git.head, this.frameworks.map(f => [f.id, f.version]),...(this.options.symbolResolution==='scoped'?['scoped-resolver-v1']:[])]));
+    const fingerprint = sha256(JSON.stringify([this.extractorFingerprint(), this.options.embedding?.id ?? null, this.options.embedding?.dimension ?? 0,
+      this.options.enableGraph, snapshot.git.head, this.frameworks.map(f => [f.id, f.version])]));
     const invalidated = force || this.store.meta('fingerprint') !== fingerprint || this.options.enableGraph&&!this.store.meta('graphSnapshot')||this.store.meta('headersVersion')!=='1';
     const updates: ParsedFile[] = []; let unchangedFiles = 0, diagnostics = 0;
     for (const [file, source] of sources) {

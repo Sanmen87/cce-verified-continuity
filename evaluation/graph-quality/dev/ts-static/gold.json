@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "projectId": "ts-static",
+  "split": "dev",
+  "language": "typescript",
+  "annotation": {
+    "basis": "manual-from-source",
+    "nativeOutputUsed": false,
+    "blindReview": false,
+    "reviewer": "single-author; independent second review not performed"
+  },
+  "entities": [
+    {
+      "id": "lib.ts::scale@1",
+      "path": "lib.ts",
+      "name": "scale",
+      "kind": "function",
+      "definitionLine": 1,
+      "endLine": 1,
+      "evidenceStartLine": 1,
+      "role": "implementation"
+    },
+    {
+      "id": "lib.ts::adjust@3",
+      "path": "lib.ts",
+      "name": "adjust",
+      "kind": "function",
+      "definitionLine": 3,
+      "endLine": 5,
+      "evidenceStartLine": 3,
+      "role": "implementation"
+    },
+    {
+      "id": "main.ts::run@3",
+      "path": "main.ts",
+      "name": "run",
+      "kind": "function",
+      "definitionLine": 3,
+      "endLine": 5,
+      "evidenceStartLine": 3,
+      "role": "implementation"
+    }
+  ],
+  "calls": [
+    {
+      "id": "lib.ts::adjust@3::scale",
+      "caller": "lib.ts::adjust@3",
+      "expression": "scale",
+      "occurrences": 1,
+      "target": "lib.ts::scale@1",
+      "basis": "unique-static",
+      "rationale": "Unique source-level lexical/import binding; not a runtime execution proof"
+    },
+    {
+      "id": "main.ts::run@3::tune",
+      "caller": "main.ts::run@3",
+      "expression": "tune",
+      "occurrences": 1,
+      "target": "lib.ts::adjust@3",
+      "basis": "unique-static",
+      "rationale": "Unique source-level lexical/import binding; not a runtime execution proof"
+    }
+  ],
+  "imports": [
+    {
+      "path": "main.ts",
+      "module": "./barrel.js",
+      "targetPath": "barrel.ts"
+    },
+    {
+      "path": "barrel.ts",
+      "module": "./lib.js",
+      "targetPath": "lib.ts"
+    }
+  ],
+  "inheritance": []
+}

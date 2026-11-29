@@ -1,0 +1,15 @@
+{
+  "mode": "observe-only",
+  "retrieval": {"backend": "hybrid-native"},
+  "hybrid": {"symbolResolution": "scoped", "enableVector": false},
+  "semantic": {
+    "enabled": true,
+    "mode": "observe",
+    "providers": ["native"],
+    "timeoutMs": 5000,
+    "maxFiles": 256,
+    "maxSourceBytes": 8388608,
+    "maxFacts": 10000,
+    "maxResultBytes": 4194304
+  }
+}

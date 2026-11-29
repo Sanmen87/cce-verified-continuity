@@ -1,0 +1,31 @@
+// Frozen source/gold/scorer replay; this cohort is spent, not a new held-out.
+import assert from 'node:assert/strict';
+import fs from 'node:fs/promises';
+import crypto from 'node:crypto';
+import {execFile} from 'node:child_process';
+import {promisify} from 'node:util';
+const exec=promisify(execFile),sha=b=>crypto.createHash('sha256').update(b).digest('hex');
+const output='evaluation/graph-inheritance-v3/results.json';
+const historical=[{file:'evaluation/graph-adversarial/results.json',hash:'cdddef1e7982e29d3954ce89e1092e6f4c6bf2ffdc726a1600f460511516bf02',allowed:['packages/core/src/native/scoped-resolver.ts','packages/core/src/native/indexer.ts','packages/core/src/evidence/builder.ts','packages/core/src/evidence/index.ts']},{file:'evaluation/graph-resolver-fix/results.json',hash:'ad7d2ba42c75b4325299894bace4204b505c24fad73a6ddf3cba5a10e8b78b73',allowed:['packages/core/src/native/scoped-resolver.ts','release/public-tests.json']}];
+const extras=['scripts/graph-inheritance-v3/run.mjs','evaluation/graph-inheritance-v3/protocol.md','tests/scoped-inheritance.test.ts','release/public-tests.json'];
+const read=async f=>JSON.parse(await fs.readFile(f,'utf8'));
+const node=async args=>{const r=await exec(process.execPath,args,{windowsHide:true,maxBuffer:1048576});if(r.stdout)process.stdout.write(r.stdout);if(r.stderr)process.stderr.write(r.stderr);};
+async function audit(){const audits=[],reports=[];for(const spec of historical){
+ const bytes=await fs.readFile(spec.file);assert.equal(sha(bytes),spec.hash,'Historical result changed');const report=JSON.parse(bytes),changes=[];const inputs={...report.inputHashes,...report.regressionExtraHashes};
+ for(const [file,hash]of Object.entries(inputs)){const actual=sha(await fs.readFile(file));if(actual===hash)continue;assert.ok(spec.allowed.includes(file),'Unexpected historical input drift: '+file);const old=await exec('git',['cat-file','blob',report.commit+':'+file],{windowsHide:true,encoding:'buffer',maxBuffer:16777216});assert.equal(sha(old.stdout),hash,'Historical blob mismatch');changes.push({file,before:hash,after:actual});}
+ assert.deepEqual(changes.map(c=>c.file).sort(),[...spec.allowed].sort());audits.push({file:spec.file,sha256:spec.hash,commit:report.commit,retainedInputs:Object.keys(inputs).length,changedInputs:changes});reports.push(report);
+ }return{audits,reports};}
+const mode=process.argv[2],{audits,reports}=await audit();
+if(mode==='--prepare'){
+ await node(['--experimental-strip-types','scripts/graph-adversarial/run.ts','--prepare']);const {root}=await read('.bench/graph-adversarial-latest.json');await fs.writeFile(root+'/inheritance-provenance.json',JSON.stringify({evaluationKind:'corrected-on-spent-regression',algorithm:'scoped-resolver-v3',historical:audits,extraHashes:Object.fromEntries(await Promise.all(extras.map(async f=>[f,sha(await fs.readFile(f))])))},null,2),{flag:'wx'});
+}else if(mode==='--run'||mode==='--report'){
+ const {root}=await read('.bench/graph-adversarial-latest.json'),p=await read(root+'/inheritance-provenance.json');assert.deepEqual(p.historical,audits);for(const [file,hash]of Object.entries(p.extraHashes))assert.equal(sha(await fs.readFile(file)),hash,'V3 protocol/wrapper changed');
+ if(mode==='--run')await node(['--experimental-strip-types','scripts/graph-adversarial/run.ts','--run']);
+ else{const intermediate=root+'/template-v3-report.json';await node(['--experimental-strip-types','scripts/graph-adversarial/report.ts',intermediate]);const r=await read(intermediate),previous=reports[1];
+ const exact=r.status==='COMPLETED'&&['native','evidenceGraph'].every(a=>r.micro[a].tp===27&&r.micro[a].fp===0&&r.micro[a].fn===0&&r.micro[a].unsafeGuesses===0)&&r.micro.claims.supportPrecision===1&&r.temporal.passed===25&&r.temporal.failed===0&&r.temporal.historyMissing===0&&r.temporal.afterNotCurrent===0;
+ const result={...r,evaluationKind:'corrected-on-spent-regression',algorithm:'scoped-resolver-v3',newHeldout:false,promotion:false,v3RegressionGate:exact?'PASS':'FAIL',historical:audits,extraHashes:p.extraHashes,provenanceSha256:sha(await fs.readFile(root+'/inheritance-provenance.json')),templateReportSha256:sha(await fs.readFile(intermediate)),comparison:{native:{v2:previous.micro.native,v3:r.micro.native},evidenceGraph:{v2:previous.micro.evidenceGraph,v3:r.micro.evidenceGraph},claims:{v2:previous.micro.claims,v3:r.micro.claims},temporal:{v2:previous.temporal,v3:r.temporal}},limitations:['Same spent corpus and immutable gold/scorer; not new unseen validation','Ordinary instance methods and fully resolved acyclic single-base chains, maximum eight base edges','Interfaces, dynamic/multiple/decorated/metaclass bases and unsupported receiver/header forms cannot gain inherited targets','Source-level static lookup is not runtime verification; no fallback, LLM/coding trial or release']};
+ const text=JSON.stringify(result,null,2)+'\n';assert.ok(!/[A-Za-z]:[\\/]|Users[\\/]|Bearer /.test(text));await fs.writeFile(output,text,{flag:'wx'});console.log(JSON.stringify({output,classification:result.evaluationKind,v3Gate:result.v3RegressionGate}));}
+}else if(mode==='--verify'){
+ const r=await read(output);assert.equal(r.evaluationKind,'corrected-on-spent-regression');assert.equal(r.algorithm,'scoped-resolver-v3');assert.equal(r.newHeldout,false);assert.equal(r.promotion,false);assert.deepEqual(r.historical,audits);for(const [file,hash]of Object.entries({...r.inputHashes,...r.extraHashes}))assert.equal(sha(await fs.readFile(file)),hash,'V3 input changed: '+file);
+ assert.equal(r.status,'COMPLETED');assert.equal(r.v3RegressionGate,'PASS');assert.equal(r.qualityGate,'PASS');for(const arm of ['native','evidenceGraph']){const m=r.micro[arm];assert.equal(m.tp,27);assert.equal(m.fp,0);assert.equal(m.fn,0);assert.equal(m.resolvedPrecision,1);assert.equal(m.eligibleRecall,1);assert.equal(m.unsafeGuesses,0);assert.equal(m.correctUnknown,16);}assert.equal(r.micro.claims.supportPrecision,1);assert.deepEqual(r.temporal,reports[1].temporal);assert.equal(r.modelRequests,0);console.log(JSON.stringify({status:'PASS',scope:'SAVED_V3_SPENT_REGRESSION',historicalReportsRetained:audits.length,eligibleTargets:'27/27',unsafeGuesses:0,temporal:'25/25',modelRequests:0,reportSha256:sha(await fs.readFile(output))}));
+}else throw Error('Use --prepare | --run | --report | --verify');

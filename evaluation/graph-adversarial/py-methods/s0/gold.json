@@ -1,0 +1,193 @@
+{
+  "schemaVersion": 2,
+  "projectId": "py-methods",
+  "stageId": "s0",
+  "split": "heldout",
+  "language": "python",
+  "entities": [
+    {
+      "id": "objects.py::execute@1",
+      "path": "objects.py",
+      "name": "execute",
+      "kind": "function",
+      "definitionLine": 1,
+      "endLine": 2,
+      "evidenceStartLine": 1,
+      "role": "implementation"
+    },
+    {
+      "id": "objects.py::Base@4",
+      "path": "objects.py",
+      "name": "Base",
+      "kind": "class",
+      "definitionLine": 4,
+      "endLine": 8,
+      "evidenceStartLine": 4,
+      "role": "implementation"
+    },
+    {
+      "id": "objects.py::Base.execute@5",
+      "path": "objects.py",
+      "name": "Base.execute",
+      "kind": "method",
+      "definitionLine": 5,
+      "endLine": 6,
+      "evidenceStartLine": 5,
+      "role": "implementation"
+    },
+    {
+      "id": "objects.py::Base.helper@7",
+      "path": "objects.py",
+      "name": "Base.helper",
+      "kind": "method",
+      "definitionLine": 7,
+      "endLine": 8,
+      "evidenceStartLine": 7,
+      "role": "implementation"
+    },
+    {
+      "id": "objects.py::Child@10",
+      "path": "objects.py",
+      "name": "Child",
+      "kind": "class",
+      "definitionLine": 10,
+      "endLine": 14,
+      "evidenceStartLine": 10,
+      "role": "implementation"
+    },
+    {
+      "id": "objects.py::Child.execute@11",
+      "path": "objects.py",
+      "name": "Child.execute",
+      "kind": "method",
+      "definitionLine": 11,
+      "endLine": 12,
+      "evidenceStartLine": 11,
+      "role": "implementation"
+    },
+    {
+      "id": "objects.py::Child.run@13",
+      "path": "objects.py",
+      "name": "Child.run",
+      "kind": "method",
+      "definitionLine": 13,
+      "endLine": 14,
+      "evidenceStartLine": 13,
+      "role": "implementation"
+    },
+    {
+      "id": "objects.py::Other@16",
+      "path": "objects.py",
+      "name": "Other",
+      "kind": "class",
+      "definitionLine": 16,
+      "endLine": 23,
+      "evidenceStartLine": 16,
+      "role": "implementation"
+    },
+    {
+      "id": "objects.py::Other.execute@17",
+      "path": "objects.py",
+      "name": "Other.execute",
+      "kind": "method",
+      "definitionLine": 17,
+      "endLine": 18,
+      "evidenceStartLine": 17,
+      "role": "implementation"
+    },
+    {
+      "id": "objects.py::Other.bare@19",
+      "path": "objects.py",
+      "name": "Other.bare",
+      "kind": "method",
+      "definitionLine": 19,
+      "endLine": 20,
+      "evidenceStartLine": 19,
+      "role": "implementation"
+    },
+    {
+      "id": "objects.py::Other.rebound@21",
+      "path": "objects.py",
+      "name": "Other.rebound",
+      "kind": "method",
+      "definitionLine": 21,
+      "endLine": 23,
+      "evidenceStartLine": 21,
+      "role": "implementation"
+    },
+    {
+      "id": "objects.py::dynamic@25",
+      "path": "objects.py",
+      "name": "dynamic",
+      "kind": "function",
+      "definitionLine": 25,
+      "endLine": 26,
+      "evidenceStartLine": 25,
+      "role": "implementation"
+    }
+  ],
+  "calls": [
+    {
+      "id": "objects.py::Base.helper@7::self.execute",
+      "caller": "objects.py::Base.helper@7",
+      "expression": "self.execute",
+      "occurrences": 1,
+      "target": "objects.py::Base.execute@5",
+      "basis": "unique-static",
+      "rationale": "Lexical source-level Base member lookup, not universal runtime target.",
+      "category": "methods"
+    },
+    {
+      "id": "objects.py::Child.run@13::self.execute",
+      "caller": "objects.py::Child.run@13",
+      "expression": "self.execute",
+      "occurrences": 1,
+      "target": "objects.py::Child.execute@11",
+      "basis": "unique-static",
+      "rationale": "Lexical Child override under source-level member contract.",
+      "category": "methods"
+    },
+    {
+      "id": "objects.py::Child.run@13::self.helper",
+      "caller": "objects.py::Child.run@13",
+      "expression": "self.helper",
+      "occurrences": 1,
+      "target": "objects.py::Base.helper@7",
+      "basis": "unique-static",
+      "rationale": "Inherited lookup through explicit single base.",
+      "category": "methods"
+    },
+    {
+      "id": "objects.py::Other.bare@19::execute",
+      "caller": "objects.py::Other.bare@19",
+      "expression": "execute",
+      "occurrences": 1,
+      "target": "objects.py::execute@1",
+      "basis": "unique-static",
+      "rationale": "A Python class namespace is not the lexical closure of a method.",
+      "category": "shadowing"
+    },
+    {
+      "id": "objects.py::Other.rebound@21::self.execute",
+      "caller": "objects.py::Other.rebound@21",
+      "expression": "self.execute",
+      "occurrences": 1,
+      "target": null,
+      "basis": "unknown",
+      "rationale": "Reassignment of self removes a justified lexical receiver binding.",
+      "category": "dynamic-calls"
+    },
+    {
+      "id": "objects.py::dynamic@25::receiver.execute",
+      "caller": "objects.py::dynamic@25",
+      "expression": "receiver.execute",
+      "occurrences": 1,
+      "target": null,
+      "basis": "unknown",
+      "rationale": "Unknown dynamic receiver despite same-name methods.",
+      "category": "dynamic-calls"
+    }
+  ],
+  "imports": [],
+  "inheritance": []
+}

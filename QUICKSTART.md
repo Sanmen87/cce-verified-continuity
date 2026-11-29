@@ -27,10 +27,10 @@ Use `npm.cmd` and `pi.cmd` in PowerShell if execution policy blocks `.ps1` shims
 For a new or existing Node.js project, install only the packages you need. To install all three at the reviewed alpha version:
 
 ```sh
-npm install --ignore-scripts @sanmen87/core@0.1.0-alpha.3 @sanmen87/pi-extension@0.1.0-alpha.3 @sanmen87/mcp@0.1.0-alpha.3
+npm install --ignore-scripts @sanmen87/core@0.1.0-alpha.4 @sanmen87/pi-extension@0.1.0-alpha.4 @sanmen87/mcp@0.1.0-alpha.4
 ```
 
-Core alone needs only `@sanmen87/core@0.1.0-alpha.3`. The owner selected `latest` for this experimental alpha; npm installs without a version select alpha.3. A distribution tag does not make an alpha stable. Pin the exact version above for reproducible use. The Pi adapter still requires an installed Pi host:
+Core alone needs only `@sanmen87/core@0.1.0-alpha.4`. The owner selected `latest` for this experimental alpha; npm installs without a version select alpha.3. A distribution tag does not make an alpha stable. Pin the exact version above for reproducible use. The Pi adapter still requires an installed Pi host:
 
 ```sh
 pi -e ./node_modules/@sanmen87/pi-extension
@@ -44,7 +44,7 @@ Build with `npm run release:pack`. Copy the three archives listed in `release-ar
 
 ```sh
 npm init -y
-npm install --ignore-scripts ./sanmen87-core-0.1.0-alpha.3.tgz ./sanmen87-pi-extension-0.1.0-alpha.3.tgz ./sanmen87-mcp-0.1.0-alpha.3.tgz
+npm install --ignore-scripts ./sanmen87-core-0.1.0-alpha.4.tgz ./sanmen87-pi-extension-0.1.0-alpha.4.tgz ./sanmen87-mcp-0.1.0-alpha.4.tgz
 pi -e ./node_modules/@sanmen87/pi-extension
 ```
 

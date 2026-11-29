@@ -1,0 +1,97 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-11-28",
+  "splitStatus": {
+    "dev": "READY",
+    "heldout": "NOT_PREPARED"
+  },
+  "projects": [
+    {
+      "id": "py-static",
+      "language": "python",
+      "split": "dev",
+      "license": "Apache-2.0",
+      "origin": "authored",
+      "upstreamCommit": null,
+      "directory": "dev/py-static",
+      "files": [
+        {
+          "path": "maths.py",
+          "sha256": "c85ad8f8b70ca052fceb2045271f5831934a1bbb4afba313b7b8649f37fa13c1",
+          "modulePrefix": "maths"
+        },
+        {
+          "path": "app.py",
+          "sha256": "d0f0527f5158d37a86f06c038ca4c3b32b387194aa8be8f1ca220c89b114140a",
+          "modulePrefix": "app"
+        }
+      ],
+      "goldPath": "dev/py-static/gold.json",
+      "goldSha256": "fc5c19905e8e8f8a2136cefa8b5a430c852bdc9da2ced81c198b5141b19560d3"
+    },
+    {
+      "id": "py-dynamic",
+      "language": "python",
+      "split": "dev",
+      "license": "Apache-2.0",
+      "origin": "authored",
+      "upstreamCommit": null,
+      "directory": "dev/py-dynamic",
+      "files": [
+        {
+          "path": "dispatch.py",
+          "sha256": "7329b9e09861b9f940e46f92e546928ee91d4af8ac6152c1f6ee1948dabbef14",
+          "modulePrefix": "dispatch"
+        }
+      ],
+      "goldPath": "dev/py-dynamic/gold.json",
+      "goldSha256": "17bfc72b60fc68f478f23af632fb86a76e1789193ddca2d41f55902e5d514adf"
+    },
+    {
+      "id": "ts-static",
+      "language": "typescript",
+      "split": "dev",
+      "license": "Apache-2.0",
+      "origin": "authored",
+      "upstreamCommit": null,
+      "directory": "dev/ts-static",
+      "files": [
+        {
+          "path": "lib.ts",
+          "sha256": "3d717043e22c841f3340f4c27302772ed9edd102d4eeee011a027f3f6e674ea1",
+          "modulePrefix": "lib"
+        },
+        {
+          "path": "barrel.ts",
+          "sha256": "3a1a61c1ac639d9647a11333bf475b3107ef68f2053d7022119d40be8ada6eb9",
+          "modulePrefix": "barrel"
+        },
+        {
+          "path": "main.ts",
+          "sha256": "ec9899b364be1296d5c6ae184b808798b4d184b2bda60d1a9da3cf626da7162c",
+          "modulePrefix": "main"
+        }
+      ],
+      "goldPath": "dev/ts-static/gold.json",
+      "goldSha256": "def7a80d07413fc1089a17c4fc3d92e08be1a9bfc553ba2078e90f07f132ca31"
+    },
+    {
+      "id": "ts-methods",
+      "language": "typescript",
+      "split": "dev",
+      "license": "Apache-2.0",
+      "origin": "authored",
+      "upstreamCommit": null,
+      "directory": "dev/ts-methods",
+      "files": [
+        {
+          "path": "objects.ts",
+          "sha256": "e7a8e324628e01232442442aff211faf8002f5673caa5b0fe1864d2e11b34a65",
+          "modulePrefix": "objects"
+        }
+      ],
+      "goldPath": "dev/ts-methods/gold.json",
+      "goldSha256": "8c9666433dec91ff3c4010838ea595a884904b2e6edef134b6599e05542fe630"
+    }
+  ]
+}

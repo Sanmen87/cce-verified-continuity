@@ -1,0 +1,5 @@
+{
+ "$schema":"https://json-schema.org/draft/2020-12/schema",
+ "title":"V3 unseen-to-producer corpus gold, unchanged v2 interchange shape",
+ "$ref":"../graph-adversarial/gold.schema.json"
+}

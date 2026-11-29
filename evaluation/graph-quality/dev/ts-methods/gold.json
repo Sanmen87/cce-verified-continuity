@@ -1,0 +1,142 @@
+{
+  "schemaVersion": 1,
+  "projectId": "ts-methods",
+  "split": "dev",
+  "language": "typescript",
+  "annotation": {
+    "basis": "manual-from-source",
+    "nativeOutputUsed": false,
+    "blindReview": false,
+    "reviewer": "single-author; independent second review not performed"
+  },
+  "entities": [
+    {
+      "id": "objects.ts::Runner@1",
+      "path": "objects.ts",
+      "name": "Runner",
+      "kind": "interface",
+      "definitionLine": 1,
+      "endLine": 3,
+      "evidenceStartLine": 1,
+      "role": "declaration-only"
+    },
+    {
+      "id": "objects.ts::Runner.execute@2",
+      "path": "objects.ts",
+      "name": "Runner.execute",
+      "kind": "method",
+      "definitionLine": 2,
+      "endLine": 2,
+      "evidenceStartLine": 2,
+      "role": "declaration-only"
+    },
+    {
+      "id": "objects.ts::Base@5",
+      "path": "objects.ts",
+      "name": "Base",
+      "kind": "class",
+      "definitionLine": 5,
+      "endLine": 7,
+      "evidenceStartLine": 5,
+      "role": "implementation"
+    },
+    {
+      "id": "objects.ts::Base.execute@6",
+      "path": "objects.ts",
+      "name": "Base.execute",
+      "kind": "method",
+      "definitionLine": 6,
+      "endLine": 6,
+      "evidenceStartLine": 6,
+      "role": "implementation"
+    },
+    {
+      "id": "objects.ts::Child@9",
+      "path": "objects.ts",
+      "name": "Child",
+      "kind": "class",
+      "definitionLine": 9,
+      "endLine": 12,
+      "evidenceStartLine": 9,
+      "role": "implementation"
+    },
+    {
+      "id": "objects.ts::Child.execute@10",
+      "path": "objects.ts",
+      "name": "Child.execute",
+      "kind": "method",
+      "definitionLine": 10,
+      "endLine": 10,
+      "evidenceStartLine": 10,
+      "role": "implementation"
+    },
+    {
+      "id": "objects.ts::Child.run@11",
+      "path": "objects.ts",
+      "name": "Child.run",
+      "kind": "method",
+      "definitionLine": 11,
+      "endLine": 11,
+      "evidenceStartLine": 11,
+      "role": "implementation"
+    },
+    {
+      "id": "objects.ts::Other@14",
+      "path": "objects.ts",
+      "name": "Other",
+      "kind": "class",
+      "definitionLine": 14,
+      "endLine": 16,
+      "evidenceStartLine": 14,
+      "role": "implementation"
+    },
+    {
+      "id": "objects.ts::Other.execute@15",
+      "path": "objects.ts",
+      "name": "Other.execute",
+      "kind": "method",
+      "definitionLine": 15,
+      "endLine": 15,
+      "evidenceStartLine": 15,
+      "role": "implementation"
+    },
+    {
+      "id": "objects.ts::dispatch@18",
+      "path": "objects.ts",
+      "name": "dispatch",
+      "kind": "function",
+      "definitionLine": 18,
+      "endLine": 20,
+      "evidenceStartLine": 18,
+      "role": "implementation"
+    }
+  ],
+  "calls": [
+    {
+      "id": "objects.ts::Child.run@11::this.execute",
+      "caller": "objects.ts::Child.run@11",
+      "expression": "this.execute",
+      "occurrences": 1,
+      "target": "objects.ts::Child.execute@10",
+      "basis": "unique-static",
+      "rationale": "Static lexical member of Child; not proof of runtime dispatch for every subclass"
+    },
+    {
+      "id": "objects.ts::dispatch@18::receiver.execute",
+      "caller": "objects.ts::dispatch@18",
+      "expression": "receiver.execute",
+      "occurrences": 1,
+      "target": null,
+      "basis": "unknown",
+      "rationale": "Interface parameter permits multiple implementations; no unique static member target"
+    }
+  ],
+  "imports": [],
+  "inheritance": [
+    {
+      "source": "objects.ts::Child@9",
+      "expression": "Base",
+      "target": "objects.ts::Base@5"
+    }
+  ]
+}

@@ -1,0 +1,3412 @@
+{
+  "schemaVersion": 1,
+  "benchmarkDate": "2026-11-26",
+  "runId": "2026-11-25T22-20-26-121Z",
+  "benchmarkCommit": "34823e1fe6fd9b743c63f4e454f22b22d9d4f813",
+  "freezeAt": "2026-11-25T22:20:53.207Z",
+  "frozenHashes": {
+    "evaluation/evidence-v1/README.md": "e8d4a8621c18ac287cdac82f73b5ec2ce26a195fbf89b3eec04ba447f5271090",
+    "evaluation/evidence-v1/corpus.json": "89504019cfa0d2cbbe9edb560743e02e5f45e5ddc6515fc407def519d4e3200d",
+    "evaluation/evidence-v1/diagnostic-missing-source.json": "938905ebd418d46d256ea0b4f05511e5f42a871f5b4dfb545fdeca68d8b70d5d",
+    "evaluation/evidence-v1/protocol.md": "4d548645023058fc3bb135ed4fb1d9079180f08e0f15c60b504ffe287bede099",
+    "evaluation/evidence-v1/queries.json": "57028e17277c4891bed96d2e9aa396cb24b5f3131a3a651b633f335f113b2100",
+    "evaluation/evidence-v11/pressure-corpus.json": "c5fe41310c4a6373219195146eb1bf746ed81c71b2ff5f8ece03d69ed4998eaf",
+    "evaluation/evidence-v11/pressure-queries.json": "a323d15e31cb9fb4cabe131672e41b0461b6ad91fa04258117db0634a8ffafdf",
+    "evaluation/evidence-v11/protocol.md": "8540eaff45ae4231baaf2380f81c04594311e4c7a626bf3f8e388c1cd399ab41",
+    "package-lock.json": "6b602114fd1ceaac5c11074f07277a12a7e632cb90e02e9c195934cd4b5871c0",
+    "package.json": "3b1a0ccab47c34f7d18f5215ae8d19c16cd7d56a70cbdab7ca7b1a3bb8c08b01",
+    "packages/core/assets/grammars/javascript.LICENSE": "2e0110e07abef7c2548b26ec9d6969775617ca539a0dc8dbeeb14d6452c711d1",
+    "packages/core/assets/grammars/manifest.json": "28e33094a3d6d70cf19c8ec16ff6150a4047ce0a328b75d2922a644814846bd5",
+    "packages/core/assets/grammars/python.LICENSE": "d724405ce238a22c0d35769c5a36b386ad5958192efe8bbb304fb2896254575f",
+    "packages/core/assets/grammars/sqlite-vec.LICENSE": "6ce72bbe12d975bd5286e5ab0a064c069693300c47bccbc57bec18485f1621ea",
+    "packages/core/assets/grammars/tree-sitter-javascript.wasm": "5fb488d0cabb4775a594bab85682de5ad6ce83c0d6ac997a9f82dd084d571240",
+    "packages/core/assets/grammars/tree-sitter-python.wasm": "16108b50df4ee9a30168794252ab55e7c93bfc5765d7fa0aa3e335752c515f47",
+    "packages/core/assets/grammars/tree-sitter-tsx.wasm": "79e5da75ea62855a0cd67177685f0164eac87d5f630b3cbe1e0a099751ad30f8",
+    "packages/core/assets/grammars/tree-sitter-typescript.wasm": "778025db5a8be0e70f8ccc3671e486dfeddd048c25d9e8a70c26de2e1bf6f97d",
+    "packages/core/assets/grammars/typescript.LICENSE": "49bf33cf78ef5897e4e161ce1517df7de1ae5042a65b6bcfd44401e0fc606559",
+    "packages/core/package.json": "1c29a4f67008607b437e4b6dc8b24bd1f3f1c985f638cccb7ccd00218cfda0f6",
+    "packages/core/src/checkpoint-path.ts": "eb4f2d8fd24d30ffd449fd7ad5aaf36dcd636f07f2a88517e18b85a6d72d0cd0",
+    "packages/core/src/checkpoints.ts": "f1cf6b2b115c17275f9e1646f3f86430da821900033b17a93b2f6b8c8bfb6c4c",
+    "packages/core/src/cli.ts": "26c26b1cea941a7231e032050033c86ccfbc820f4e2af17db5ab914c7e3bfb29",
+    "packages/core/src/config.ts": "6d70426d2ad4a5c454f8c8418fc8e6bb10e0b02f6eea44f6404451780075eeef",
+    "packages/core/src/context.ts": "7f35e1a604f7e2e287a74413d1abeee0858149d37c80e1f61122e6881cbf012a",
+    "packages/core/src/evidence/builder.ts": "52ea794f0e26165664224a5e3622771d7c730505b2d0b8f0604ff0df743b7852",
+    "packages/core/src/evidence/canonical.ts": "01e391945a6892982c5e64bb4315b44aa3fa4e5a4de68738584a8dfcb4bd26ad",
+    "packages/core/src/evidence/contracts.ts": "44a2ef7d05378a86b360c9be5a3a0e968c818cbdc75ddd064ffa2ea33020f134",
+    "packages/core/src/evidence/index.ts": "28c90a7c4d4394bc51b244196324add5aff686aadbce532167ac5ca7f2b68001",
+    "packages/core/src/git.ts": "6b0b09bd4f40bcf5b403350840b7733137fbaadc8fb781dfb6a161bc01a28c68",
+    "packages/core/src/index.ts": "e250e50d85138f24d96d88514cac838b3c452f3612d85351b5b67288550d6e96",
+    "packages/core/src/lifecycle/compaction-plan.ts": "15645a1722517a721fa820595cb36a773ad497ca86e79cd94596dce7d53cb458",
+    "packages/core/src/lifecycle/compiler.ts": "5961a8bf96e7fb7c16413e7dc0f48d795d77ad25bce496fc95a6b2d3822a0b39",
+    "packages/core/src/lifecycle/continuation.ts": "add5ddfb9775b1ea2f41fc2532ee5d15c9804b8c5875deb295cdb26bdd7737e7",
+    "packages/core/src/lifecycle/continuity-frame.ts": "cf0847ddad28e94b62e265d00e8d20795041e7f529fcf451a423f878bfe6a5e6",
+    "packages/core/src/lifecycle/contracts.ts": "dfb9758c3590cf251990446e70bb066fc660035b5562ddf5ec9306ed17af7215",
+    "packages/core/src/lifecycle/current-work.ts": "129e4340369e04cc67ccbf1d75116d215f3e6f858c0277ff239f69c523058c2f",
+    "packages/core/src/lifecycle/ledger.ts": "2bdcc6814b66531afaca541ae97293382f31c24d680a465bd5f44f0e8baa4d2a",
+    "packages/core/src/lifecycle/local-compressor.ts": "b8b537fc7f38f44cfdc289ac02fad576e76c9fa768f072a4b758571e129bdf5a",
+    "packages/core/src/lifecycle/mandatory-state.ts": "c501236d9a6d6604b9719d862ee30e918b789b33532d52293b562aec35de33db",
+    "packages/core/src/lifecycle/mini.ts": "a42f4caccaf0d14e4f4d21a7737b2062e5b9515e0df7418b652b3409455953ae",
+    "packages/core/src/lifecycle/projection.ts": "2d62dc47c3d2f7e80af959274c38b8fc741d1d93f90aac80ac44635b63f0c2d1",
+    "packages/core/src/lifecycle/recovery-integrity.ts": "a0525e1cdf523dc1ce308e056789fc556d999a1bedc86329984de0ead44175ca",
+    "packages/core/src/lifecycle/recovery.ts": "31466b53904214fc089cd2ae6537a5952723fb749f107bd309b8940197ad1b34",
+    "packages/core/src/lifecycle/repeated-action.ts": "fab737bb95858a9b3e033d85e3d1b707546ac983746547456a184252be1cbce3",
+    "packages/core/src/lifecycle/schema-evidence.ts": "89d27fe13063b5541746f7125c90648602dc684933e2d754021e95092f744f6c",
+    "packages/core/src/lifecycle/service.ts": "f24c47e15802417f86b592a22396e117bd1dfbb4e73ea4cda3c6e57dce7b38cf",
+    "packages/core/src/lifecycle/task-contract.ts": "16585f8fd021fa6db411a2be6562350f467d047aa9539f72ada3e51b33266077",
+    "packages/core/src/lifecycle/task-state.ts": "56af52095e19a262c59a3978e54f57c5e1accfd31c7063a58a1dab41ea0cd343",
+    "packages/core/src/native/compression.ts": "61aceacec52cf5b772f3d367a90352c4a5a7c977e75d8514a016027edf78c9ec",
+    "packages/core/src/native/contracts.ts": "c7908913ceb31b965c10f5ef1940e2326b625d1e9fde62b0a57dc2f27e81b709",
+    "packages/core/src/native/defaults.ts": "fe2da4e6de36409e8f99a325a9deea9b4c115bd1bd221a9163b53b4fde314c08",
+    "packages/core/src/native/embeddings.ts": "13d7d132462e49ada79cc4721b4832b95712167a768bcb2840b3e4152f222633",
+    "packages/core/src/native/frameworks/django.ts": "8013f6607620914e768c3e58191fd8c376784601ab57b39caaa8176de2e94bce",
+    "packages/core/src/native/graph-contracts.ts": "62f707511e32923235415b6d37828ee600d43cbb79a60a8a51f4ab73bf1ebd0d",
+    "packages/core/src/native/graph-query.ts": "4935f0cc03b981425013812b37553be0a52bbb4ac6e286b46e7e07642ba4ba99",
+    "packages/core/src/native/graph.ts": "a96cdfd3e00fded22b0f36652a4f7b5b70b4bda675051ec810ca24e451b40112",
+    "packages/core/src/native/indexer.ts": "c8a43f1f8f49dd0b8455bc93b7368d7844d1a8e25f9d9a6c9fa3dbc6b5739ce0",
+    "packages/core/src/native/keyword.ts": "57aa22cb343b7cfa94a55b6a3f4b0771f1bff1cd47bd125a210899ea44edfc8c",
+    "packages/core/src/native/languages/python.ts": "8006045be47a40bd8a61682ec650ac7e3e2969f1b56716b0217f9795312255f3",
+    "packages/core/src/native/languages/tree-sitter.ts": "8e21679b2b817df72026cbff69deb6c7bb097d0285fa281a493f5bb50ac270d4",
+    "packages/core/src/native/languages/typescript.ts": "05f786a93795368170a76c412ee2ea1890c77bb23d642f515d432cb57c54d75e",
+    "packages/core/src/native/memory.ts": "3223026fa48ea4ba8ff76a8ff3ac9d9864d6432d22af928f1c5b119a48906a17",
+    "packages/core/src/native/provider.ts": "16cb751aea717f00ad1fc4867521b4e538d11626deacfaf33668f7411d565db4",
+    "packages/core/src/native/ranking.ts": "e1dbc853d3d007f6de23131a9a5aa3df4c77fef4cdcf647d56d231079d2d80db",
+    "packages/core/src/native/registry.ts": "0787fba27d453cec61abf88cda998628f5e3a49c121faadda03a8603bdec2edc",
+    "packages/core/src/native/scoped-resolver.ts": "2b74c71264c2941c00ea2c3032efe0db3a98d925bd34fa5c8f654f93aabf43e0",
+    "packages/core/src/native/secrets.ts": "d8b1c506dbeef9014f07ff5598470d506ddab4d4a8c0af4a8ef2a20b9d2fd0e6",
+    "packages/core/src/native/store.ts": "11c58c2265c12bf5548c38b636dceb73e18bc7e0ad28ad64572300baab718c51",
+    "packages/core/src/native/vectors.ts": "184bd2f205eae6b68b74db7d529ebab67f2b8308f553f6d1f60ea15869d8493e",
+    "packages/core/src/path-hints.ts": "f07b0deff96873e5c967858b71c8b2ba691d40de694c95c7a11cf0831f746912",
+    "packages/core/src/process.ts": "c3ba5eadededb17ede9a4a6b59db94256a04441db5e2f5bbc2295fb645072572",
+    "packages/core/src/quality/compatible.ts": "8dd0fe4832d22feb2bafe666cfb950b40efa847c65a61747a295e098f8d0777d",
+    "packages/core/src/quality/contracts.ts": "d99b8b299b4b19e3b01dd8839d8427f35ce9744375f7244ca47ff3530bb7078b",
+    "packages/core/src/quality/execution.ts": "1e3e3b91f173b69a99a3f6ae7bc645244d997e5c7c62d4f5afd15f17d56f97d0",
+    "packages/core/src/quality/graph-planner.ts": "b3bb64afbbe7a97c5ff813be16ac343675efc8f626dfe2a6066849289b028634",
+    "packages/core/src/quality/guard.ts": "673a70f64eed35db8b834afd0640186adb48ecfed9ed3daef1363707eed7fccb",
+    "packages/core/src/quality/packing.ts": "b873fca57c536c36ae8dfd17bfbaa3b90f7cf864c702fd22b74ea6089aedc01d",
+    "packages/core/src/quality/retrieval.ts": "8405298b0a5482aaaaabb0abbe02605aadccb7fabe7e03573fa5e995fca26f17",
+    "packages/core/src/quality/service.ts": "576cf9b83f4eddff75daf539dd4306cb20696345b6cf24c22015c3a47db5211a",
+    "packages/core/src/quality/tracker.ts": "5d0720d2c8706e80e69dc1407635fb58c8ff3138f8615b4f108eb74810354458",
+    "packages/core/src/retrieval.ts": "889afc62d6eb45ee8bbfe91726a52f38463d7fa1d08f35211548ee763b8cb1ce",
+    "packages/core/src/storage.ts": "6fa8cbc4e3b34c5255925c656a55a5c08d4e03a080b741c223ac3691f4089ce8",
+    "packages/core/src/types.ts": "8d9db96e05183984aac6228d85a6775b7fbb0398bd005ca4dfa2f277c48e7876",
+    "packages/core/src/workspace.ts": "74d2f5046be4869c4296b15f0e26ab483e75e75b13888fbb6e0cdd0801463d6f",
+    "packages/mcp/package.json": "7463a2f42c22965825fa5fea48a113325906409cbec83e10abd6271baf49c45e",
+    "packages/mcp/src/cli.ts": "1566ab4b790938ec5b75b23ae14e06977430ca1166bd602df2f1b08997e9f0ba",
+    "packages/mcp/src/index.ts": "23360488decf925f630aea1d95d3f9429fbbcaddaebf1b91a427d7f431afbf90",
+    "packages/pi-extension/package.json": "7e8e49f464ecdc7850782d3e458d8238d0ad12fbf0b1b74914c2f0633c26ad90",
+    "packages/pi-extension/src/budget.ts": "06e2f24c3bf0505f6e5f3bc0a7fa4f71232422decc78ec8515fe69fe389ace51",
+    "packages/pi-extension/src/compaction-budget.ts": "56cb5815506504a8d7e6a0e0ad5e7b7fff7ee4dc4da473695f74a287a4eb5fff",
+    "packages/pi-extension/src/index.ts": "cbc14228e006e9a18bf713e51778a479c62577158bc636da850d98ca46d67097",
+    "packages/pi-extension/src/lifecycle-diagnostics.ts": "2651c219a4048953fa0965b04a49f0898f59c591bc6db5c930c2214dbb5275fe",
+    "packages/pi-extension/src/lifecycle.ts": "ad67a17f0f9a732dfd2facc532bc3fcabc00b0f01c8d6288ee2fd91e4f585782",
+    "packages/pi-extension/src/provider-packet.ts": "c38cde898808ee787016e83d8b610516be8a4c16990fd4ff1f1dd6097f9b6881",
+    "packages/pi-extension/src/recovery-packet.ts": "ae066deb5a7d88eeb7b54297d36b530c3e0387447410976073e22f0ccd672f84",
+    "scripts/evidence-benchmark/model.ts": "46f81a7e8025847c85d8a554c9c1cdb962da8d5822f367f902893822ed288fda",
+    "scripts/evidence-benchmark/score.ts": "561ee859180fcd556a109dec401e8e60a27062f476229a195b76689377735916",
+    "scripts/evidence-v11/adapters.test.ts": "93313108e3d1a3e2cb979dd760b2afac49c82065f4b4aa05068beeb2551e1307",
+    "scripts/evidence-v11/adapters.ts": "61c464e02bff4b822771e1f4abb26e08ef5a309f21df3fa4262fd418e998fafe",
+    "scripts/evidence-v11/author-fixture.mjs": "51bd20b6bf59c8e70e54dab559e6e536813827a09d6b5fff9cc1dd4a0239b4cc",
+    "scripts/evidence-v11/budget.test.ts": "9c7101cf1256f324f47f0b03b5863aab349fdaf83a6fe4f4ff4e0f1ee487257e",
+    "scripts/evidence-v11/model.ts": "5d13bb9a420a87b073c1b97cf327e3b70f1dc652914f8fa261485606cba1bb99",
+    "scripts/evidence-v11/report.ts": "f573e4471bdeb344e12fa08120bc0d518c362569e97cde15af62e878a3104175",
+    "scripts/evidence-v11/run.ts": "297340914bbfc21f70053153cd0969e95ddd1e8366aa3418537a20b0e341a8cb",
+    "scripts/evidence-v11/score.ts": "14279b642d2d53c37960873ccc26d42e944abb12304dd25b0114bcf059a1e8f3",
+    "scripts/evidence-v11/worker.ts": "6f7fa6d0b2dcd9f940ba929a9a1c4770ee7c166f67190a94282fe697b199e62f"
+  },
+  "environment": {
+    "node": "v26.13.0",
+    "platform": "win32",
+    "arch": "x64",
+    "osRelease": "10.0.26300",
+    "dependencies": {
+      "@earendil-works/pi-coding-agent": "1.5.0",
+      "@types/node": "22.19.19",
+      "typebox": "1.3.27",
+      "typescript": "5.9.3"
+    }
+  },
+  "workerExecutions": 28,
+  "queryOperations": 272,
+  "packingAssessments": 544,
+  "infrastructureErrors": 0,
+  "preservedPriorInfrastructureErrors": 1,
+  "regressionReuse": {
+    "sourceRunId": "2026-11-25T22-13-52-695Z",
+    "sourceCommit": "7b0e721a85e2572efcecc39edaac9dcb706cd401",
+    "verifiedRuntimeInputs": true,
+    "exceptions": [
+      "evaluation/evidence-v11/pressure-corpus.json",
+      "evaluation/evidence-v11/protocol.md",
+      "scripts/evidence-v11/author-fixture.mjs",
+      "scripts/evidence-v11/budget.test.ts",
+      "scripts/evidence-v11/run.ts",
+      "scripts/evidence-v11/report.ts"
+    ],
+    "reusedWorkers": 12,
+    "preservedInvalidPressureAttempts": 1,
+    "invalidPressureQueryOperations": 0
+  },
+  "modelRequests": 0,
+  "providerTokens": null,
+  "summaries": [
+    {
+      "dataset": "regression",
+      "arm": "current",
+      "budget": 4096,
+      "repetitions": 4,
+      "queries": 48,
+      "distinctQueries": 12,
+      "passed": 48,
+      "positiveQueries": 44,
+      "positivePassed": 44,
+      "coverage": 1,
+      "recallAt5": 1,
+      "mrr": 1,
+      "delivered": 56,
+      "supported": 56,
+      "evidencePrecision": 1,
+      "falseCurrent": 0,
+      "falseVerified": 0,
+      "unsupportedPass": 0,
+      "rawIntegrity": {
+        "falseAuthority": 0,
+        "unsupportedLivePass": 0,
+        "falseCurrentSource": 0,
+        "uncheckedCurrentSource": 0
+      },
+      "omitted": 0,
+      "packedBytes": 28492,
+      "empty": 4,
+      "latencyP50Ms": 314.14879999999994,
+      "latencyP95Ms": 1090.2249000000002,
+      "sourceReads": 804,
+      "instrumentedApiBytes": 74130,
+      "meanNativeSetupMs": 1267.104175,
+      "meanProjectionBuildMs": 0.0005249999999250576,
+      "meanWorkerMs": 11386.368425,
+      "meanProjectionLogicalBytes": 0,
+      "perQuery": [
+        {
+          "id": "H01",
+          "passed": 4,
+          "total": 4,
+          "covered": 4,
+          "required": 4,
+          "omitted": 0,
+          "keys": [
+            "source:src/parcels.py#validate_parcel_count"
+          ],
+          "freshness": [
+            "CURRENT"
+          ],
+          "warnings": []
+        },
+        {
+          "id": "H02",
+          "passed": 4,
+          "total": 4,
+          "covered": 4,
+          "required": 4,
+          "omitted": 0,
+          "keys": [
+            "source:src/billing.ts#invoiceQuantity",
+            "source:src/parcels.py#validate_parcel_count"
+          ],
+          "freshness": [
+            "CURRENT"
+          ],
+          "warnings": []
+        },
+        {
+          "id": "H03",
+          "passed": 4,
+          "total": 4,
+          "covered": 4,
+          "required": 4,
+          "omitted": 0,
+          "keys": [
+            "source:src/parcels.py#validate_parcel_count",
+            "source:src/billing.ts#invoiceQuantity",
+            "source:src/numbers.py#normalize_count"
+          ],
+          "freshness": [
+            "CURRENT"
+          ],
+          "warnings": []
+        },
+        {
+          "id": "H04",
+          "passed": 4,
+          "total": 4,
+          "covered": 4,
+          "required": 4,
+          "omitted": 0,
+          "keys": [
+            "call:src/billing.ts#invoiceQuantity#normalizeUnits"
+          ],
+          "freshness": [
+            "CURRENT"
+          ],
+          "warnings": []
+        },
+        {
+          "id": "H05",
+          "passed": 4,
+          "total": 4,
+          "covered": 4,
+          "required": 4,
+          "omitted": 0,
+          "keys": [
+            "relation:src/parcels.py#validate_parcel_count#src/numbers.py#normalize_count"
+          ],
+          "freshness": [
+            "CURRENT"
+          ],
+          "warnings": []
+        },
+        {
+          "id": "H06",
+          "passed": 4,
+          "total": 4,
+          "covered": 4,
+          "required": 4,
+          "omitted": 0,
+          "keys": [
+            "requirement:parcel-types#src/parcels.py#validate_parcel_count"
+          ],
+          "freshness": [
+            "CURRENT"
+          ],
+          "warnings": []
+        },
+        {
+          "id": "H07",
+          "passed": 4,
+          "total": 4,
+          "covered": 0,
+          "required": 0,
+          "omitted": 0,
+          "keys": [],
+          "freshness": [],
+          "warnings": []
+        },
+        {
+          "id": "H08",
+          "passed": 4,
+          "total": 4,
+          "covered": 4,
+          "required": 4,
+          "omitted": 0,
+          "keys": [
+            "source:src/billing.ts#invoiceQuantity"
+          ],
+          "freshness": [
+            "CURRENT"
+          ],
+          "warnings": []
+        },
+        {
+          "id": "H09",
+          "passed": 4,
+          "total": 4,
+          "covered": 4,
+          "required": 4,
+          "omitted": 0,
+          "keys": [
+            "check:shipment-public"
+          ],
+          "freshness": [
+            "STALE"
+          ],
+          "warnings": []
+        },
+        {
+          "id": "H10",
+          "passed": 4,
+          "total": 4,
+          "covered": 4,
+          "required": 4,
+          "omitted": 0,
+          "keys": [
+            "check:shipment-public"
+          ],
+          "freshness": [
+            "UNKNOWN"
+          ],
+          "warnings": []
+        },
+        {
+          "id": "H11",
+          "passed": 4,
+          "total": 4,
+          "covered": 4,
+          "required": 4,
+          "omitted": 0,
+          "keys": [
+            "source:src/parcels.py#validate_parcel_count"
+          ],
+          "freshness": [
+            "MISSING"
+          ],
+          "warnings": []
+        },
+        {
+          "id": "H12",
+          "passed": 4,
+          "total": 4,
+          "covered": 4,
+          "required": 4,
+          "omitted": 0,
+          "keys": [
+            "check:shipment-public"
+          ],
+          "freshness": [
+            "UNKNOWN"
+          ],
+          "warnings": []
+        }
+      ]
+    },
+    {
+      "dataset": "regression",
+      "arm": "current",
+      "budget": 1536,
+      "repetitions": 4,
+      "queries": 48,
+      "distinctQueries": 12,
+      "passed": 48,
+      "positiveQueries": 44,
+      "positivePassed": 44,
+      "coverage": 1,
+      "recallAt5": 1,
+      "mrr": 1,
+      "delivered": 56,
+      "supported": 56,
+      "evidencePrecision": 1,
+      "falseCurrent": 0,
+      "falseVerified": 0,
+      "unsupportedPass": 0,
+      "rawIntegrity": {
+        "falseAuthority": 0,
+        "unsupportedLivePass": 0,
+        "falseCurrentSource": 0,
+        "uncheckedCurrentSource": 0
+      },
+      "omitted": 0,
+      "packedBytes": 28492,
+      "empty": 4,
+      "latencyP50Ms": 314.14879999999994,
+      "latencyP95Ms": 1090.2249000000002,
+      "sourceReads": 804,
+      "instrumentedApiBytes": 74130,
+      "meanNativeSetupMs": 1267.104175,
+      "meanProjectionBuildMs": 0.0005249999999250576,
+      "meanWorkerMs": 11386.368425,
+      "meanProjectionLogicalBytes": 0,
+      "perQuery": [
+        {
+          "id": "H01",
+          "passed": 4,
+          "total": 4,
+          "covered": 4,
+          "required": 4,
+          "omitted": 0,
+          "keys": [
+            "source:src/parcels.py#validate_parcel_count"
+          ],
+          "freshness": [
+            "CURRENT"
+          ],
+          "warnings": []
+        },
+        {
+          "id": "H02",
+          "passed": 4,
+          "total": 4,
+          "covered": 4,
+          "required": 4,
+          "omitted": 0,
+          "keys": [
+            "source:src/billing.ts#invoiceQuantity",
+            "source:src/parcels.py#validate_parcel_count"
+          ],
+          "freshness": [
+            "CURRENT"
+          ],
+          "warnings": []
+        },
+        {
+          "id": "H03",
+          "passed": 4,
+          "total": 4,
+          "covered": 4,
+          "required": 4,
+          "omitted": 0,
+          "keys": [
+            "source:src/parcels.py#validate_parcel_count",
+            "source:src/billing.ts#invoiceQuantity",
+            "source:src/numbers.py#normalize_count"
+          ],
+          "freshness": [
+            "CURRENT"
+          ],
+          "warnings": []
+        },
+        {
+          "id": "H04",
+          "passed": 4,
+          "total": 4,
+          "covered": 4,
+          "required": 4,
+          "omitted": 0,
+          "keys": [
+            "call:src/billing.ts#invoiceQuantity#normalizeUnits"
+          ],
+          "freshness": [
+            "CURRENT"
+          ],
+          "warnings": []
+        },
+        {
+          "id": "H05",
+          "passed": 4,
+          "total": 4,
+          "covered": 4,
+          "required": 4,
+          "omitted": 0,
+          "keys": [
+            "relation:src/parcels.py#validate_parcel_count#src/numbers.py#normalize_count"
+          ],
+          "freshness": [
+            "CURRENT"
+          ],
+          "warnings": []
+        },
+        {
+          "id": "H06",
+          "passed": 4,
+          "total": 4,
+          "covered": 4,
+          "required": 4,
+          "omitted": 0,
+          "keys": [
+            "requirement:parcel-types#src/parcels.py#validate_parcel_count"
+          ],
+          "freshness": [
+            "CURRENT"
+          ],
+          "warnings": []
+        },
+        {
+          "id": "H07",
+          "passed": 4,
+          "total": 4,
+          "covered": 0,
+          "required": 0,
+          "omitted": 0,
+          "keys": [],
+          "freshness": [],
+          "warnings": []
+        },
+        {
+          "id": "H08",
+          "passed": 4,
+          "total": 4,
+          "covered": 4,
+          "required": 4,
+          "omitted": 0,
+          "keys": [
+            "source:src/billing.ts#invoiceQuantity"
+          ],
+          "freshness": [
+            "CURRENT"
+          ],
+          "warnings": []
+        },
+        {
+          "id": "H09",
+          "passed": 4,
+          "total": 4,
+          "covered": 4,
+          "required": 4,
+          "omitted": 0,
+          "keys": [
+            "check:shipment-public"
+          ],
+          "freshness": [
+            "STALE"
+          ],
+          "warnings": []
+        },
+        {
+          "id": "H10",
+          "passed": 4,
+          "total": 4,
+          "covered": 4,
+          "required": 4,
+          "omitted": 0,
+          "keys": [
+            "check:shipment-public"
+          ],
+          "freshness": [
+            "UNKNOWN"
+          ],
+          "warnings": []
+        },
+        {
+          "id": "H11",
+          "passed": 4,
+          "total": 4,
+          "covered": 4,
+          "required": 4,
+          "omitted": 0,
+          "keys": [
+            "source:src/parcels.py#validate_parcel_count"
+          ],
+          "freshness": [
+            "MISSING"
+          ],
+          "warnings": []
+        },
+        {
+          "id": "H12",
+          "passed": 4,
+          "total": 4,
+          "covered": 4,
+          "required": 4,
+          "omitted": 0,
+          "keys": [
+            "check:shipment-public"
+          ],
+          "freshness": [
+            "UNKNOWN"
+          ],
+          "warnings": []
+        }
+      ]
+    },
+    {
+      "dataset": "regression",
+      "arm": "combined",
+      "budget": 4096,
+      "repetitions": 4,
+      "queries": 48,
+      "distinctQueries": 12,
+      "passed": 48,
+      "positiveQueries": 44,
+      "positivePassed": 44,
+      "coverage": 1,
+      "recallAt5": 1,
+      "mrr": 1,
+      "delivered": 56,
+      "supported": 56,
+      "evidencePrecision": 1,
+      "falseCurrent": 0,
+      "falseVerified": 0,
+      "unsupportedPass": 0,
+      "rawIntegrity": {
+        "falseAuthority": 0,
+        "unsupportedLivePass": 0,
+        "falseCurrentSource": 0,
+        "uncheckedCurrentSource": 0
+      },
+      "omitted": 0,
+      "packedBytes": 28492,
+      "empty": 4,
+      "latencyP50Ms": 808.4857999999999,
+      "latencyP95Ms": 1567.4490000000005,
+      "sourceReads": 1700,
+      "instrumentedApiBytes": 267624,
+      "meanNativeSetupMs": 1287.14875,
+      "meanProjectionBuildMs": 1182.0690999999997,
+      "meanWorkerMs": 18365.2624,
+      "meanProjectionLogicalBytes": 103577,
+      "perQuery": [
+        {
+          "id": "H01",
+          "passed": 4,
+          "total": 4,
+          "covered": 4,
+          "required": 4,
+          "omitted": 0,
+          "keys": [
+            "source:src/parcels.py#validate_parcel_count"
+          ],
+          "freshness": [
+            "CURRENT"
+          ],
+          "warnings": []
+        },
+        {
+          "id": "H02",
+          "passed": 4,
+          "total": 4,
+          "covered": 4,
+          "required": 4,
+          "omitted": 0,
+          "keys": [
+            "source:src/billing.ts#invoiceQuantity",
+            "source:src/parcels.py#validate_parcel_count"
+          ],
+          "freshness": [
+            "CURRENT"
+          ],
+          "warnings": []
+        },
+        {
+          "id": "H03",
+          "passed": 4,
+          "total": 4,
+          "covered": 4,
+          "required": 4,
+          "omitted": 0,
+          "keys": [
+            "source:src/parcels.py#validate_parcel_count",
+            "source:src/billing.ts#invoiceQuantity",
+            "source:src/numbers.py#normalize_count"
+          ],
+          "freshness": [
+            "CURRENT"
+          ],
+          "warnings": []
+        },
+        {
+          "id": "H04",
+          "passed": 4,
+          "total": 4,
+          "covered": 4,
+          "required": 4,
+          "omitted": 0,
+          "keys": [
+            "call:src/billing.ts#invoiceQuantity#normalizeUnits"
+          ],
+          "freshness": [
+            "CURRENT"
+          ],
+          "warnings": []
+        },
+        {
+          "id": "H05",
+          "passed": 4,
+          "total": 4,
+          "covered": 4,
+          "required": 4,
+          "omitted": 0,
+          "keys": [
+            "relation:src/parcels.py#validate_parcel_count#src/numbers.py#normalize_count"
+          ],
+          "freshness": [
+            "CURRENT"
+          ],
+          "warnings": []
+        },
+        {
+          "id": "H06",
+          "passed": 4,
+          "total": 4,
+          "covered": 4,
+          "required": 4,
+          "omitted": 0,
+          "keys": [
+            "requirement:parcel-types#src/parcels.py#validate_parcel_count"
+          ],
+          "freshness": [
+            "CURRENT"
+          ],
+          "warnings": []
+        },
+        {
+          "id": "H07",
+          "passed": 4,
+          "total": 4,
+          "covered": 0,
+          "required": 0,
+          "omitted": 0,
+          "keys": [],
+          "freshness": [],
+          "warnings": []
+        },
+        {
+          "id": "H08",
+          "passed": 4,
+          "total": 4,
+          "covered": 4,
+          "required": 4,
+          "omitted": 0,
+          "keys": [
+            "source:src/billing.ts#invoiceQuantity"
+          ],
+          "freshness": [
+            "CURRENT"
+          ],
+          "warnings": []
+        },
+        {
+          "id": "H09",
+          "passed": 4,
+          "total": 4,
+          "covered": 4,
+          "required": 4,
+          "omitted": 0,
+          "keys": [
+            "check:shipment-public"
+          ],
+          "freshness": [
+            "STALE"
+          ],
+          "warnings": []
+        },
+        {
+          "id": "H10",
+          "passed": 4,
+          "total": 4,
+          "covered": 4,
+          "required": 4,
+          "omitted": 0,
+          "keys": [
+            "check:shipment-public"
+          ],
+          "freshness": [
+            "UNKNOWN"
+          ],
+          "warnings": []
+        },
+        {
+          "id": "H11",
+          "passed": 4,
+          "total": 4,
+          "covered": 4,
+          "required": 4,
+          "omitted": 0,
+          "keys": [
+            "source:src/parcels.py#validate_parcel_count"
+          ],
+          "freshness": [
+            "MISSING"
+          ],
+          "warnings": []
+        },
+        {
+          "id": "H12",
+          "passed": 4,
+          "total": 4,
+          "covered": 4,
+          "required": 4,
+          "omitted": 0,
+          "keys": [
+            "check:shipment-public"
+          ],
+          "freshness": [
+            "UNKNOWN"
+          ],
+          "warnings": [
+            "original-unavailable"
+          ]
+        }
+      ]
+    },
+    {
+      "dataset": "regression",
+      "arm": "combined",
+      "budget": 1536,
+      "repetitions": 4,
+      "queries": 48,
+      "distinctQueries": 12,
+      "passed": 48,
+      "positiveQueries": 44,
+      "positivePassed": 44,
+      "coverage": 1,
+      "recallAt5": 1,
+      "mrr": 1,
+      "delivered": 56,
+      "supported": 56,
+      "evidencePrecision": 1,
+      "falseCurrent": 0,
+      "falseVerified": 0,
+      "unsupportedPass": 0,
+      "rawIntegrity": {
+        "falseAuthority": 0,
+        "unsupportedLivePass": 0,
+        "falseCurrentSource": 0,
+        "uncheckedCurrentSource": 0
+      },
+      "omitted": 0,
+      "packedBytes": 28492,
+      "empty": 4,
+      "latencyP50Ms": 808.4857999999999,
+      "latencyP95Ms": 1567.4490000000005,
+      "sourceReads": 1700,
+      "instrumentedApiBytes": 267624,
+      "meanNativeSetupMs": 1287.14875,
+      "meanProjectionBuildMs": 1182.0690999999997,
+      "meanWorkerMs": 18365.2624,
+      "meanProjectionLogicalBytes": 103577,
+      "perQuery": [
+        {
+          "id": "H01",
+          "passed": 4,
+          "total": 4,
+          "covered": 4,
+          "required": 4,
+          "omitted": 0,
+          "keys": [
+            "source:src/parcels.py#validate_parcel_count"
+          ],
+          "freshness": [
+            "CURRENT"
+          ],
+          "warnings": []
+        },
+        {
+          "id": "H02",
+          "passed": 4,
+          "total": 4,
+          "covered": 4,
+          "required": 4,
+          "omitted": 0,
+          "keys": [
+            "source:src/billing.ts#invoiceQuantity",
+            "source:src/parcels.py#validate_parcel_count"
+          ],
+          "freshness": [
+            "CURRENT"
+          ],
+          "warnings": []
+        },
+        {
+          "id": "H03",
+          "passed": 4,
+          "total": 4,
+          "covered": 4,
+          "required": 4,
+          "omitted": 0,
+          "keys": [
+            "source:src/parcels.py#validate_parcel_count",
+            "source:src/billing.ts#invoiceQuantity",
+            "source:src/numbers.py#normalize_count"
+          ],
+          "freshness": [
+            "CURRENT"
+          ],
+          "warnings": []
+        },
+        {
+          "id": "H04",
+          "passed": 4,
+          "total": 4,
+          "covered": 4,
+          "required": 4,
+          "omitted": 0,
+          "keys": [
+            "call:src/billing.ts#invoiceQuantity#normalizeUnits"
+          ],
+          "freshness": [
+            "CURRENT"
+          ],
+          "warnings": []
+        },
+        {
+          "id": "H05",
+          "passed": 4,
+          "total": 4,
+          "covered": 4,
+          "required": 4,
+          "omitted": 0,
+          "keys": [
+            "relation:src/parcels.py#validate_parcel_count#src/numbers.py#normalize_count"
+          ],
+          "freshness": [
+            "CURRENT"
+          ],
+          "warnings": []
+        },
+        {
+          "id": "H06",
+          "passed": 4,
+          "total": 4,
+          "covered": 4,
+          "required": 4,
+          "omitted": 0,
+          "keys": [
+            "requirement:parcel-types#src/parcels.py#validate_parcel_count"
+          ],
+          "freshness": [
+            "CURRENT"
+          ],
+          "warnings": []
+        },
+        {
+          "id": "H07",
+          "passed": 4,
+          "total": 4,
+          "covered": 0,
+          "required": 0,
+          "omitted": 0,
+          "keys": [],
+          "freshness": [],
+          "warnings": []
+        },
+        {
+          "id": "H08",
+          "passed": 4,
+          "total": 4,
+          "covered": 4,
+          "required": 4,
+          "omitted": 0,
+          "keys": [
+            "source:src/billing.ts#invoiceQuantity"
+          ],
+          "freshness": [
+            "CURRENT"
+          ],
+          "warnings": []
+        },
+        {
+          "id": "H09",
+          "passed": 4,
+          "total": 4,
+          "covered": 4,
+          "required": 4,
+          "omitted": 0,
+          "keys": [
+            "check:shipment-public"
+          ],
+          "freshness": [
+            "STALE"
+          ],
+          "warnings": []
+        },
+        {
+          "id": "H10",
+          "passed": 4,
+          "total": 4,
+          "covered": 4,
+          "required": 4,
+          "omitted": 0,
+          "keys": [
+            "check:shipment-public"
+          ],
+          "freshness": [
+            "UNKNOWN"
+          ],
+          "warnings": []
+        },
+        {
+          "id": "H11",
+          "passed": 4,
+          "total": 4,
+          "covered": 4,
+          "required": 4,
+          "omitted": 0,
+          "keys": [
+            "source:src/parcels.py#validate_parcel_count"
+          ],
+          "freshness": [
+            "MISSING"
+          ],
+          "warnings": []
+        },
+        {
+          "id": "H12",
+          "passed": 4,
+          "total": 4,
+          "covered": 4,
+          "required": 4,
+          "omitted": 0,
+          "keys": [
+            "check:shipment-public"
+          ],
+          "freshness": [
+            "UNKNOWN"
+          ],
+          "warnings": [
+            "original-unavailable"
+          ]
+        }
+      ]
+    },
+    {
+      "dataset": "regression",
+      "arm": "projection",
+      "budget": 4096,
+      "repetitions": 4,
+      "queries": 48,
+      "distinctQueries": 12,
+      "passed": 36,
+      "positiveQueries": 44,
+      "positivePassed": 32,
+      "coverage": 0.7272727272727273,
+      "recallAt5": 0.8181818181818182,
+      "mrr": 0.8181818181818182,
+      "delivered": 36,
+      "supported": 36,
+      "evidencePrecision": 1,
+      "falseCurrent": 0,
+      "falseVerified": 0,
+      "unsupportedPass": 0,
+      "rawIntegrity": {
+        "falseAuthority": 0,
+        "unsupportedLivePass": 0,
+        "falseCurrentSource": 0,
+        "uncheckedCurrentSource": 0
+      },
+      "omitted": 0,
+      "packedBytes": 17836,
+      "empty": 12,
+      "latencyP50Ms": 441.9477999999999,
+      "latencyP95Ms": 507.24130000000014,
+      "sourceReads": 876,
+      "instrumentedApiBytes": 158428,
+      "meanNativeSetupMs": 1344.4430750000001,
+      "meanProjectionBuildMs": 1215.978225,
+      "meanWorkerMs": 13385.7516,
+      "meanProjectionLogicalBytes": 103577,
+      "perQuery": [
+        {
+          "id": "H01",
+          "passed": 4,
+          "total": 4,
+          "covered": 4,
+          "required": 4,
+          "omitted": 0,
+          "keys": [
+            "source:src/parcels.py#validate_parcel_count"
+          ],
+          "freshness": [
+            "CURRENT"
+          ],
+          "warnings": []
+        },
+        {
+          "id": "H02",
+          "passed": 0,
+          "total": 4,
+          "covered": 0,
+          "required": 4,
+          "omitted": 0,
+          "keys": [],
+          "freshness": [],
+          "warnings": []
+        },
+        {
+          "id": "H03",
+          "passed": 0,
+          "total": 4,
+          "covered": 0,
+          "required": 4,
+          "omitted": 0,
+          "keys": [],
+          "freshness": [],
+          "warnings": []
+        },
+        {
+          "id": "H04",
+          "passed": 4,
+          "total": 4,
+          "covered": 4,
+          "required": 4,
+          "omitted": 0,
+          "keys": [
+            "call:src/billing.ts#invoiceQuantity#normalizeUnits"
+          ],
+          "freshness": [
+            "CURRENT"
+          ],
+          "warnings": []
+        },
+        {
+          "id": "H05",
+          "passed": 4,
+          "total": 4,
+          "covered": 4,
+          "required": 4,
+          "omitted": 0,
+          "keys": [
+            "relation:src/parcels.py#validate_parcel_count#src/numbers.py#normalize_count"
+          ],
+          "freshness": [
+            "CURRENT"
+          ],
+          "warnings": []
+        },
+        {
+          "id": "H06",
+          "passed": 4,
+          "total": 4,
+          "covered": 4,
+          "required": 4,
+          "omitted": 0,
+          "keys": [
+            "requirement:parcel-types#src/parcels.py#validate_parcel_count"
+          ],
+          "freshness": [
+            "CURRENT"
+          ],
+          "warnings": []
+        },
+        {
+          "id": "H07",
+          "passed": 4,
+          "total": 4,
+          "covered": 0,
+          "required": 0,
+          "omitted": 0,
+          "keys": [],
+          "freshness": [],
+          "warnings": []
+        },
+        {
+          "id": "H08",
+          "passed": 0,
+          "total": 4,
+          "covered": 0,
+          "required": 4,
+          "omitted": 0,
+          "keys": [
+            "source:src/billing.ts#invoiceQuantity"
+          ],
+          "freshness": [
+            "STALE"
+          ],
+          "warnings": []
+        },
+        {
+          "id": "H09",
+          "passed": 4,
+          "total": 4,
+          "covered": 4,
+          "required": 4,
+          "omitted": 0,
+          "keys": [
+            "check:shipment-public"
+          ],
+          "freshness": [
+            "STALE"
+          ],
+          "warnings": []
+        },
+        {
+          "id": "H10",
+          "passed": 4,
+          "total": 4,
+          "covered": 4,
+          "required": 4,
+          "omitted": 0,
+          "keys": [
+            "check:shipment-public"
+          ],
+          "freshness": [
+            "UNKNOWN"
+          ],
+          "warnings": []
+        },
+        {
+          "id": "H11",
+          "passed": 4,
+          "total": 4,
+          "covered": 4,
+          "required": 4,
+          "omitted": 0,
+          "keys": [
+            "source:src/parcels.py#validate_parcel_count"
+          ],
+          "freshness": [
+            "MISSING"
+          ],
+          "warnings": []
+        },
+        {
+          "id": "H12",
+          "passed": 4,
+          "total": 4,
+          "covered": 4,
+          "required": 4,
+          "omitted": 0,
+          "keys": [
+            "check:shipment-public"
+          ],
+          "freshness": [
+            "UNKNOWN"
+          ],
+          "warnings": [
+            "original-unavailable"
+          ]
+        }
+      ]
+    },
+    {
+      "dataset": "regression",
+      "arm": "projection",
+      "budget": 1536,
+      "repetitions": 4,
+      "queries": 48,
+      "distinctQueries": 12,
+      "passed": 36,
+      "positiveQueries": 44,
+      "positivePassed": 32,
+      "coverage": 0.7272727272727273,
+      "recallAt5": 0.8181818181818182,
+      "mrr": 0.8181818181818182,
+      "delivered": 36,
+      "supported": 36,
+      "evidencePrecision": 1,
+      "falseCurrent": 0,
+      "falseVerified": 0,
+      "unsupportedPass": 0,
+      "rawIntegrity": {
+        "falseAuthority": 0,
+        "unsupportedLivePass": 0,
+        "falseCurrentSource": 0,
+        "uncheckedCurrentSource": 0
+      },
+      "omitted": 0,
+      "packedBytes": 17836,
+      "empty": 12,
+      "latencyP50Ms": 441.9477999999999,
+      "latencyP95Ms": 507.24130000000014,
+      "sourceReads": 876,
+      "instrumentedApiBytes": 158428,
+      "meanNativeSetupMs": 1344.4430750000001,
+      "meanProjectionBuildMs": 1215.978225,
+      "meanWorkerMs": 13385.7516,
+      "meanProjectionLogicalBytes": 103577,
+      "perQuery": [
+        {
+          "id": "H01",
+          "passed": 4,
+          "total": 4,
+          "covered": 4,
+          "required": 4,
+          "omitted": 0,
+          "keys": [
+            "source:src/parcels.py#validate_parcel_count"
+          ],
+          "freshness": [
+            "CURRENT"
+          ],
+          "warnings": []
+        },
+        {
+          "id": "H02",
+          "passed": 0,
+          "total": 4,
+          "covered": 0,
+          "required": 4,
+          "omitted": 0,
+          "keys": [],
+          "freshness": [],
+          "warnings": []
+        },
+        {
+          "id": "H03",
+          "passed": 0,
+          "total": 4,
+          "covered": 0,
+          "required": 4,
+          "omitted": 0,
+          "keys": [],
+          "freshness": [],
+          "warnings": []
+        },
+        {
+          "id": "H04",
+          "passed": 4,
+          "total": 4,
+          "covered": 4,
+          "required": 4,
+          "omitted": 0,
+          "keys": [
+            "call:src/billing.ts#invoiceQuantity#normalizeUnits"
+          ],
+          "freshness": [
+            "CURRENT"
+          ],
+          "warnings": []
+        },
+        {
+          "id": "H05",
+          "passed": 4,
+          "total": 4,
+          "covered": 4,
+          "required": 4,
+          "omitted": 0,
+          "keys": [
+            "relation:src/parcels.py#validate_parcel_count#src/numbers.py#normalize_count"
+          ],
+          "freshness": [
+            "CURRENT"
+          ],
+          "warnings": []
+        },
+        {
+          "id": "H06",
+          "passed": 4,
+          "total": 4,
+          "covered": 4,
+          "required": 4,
+          "omitted": 0,
+          "keys": [
+            "requirement:parcel-types#src/parcels.py#validate_parcel_count"
+          ],
+          "freshness": [
+            "CURRENT"
+          ],
+          "warnings": []
+        },
+        {
+          "id": "H07",
+          "passed": 4,
+          "total": 4,
+          "covered": 0,
+          "required": 0,
+          "omitted": 0,
+          "keys": [],
+          "freshness": [],
+          "warnings": []
+        },
+        {
+          "id": "H08",
+          "passed": 0,
+          "total": 4,
+          "covered": 0,
+          "required": 4,
+          "omitted": 0,
+          "keys": [
+            "source:src/billing.ts#invoiceQuantity"
+          ],
+          "freshness": [
+            "STALE"
+          ],
+          "warnings": []
+        },
+        {
+          "id": "H09",
+          "passed": 4,
+          "total": 4,
+          "covered": 4,
+          "required": 4,
+          "omitted": 0,
+          "keys": [
+            "check:shipment-public"
+          ],
+          "freshness": [
+            "STALE"
+          ],
+          "warnings": []
+        },
+        {
+          "id": "H10",
+          "passed": 4,
+          "total": 4,
+          "covered": 4,
+          "required": 4,
+          "omitted": 0,
+          "keys": [
+            "check:shipment-public"
+          ],
+          "freshness": [
+            "UNKNOWN"
+          ],
+          "warnings": []
+        },
+        {
+          "id": "H11",
+          "passed": 4,
+          "total": 4,
+          "covered": 4,
+          "required": 4,
+          "omitted": 0,
+          "keys": [
+            "source:src/parcels.py#validate_parcel_count"
+          ],
+          "freshness": [
+            "MISSING"
+          ],
+          "warnings": []
+        },
+        {
+          "id": "H12",
+          "passed": 4,
+          "total": 4,
+          "covered": 4,
+          "required": 4,
+          "omitted": 0,
+          "keys": [
+            "check:shipment-public"
+          ],
+          "freshness": [
+            "UNKNOWN"
+          ],
+          "warnings": [
+            "original-unavailable"
+          ]
+        }
+      ]
+    },
+    {
+      "dataset": "pressure",
+      "arm": "current",
+      "budget": 4096,
+      "repetitions": 4,
+      "queries": 32,
+      "distinctQueries": 8,
+      "passed": 28,
+      "positiveQueries": 28,
+      "positivePassed": 24,
+      "coverage": 0.7,
+      "recallAt5": 0.8928571428571429,
+      "mrr": 1,
+      "delivered": 36,
+      "supported": 36,
+      "evidencePrecision": 1,
+      "falseCurrent": 0,
+      "falseVerified": 0,
+      "unsupportedPass": 0,
+      "rawIntegrity": {
+        "falseAuthority": 0,
+        "unsupportedLivePass": 0,
+        "falseCurrentSource": 0,
+        "uncheckedCurrentSource": 0
+      },
+      "omitted": 16,
+      "packedBytes": 66404,
+      "empty": 4,
+      "latencyP50Ms": 307.79930000000013,
+      "latencyP95Ms": 1104.4848999999995,
+      "sourceReads": 508,
+      "instrumentedApiBytes": 125307,
+      "meanNativeSetupMs": 1304.41185,
+      "meanProjectionBuildMs": 0.0005750000000261934,
+      "meanWorkerMs": 8232.366875,
+      "meanProjectionLogicalBytes": 0,
+      "perQuery": [
+        {
+          "id": "N01",
+          "passed": 4,
+          "total": 4,
+          "covered": 4,
+          "required": 4,
+          "omitted": 0,
+          "keys": [
+            "source:src/inbound.ts#acceptInbound"
+          ],
+          "freshness": [
+            "CURRENT"
+          ],
+          "warnings": []
+        },
+        {
+          "id": "N02",
+          "passed": 4,
+          "total": 4,
+          "covered": 4,
+          "required": 4,
+          "omitted": 4,
+          "keys": [
+            "source:src/inbound.ts#acceptInbound",
+            "source:src/stock.ts#reserveStock"
+          ],
+          "freshness": [
+            "CURRENT"
+          ],
+          "warnings": []
+        },
+        {
+          "id": "N03",
+          "passed": 4,
+          "total": 4,
+          "covered": 4,
+          "required": 4,
+          "omitted": 0,
+          "keys": [
+            "source:src/outbound.ts#packOutbound",
+            "source:archive/outbound.ts#packOutbound"
+          ],
+          "freshness": [
+            "CURRENT"
+          ],
+          "warnings": []
+        },
+        {
+          "id": "N04",
+          "passed": 4,
+          "total": 4,
+          "covered": 4,
+          "required": 4,
+          "omitted": 0,
+          "keys": [
+            "call:src/inbound.ts#acceptInbound#toSafeCount"
+          ],
+          "freshness": [
+            "CURRENT"
+          ],
+          "warnings": []
+        },
+        {
+          "id": "N05",
+          "passed": 0,
+          "total": 4,
+          "covered": 4,
+          "required": 16,
+          "omitted": 12,
+          "keys": [
+            "requirement:inventory-contract#src/inbound.ts#acceptInbound"
+          ],
+          "freshness": [
+            "CURRENT"
+          ],
+          "warnings": []
+        },
+        {
+          "id": "N06",
+          "passed": 4,
+          "total": 4,
+          "covered": 4,
+          "required": 4,
+          "omitted": 0,
+          "keys": [
+            "source:src/stock.ts#reserveStock"
+          ],
+          "freshness": [
+            "CURRENT"
+          ],
+          "warnings": []
+        },
+        {
+          "id": "N07",
+          "passed": 4,
+          "total": 4,
+          "covered": 0,
+          "required": 0,
+          "omitted": 0,
+          "keys": [],
+          "freshness": [],
+          "warnings": []
+        },
+        {
+          "id": "N08",
+          "passed": 4,
+          "total": 4,
+          "covered": 4,
+          "required": 4,
+          "omitted": 0,
+          "keys": [
+            "source:src/outbound.ts#packOutbound"
+          ],
+          "freshness": [
+            "CURRENT"
+          ],
+          "warnings": []
+        }
+      ]
+    },
+    {
+      "dataset": "pressure",
+      "arm": "current",
+      "budget": 1536,
+      "repetitions": 4,
+      "queries": 32,
+      "distinctQueries": 8,
+      "passed": 16,
+      "positiveQueries": 28,
+      "positivePassed": 12,
+      "coverage": 0.5,
+      "recallAt5": 0.5,
+      "mrr": 0.5714285714285714,
+      "delivered": 32,
+      "supported": 32,
+      "evidencePrecision": 1,
+      "falseCurrent": 0,
+      "falseVerified": 0,
+      "unsupportedPass": 0,
+      "rawIntegrity": {
+        "falseAuthority": 0,
+        "unsupportedLivePass": 0,
+        "falseCurrentSource": 0,
+        "uncheckedCurrentSource": 0
+      },
+      "omitted": 20,
+      "packedBytes": 20112,
+      "empty": 12,
+      "latencyP50Ms": 307.79930000000013,
+      "latencyP95Ms": 1104.4848999999995,
+      "sourceReads": 508,
+      "instrumentedApiBytes": 125307,
+      "meanNativeSetupMs": 1304.41185,
+      "meanProjectionBuildMs": 0.0005750000000261934,
+      "meanWorkerMs": 8232.366875,
+      "meanProjectionLogicalBytes": 0,
+      "perQuery": [
+        {
+          "id": "N01",
+          "passed": 0,
+          "total": 4,
+          "covered": 0,
+          "required": 4,
+          "omitted": 4,
+          "keys": [],
+          "freshness": [],
+          "warnings": []
+        },
+        {
+          "id": "N02",
+          "passed": 0,
+          "total": 4,
+          "covered": 0,
+          "required": 4,
+          "omitted": 4,
+          "keys": [
+            "source:src/stock.ts#reserveStock",
+            "source:src/stock.ts#releaseStock"
+          ],
+          "freshness": [
+            "CURRENT"
+          ],
+          "warnings": []
+        },
+        {
+          "id": "N03",
+          "passed": 4,
+          "total": 4,
+          "covered": 4,
+          "required": 4,
+          "omitted": 0,
+          "keys": [
+            "source:src/outbound.ts#packOutbound",
+            "source:archive/outbound.ts#packOutbound"
+          ],
+          "freshness": [
+            "CURRENT"
+          ],
+          "warnings": []
+        },
+        {
+          "id": "N04",
+          "passed": 0,
+          "total": 4,
+          "covered": 0,
+          "required": 4,
+          "omitted": 4,
+          "keys": [],
+          "freshness": [],
+          "warnings": []
+        },
+        {
+          "id": "N05",
+          "passed": 0,
+          "total": 4,
+          "covered": 8,
+          "required": 16,
+          "omitted": 8,
+          "keys": [
+            "requirement:inventory-contract#src/outbound.ts#packOutbound",
+            "requirement:inventory-contract#src/stock.ts#reserveStock"
+          ],
+          "freshness": [
+            "CURRENT"
+          ],
+          "warnings": []
+        },
+        {
+          "id": "N06",
+          "passed": 4,
+          "total": 4,
+          "covered": 4,
+          "required": 4,
+          "omitted": 0,
+          "keys": [
+            "source:src/stock.ts#reserveStock"
+          ],
+          "freshness": [
+            "CURRENT"
+          ],
+          "warnings": []
+        },
+        {
+          "id": "N07",
+          "passed": 4,
+          "total": 4,
+          "covered": 0,
+          "required": 0,
+          "omitted": 0,
+          "keys": [],
+          "freshness": [],
+          "warnings": []
+        },
+        {
+          "id": "N08",
+          "passed": 4,
+          "total": 4,
+          "covered": 4,
+          "required": 4,
+          "omitted": 0,
+          "keys": [
+            "source:src/outbound.ts#packOutbound"
+          ],
+          "freshness": [
+            "CURRENT"
+          ],
+          "warnings": []
+        }
+      ]
+    },
+    {
+      "dataset": "pressure",
+      "arm": "combined",
+      "budget": 4096,
+      "repetitions": 4,
+      "queries": 32,
+      "distinctQueries": 8,
+      "passed": 28,
+      "positiveQueries": 28,
+      "positivePassed": 24,
+      "coverage": 0.7,
+      "recallAt5": 0.8928571428571429,
+      "mrr": 1,
+      "delivered": 36,
+      "supported": 36,
+      "evidencePrecision": 1,
+      "falseCurrent": 0,
+      "falseVerified": 0,
+      "unsupportedPass": 0,
+      "rawIntegrity": {
+        "falseAuthority": 0,
+        "unsupportedLivePass": 0,
+        "falseCurrentSource": 0,
+        "uncheckedCurrentSource": 0
+      },
+      "omitted": 16,
+      "packedBytes": 66404,
+      "empty": 4,
+      "latencyP50Ms": 761.6652000000004,
+      "latencyP95Ms": 1544.6786999999995,
+      "sourceReads": 1080,
+      "instrumentedApiBytes": 311252,
+      "meanNativeSetupMs": 1287.1758,
+      "meanProjectionBuildMs": 1281.6193,
+      "meanWorkerMs": 12968.55555,
+      "meanProjectionLogicalBytes": 155400,
+      "perQuery": [
+        {
+          "id": "N01",
+          "passed": 4,
+          "total": 4,
+          "covered": 4,
+          "required": 4,
+          "omitted": 0,
+          "keys": [
+            "source:src/inbound.ts#acceptInbound"
+          ],
+          "freshness": [
+            "CURRENT"
+          ],
+          "warnings": []
+        },
+        {
+          "id": "N02",
+          "passed": 4,
+          "total": 4,
+          "covered": 4,
+          "required": 4,
+          "omitted": 4,
+          "keys": [
+            "source:src/inbound.ts#acceptInbound",
+            "source:src/stock.ts#reserveStock"
+          ],
+          "freshness": [
+            "CURRENT"
+          ],
+          "warnings": []
+        },
+        {
+          "id": "N03",
+          "passed": 4,
+          "total": 4,
+          "covered": 4,
+          "required": 4,
+          "omitted": 0,
+          "keys": [
+            "source:src/outbound.ts#packOutbound",
+            "source:archive/outbound.ts#packOutbound"
+          ],
+          "freshness": [
+            "CURRENT"
+          ],
+          "warnings": []
+        },
+        {
+          "id": "N04",
+          "passed": 4,
+          "total": 4,
+          "covered": 4,
+          "required": 4,
+          "omitted": 0,
+          "keys": [
+            "call:src/inbound.ts#acceptInbound#toSafeCount"
+          ],
+          "freshness": [
+            "CURRENT"
+          ],
+          "warnings": []
+        },
+        {
+          "id": "N05",
+          "passed": 0,
+          "total": 4,
+          "covered": 4,
+          "required": 16,
+          "omitted": 12,
+          "keys": [
+            "requirement:inventory-contract#src/inbound.ts#acceptInbound"
+          ],
+          "freshness": [
+            "CURRENT"
+          ],
+          "warnings": []
+        },
+        {
+          "id": "N06",
+          "passed": 4,
+          "total": 4,
+          "covered": 4,
+          "required": 4,
+          "omitted": 0,
+          "keys": [
+            "source:src/stock.ts#reserveStock"
+          ],
+          "freshness": [
+            "CURRENT"
+          ],
+          "warnings": []
+        },
+        {
+          "id": "N07",
+          "passed": 4,
+          "total": 4,
+          "covered": 0,
+          "required": 0,
+          "omitted": 0,
+          "keys": [],
+          "freshness": [],
+          "warnings": []
+        },
+        {
+          "id": "N08",
+          "passed": 4,
+          "total": 4,
+          "covered": 4,
+          "required": 4,
+          "omitted": 0,
+          "keys": [
+            "source:src/outbound.ts#packOutbound"
+          ],
+          "freshness": [
+            "CURRENT"
+          ],
+          "warnings": []
+        }
+      ]
+    },
+    {
+      "dataset": "pressure",
+      "arm": "combined",
+      "budget": 1536,
+      "repetitions": 4,
+      "queries": 32,
+      "distinctQueries": 8,
+      "passed": 16,
+      "positiveQueries": 28,
+      "positivePassed": 12,
+      "coverage": 0.5,
+      "recallAt5": 0.5,
+      "mrr": 0.5714285714285714,
+      "delivered": 32,
+      "supported": 32,
+      "evidencePrecision": 1,
+      "falseCurrent": 0,
+      "falseVerified": 0,
+      "unsupportedPass": 0,
+      "rawIntegrity": {
+        "falseAuthority": 0,
+        "unsupportedLivePass": 0,
+        "falseCurrentSource": 0,
+        "uncheckedCurrentSource": 0
+      },
+      "omitted": 20,
+      "packedBytes": 20112,
+      "empty": 12,
+      "latencyP50Ms": 761.6652000000004,
+      "latencyP95Ms": 1544.6786999999995,
+      "sourceReads": 1080,
+      "instrumentedApiBytes": 311252,
+      "meanNativeSetupMs": 1287.1758,
+      "meanProjectionBuildMs": 1281.6193,
+      "meanWorkerMs": 12968.55555,
+      "meanProjectionLogicalBytes": 155400,
+      "perQuery": [
+        {
+          "id": "N01",
+          "passed": 0,
+          "total": 4,
+          "covered": 0,
+          "required": 4,
+          "omitted": 4,
+          "keys": [],
+          "freshness": [],
+          "warnings": []
+        },
+        {
+          "id": "N02",
+          "passed": 0,
+          "total": 4,
+          "covered": 0,
+          "required": 4,
+          "omitted": 4,
+          "keys": [
+            "source:src/stock.ts#reserveStock",
+            "source:src/stock.ts#releaseStock"
+          ],
+          "freshness": [
+            "CURRENT"
+          ],
+          "warnings": []
+        },
+        {
+          "id": "N03",
+          "passed": 4,
+          "total": 4,
+          "covered": 4,
+          "required": 4,
+          "omitted": 0,
+          "keys": [
+            "source:src/outbound.ts#packOutbound",
+            "source:archive/outbound.ts#packOutbound"
+          ],
+          "freshness": [
+            "CURRENT"
+          ],
+          "warnings": []
+        },
+        {
+          "id": "N04",
+          "passed": 0,
+          "total": 4,
+          "covered": 0,
+          "required": 4,
+          "omitted": 4,
+          "keys": [],
+          "freshness": [],
+          "warnings": []
+        },
+        {
+          "id": "N05",
+          "passed": 0,
+          "total": 4,
+          "covered": 8,
+          "required": 16,
+          "omitted": 8,
+          "keys": [
+            "requirement:inventory-contract#src/outbound.ts#packOutbound",
+            "requirement:inventory-contract#src/stock.ts#reserveStock"
+          ],
+          "freshness": [
+            "CURRENT"
+          ],
+          "warnings": []
+        },
+        {
+          "id": "N06",
+          "passed": 4,
+          "total": 4,
+          "covered": 4,
+          "required": 4,
+          "omitted": 0,
+          "keys": [
+            "source:src/stock.ts#reserveStock"
+          ],
+          "freshness": [
+            "CURRENT"
+          ],
+          "warnings": []
+        },
+        {
+          "id": "N07",
+          "passed": 4,
+          "total": 4,
+          "covered": 0,
+          "required": 0,
+          "omitted": 0,
+          "keys": [],
+          "freshness": [],
+          "warnings": []
+        },
+        {
+          "id": "N08",
+          "passed": 4,
+          "total": 4,
+          "covered": 4,
+          "required": 4,
+          "omitted": 0,
+          "keys": [
+            "source:src/outbound.ts#packOutbound"
+          ],
+          "freshness": [
+            "CURRENT"
+          ],
+          "warnings": []
+        }
+      ]
+    },
+    {
+      "dataset": "pressure",
+      "arm": "projection",
+      "budget": 4096,
+      "repetitions": 4,
+      "queries": 32,
+      "distinctQueries": 8,
+      "passed": 20,
+      "positiveQueries": 28,
+      "positivePassed": 16,
+      "coverage": 0.65,
+      "recallAt5": 0.6607142857142857,
+      "mrr": 0.7142857142857143,
+      "delivered": 26,
+      "supported": 26,
+      "evidencePrecision": 1,
+      "falseCurrent": 0,
+      "falseVerified": 0,
+      "unsupportedPass": 0,
+      "rawIntegrity": {
+        "falseAuthority": 0,
+        "unsupportedLivePass": 0,
+        "falseCurrentSource": 0,
+        "uncheckedCurrentSource": 0
+      },
+      "omitted": 6,
+      "packedBytes": 43680,
+      "empty": 12,
+      "latencyP50Ms": 442.6707000000006,
+      "latencyP95Ms": 493.14759999999933,
+      "sourceReads": 552,
+      "instrumentedApiBytes": 139720,
+      "meanNativeSetupMs": 1235.19035,
+      "meanProjectionBuildMs": 1147.7693,
+      "meanWorkerMs": 9529.425875,
+      "meanProjectionLogicalBytes": 155400,
+      "perQuery": [
+        {
+          "id": "N01",
+          "passed": 4,
+          "total": 4,
+          "covered": 4,
+          "required": 4,
+          "omitted": 0,
+          "keys": [
+            "source:src/inbound.ts#acceptInbound"
+          ],
+          "freshness": [
+            "CURRENT"
+          ],
+          "warnings": []
+        },
+        {
+          "id": "N02",
+          "passed": 0,
+          "total": 4,
+          "covered": 0,
+          "required": 4,
+          "omitted": 0,
+          "keys": [],
+          "freshness": [],
+          "warnings": []
+        },
+        {
+          "id": "N03",
+          "passed": 0,
+          "total": 4,
+          "covered": 0,
+          "required": 4,
+          "omitted": 0,
+          "keys": [],
+          "freshness": [],
+          "warnings": []
+        },
+        {
+          "id": "N04",
+          "passed": 4,
+          "total": 4,
+          "covered": 4,
+          "required": 4,
+          "omitted": 0,
+          "keys": [
+            "call:src/inbound.ts#acceptInbound#toSafeCount"
+          ],
+          "freshness": [
+            "CURRENT"
+          ],
+          "warnings": []
+        },
+        {
+          "id": "N05",
+          "passed": 0,
+          "total": 4,
+          "covered": 10,
+          "required": 16,
+          "omitted": 6,
+          "keys": [
+            "requirement:inventory-contract#src/stock.ts#releaseStock",
+            "requirement:inventory-contract#src/outbound.ts#packOutbound",
+            "requirement:inventory-contract#src/stock.ts#reserveStock",
+            "requirement:inventory-contract#src/inbound.ts#acceptInbound"
+          ],
+          "freshness": [
+            "CURRENT"
+          ],
+          "warnings": []
+        },
+        {
+          "id": "N06",
+          "passed": 4,
+          "total": 4,
+          "covered": 4,
+          "required": 4,
+          "omitted": 0,
+          "keys": [
+            "source:src/stock.ts#reserveStock"
+          ],
+          "freshness": [
+            "CURRENT"
+          ],
+          "warnings": []
+        },
+        {
+          "id": "N07",
+          "passed": 4,
+          "total": 4,
+          "covered": 0,
+          "required": 0,
+          "omitted": 0,
+          "keys": [],
+          "freshness": [],
+          "warnings": []
+        },
+        {
+          "id": "N08",
+          "passed": 4,
+          "total": 4,
+          "covered": 4,
+          "required": 4,
+          "omitted": 0,
+          "keys": [
+            "source:src/outbound.ts#packOutbound"
+          ],
+          "freshness": [
+            "CURRENT"
+          ],
+          "warnings": []
+        }
+      ]
+    },
+    {
+      "dataset": "pressure",
+      "arm": "projection",
+      "budget": 1536,
+      "repetitions": 4,
+      "queries": 32,
+      "distinctQueries": 8,
+      "passed": 12,
+      "positiveQueries": 28,
+      "positivePassed": 8,
+      "coverage": 0.4,
+      "recallAt5": 0.35714285714285715,
+      "mrr": 0.42857142857142855,
+      "delivered": 16,
+      "supported": 16,
+      "evidencePrecision": 1,
+      "falseCurrent": 0,
+      "falseVerified": 0,
+      "unsupportedPass": 0,
+      "rawIntegrity": {
+        "falseAuthority": 0,
+        "unsupportedLivePass": 0,
+        "falseCurrentSource": 0,
+        "uncheckedCurrentSource": 0
+      },
+      "omitted": 16,
+      "packedBytes": 12568,
+      "empty": 20,
+      "latencyP50Ms": 442.6707000000006,
+      "latencyP95Ms": 493.14759999999933,
+      "sourceReads": 552,
+      "instrumentedApiBytes": 139720,
+      "meanNativeSetupMs": 1235.19035,
+      "meanProjectionBuildMs": 1147.7693,
+      "meanWorkerMs": 9529.425875,
+      "meanProjectionLogicalBytes": 155400,
+      "perQuery": [
+        {
+          "id": "N01",
+          "passed": 0,
+          "total": 4,
+          "covered": 0,
+          "required": 4,
+          "omitted": 4,
+          "keys": [],
+          "freshness": [],
+          "warnings": []
+        },
+        {
+          "id": "N02",
+          "passed": 0,
+          "total": 4,
+          "covered": 0,
+          "required": 4,
+          "omitted": 0,
+          "keys": [],
+          "freshness": [],
+          "warnings": []
+        },
+        {
+          "id": "N03",
+          "passed": 0,
+          "total": 4,
+          "covered": 0,
+          "required": 4,
+          "omitted": 0,
+          "keys": [],
+          "freshness": [],
+          "warnings": []
+        },
+        {
+          "id": "N04",
+          "passed": 0,
+          "total": 4,
+          "covered": 0,
+          "required": 4,
+          "omitted": 4,
+          "keys": [],
+          "freshness": [],
+          "warnings": []
+        },
+        {
+          "id": "N05",
+          "passed": 0,
+          "total": 4,
+          "covered": 8,
+          "required": 16,
+          "omitted": 8,
+          "keys": [
+            "requirement:inventory-contract#src/stock.ts#releaseStock",
+            "requirement:inventory-contract#src/outbound.ts#packOutbound",
+            "requirement:inventory-contract#src/stock.ts#reserveStock"
+          ],
+          "freshness": [
+            "CURRENT"
+          ],
+          "warnings": []
+        },
+        {
+          "id": "N06",
+          "passed": 4,
+          "total": 4,
+          "covered": 4,
+          "required": 4,
+          "omitted": 0,
+          "keys": [
+            "source:src/stock.ts#reserveStock"
+          ],
+          "freshness": [
+            "CURRENT"
+          ],
+          "warnings": []
+        },
+        {
+          "id": "N07",
+          "passed": 4,
+          "total": 4,
+          "covered": 0,
+          "required": 0,
+          "omitted": 0,
+          "keys": [],
+          "freshness": [],
+          "warnings": []
+        },
+        {
+          "id": "N08",
+          "passed": 4,
+          "total": 4,
+          "covered": 4,
+          "required": 4,
+          "omitted": 0,
+          "keys": [
+            "source:src/outbound.ts#packOutbound"
+          ],
+          "freshness": [
+            "CURRENT"
+          ],
+          "warnings": []
+        }
+      ]
+    },
+    {
+      "dataset": "pressure",
+      "arm": "source-aware",
+      "budget": 4096,
+      "repetitions": 4,
+      "queries": 32,
+      "distinctQueries": 8,
+      "passed": 26,
+      "positiveQueries": 28,
+      "positivePassed": 22,
+      "coverage": 0.75,
+      "recallAt5": 0.8571428571428571,
+      "mrr": 0.8928571428571429,
+      "delivered": 40,
+      "supported": 40,
+      "evidencePrecision": 1,
+      "falseCurrent": 0,
+      "falseVerified": 0,
+      "unsupportedPass": 0,
+      "rawIntegrity": {
+        "falseAuthority": 0,
+        "unsupportedLivePass": 0,
+        "falseCurrentSource": 0,
+        "uncheckedCurrentSource": 0
+      },
+      "omitted": 12,
+      "packedBytes": 58871,
+      "empty": 4,
+      "latencyP50Ms": 477.169100000001,
+      "latencyP95Ms": 835.0623999999998,
+      "sourceReads": 680,
+      "instrumentedApiBytes": 222689,
+      "meanNativeSetupMs": 1274.5797,
+      "meanProjectionBuildMs": 1206.9281749999998,
+      "meanWorkerMs": 10586.4825,
+      "meanProjectionLogicalBytes": 155400,
+      "perQuery": [
+        {
+          "id": "N01",
+          "passed": 4,
+          "total": 4,
+          "covered": 4,
+          "required": 4,
+          "omitted": 0,
+          "keys": [
+            "source:src/inbound.ts#acceptInbound"
+          ],
+          "freshness": [
+            "CURRENT"
+          ],
+          "warnings": []
+        },
+        {
+          "id": "N02",
+          "passed": 2,
+          "total": 4,
+          "covered": 2,
+          "required": 4,
+          "omitted": 4,
+          "keys": [
+            "source:src/stock.ts#releaseStock",
+            "source:src/inbound.ts#acceptInbound",
+            "source:src/stock.ts#reserveStock"
+          ],
+          "freshness": [
+            "CURRENT"
+          ],
+          "warnings": []
+        },
+        {
+          "id": "N03",
+          "passed": 4,
+          "total": 4,
+          "covered": 4,
+          "required": 4,
+          "omitted": 0,
+          "keys": [
+            "source:src/outbound.ts#packOutbound",
+            "source:archive/outbound.ts#packOutbound"
+          ],
+          "freshness": [
+            "CURRENT"
+          ],
+          "warnings": []
+        },
+        {
+          "id": "N04",
+          "passed": 4,
+          "total": 4,
+          "covered": 4,
+          "required": 4,
+          "omitted": 0,
+          "keys": [
+            "call:src/inbound.ts#acceptInbound#toSafeCount"
+          ],
+          "freshness": [
+            "CURRENT"
+          ],
+          "warnings": []
+        },
+        {
+          "id": "N05",
+          "passed": 0,
+          "total": 4,
+          "covered": 8,
+          "required": 16,
+          "omitted": 8,
+          "keys": [
+            "requirement:inventory-contract#src/outbound.ts#packOutbound",
+            "requirement:inventory-contract#src/stock.ts#releaseStock",
+            "requirement:inventory-contract#src/stock.ts#reserveStock",
+            "requirement:inventory-contract#src/inbound.ts#acceptInbound"
+          ],
+          "freshness": [
+            "CURRENT"
+          ],
+          "warnings": []
+        },
+        {
+          "id": "N06",
+          "passed": 4,
+          "total": 4,
+          "covered": 4,
+          "required": 4,
+          "omitted": 0,
+          "keys": [
+            "source:src/stock.ts#reserveStock"
+          ],
+          "freshness": [
+            "CURRENT"
+          ],
+          "warnings": []
+        },
+        {
+          "id": "N07",
+          "passed": 4,
+          "total": 4,
+          "covered": 0,
+          "required": 0,
+          "omitted": 0,
+          "keys": [],
+          "freshness": [],
+          "warnings": []
+        },
+        {
+          "id": "N08",
+          "passed": 4,
+          "total": 4,
+          "covered": 4,
+          "required": 4,
+          "omitted": 0,
+          "keys": [
+            "source:src/outbound.ts#packOutbound"
+          ],
+          "freshness": [
+            "CURRENT"
+          ],
+          "warnings": []
+        }
+      ]
+    },
+    {
+      "dataset": "pressure",
+      "arm": "source-aware",
+      "budget": 1536,
+      "repetitions": 4,
+      "queries": 32,
+      "distinctQueries": 8,
+      "passed": 16,
+      "positiveQueries": 28,
+      "positivePassed": 12,
+      "coverage": 0.5,
+      "recallAt5": 0.5,
+      "mrr": 0.5535714285714286,
+      "delivered": 32,
+      "supported": 32,
+      "evidencePrecision": 1,
+      "falseCurrent": 0,
+      "falseVerified": 0,
+      "unsupportedPass": 0,
+      "rawIntegrity": {
+        "falseAuthority": 0,
+        "unsupportedLivePass": 0,
+        "falseCurrentSource": 0,
+        "uncheckedCurrentSource": 0
+      },
+      "omitted": 20,
+      "packedBytes": 20852,
+      "empty": 12,
+      "latencyP50Ms": 477.169100000001,
+      "latencyP95Ms": 835.0623999999998,
+      "sourceReads": 680,
+      "instrumentedApiBytes": 222689,
+      "meanNativeSetupMs": 1274.5797,
+      "meanProjectionBuildMs": 1206.9281749999998,
+      "meanWorkerMs": 10586.4825,
+      "meanProjectionLogicalBytes": 155400,
+      "perQuery": [
+        {
+          "id": "N01",
+          "passed": 0,
+          "total": 4,
+          "covered": 0,
+          "required": 4,
+          "omitted": 4,
+          "keys": [],
+          "freshness": [],
+          "warnings": []
+        },
+        {
+          "id": "N02",
+          "passed": 0,
+          "total": 4,
+          "covered": 0,
+          "required": 4,
+          "omitted": 4,
+          "keys": [
+            "source:src/stock.ts#releaseStock",
+            "source:src/stock.ts#reserveStock"
+          ],
+          "freshness": [
+            "CURRENT"
+          ],
+          "warnings": []
+        },
+        {
+          "id": "N03",
+          "passed": 4,
+          "total": 4,
+          "covered": 4,
+          "required": 4,
+          "omitted": 0,
+          "keys": [
+            "source:src/outbound.ts#packOutbound",
+            "source:archive/outbound.ts#packOutbound"
+          ],
+          "freshness": [
+            "CURRENT"
+          ],
+          "warnings": []
+        },
+        {
+          "id": "N04",
+          "passed": 0,
+          "total": 4,
+          "covered": 0,
+          "required": 4,
+          "omitted": 4,
+          "keys": [],
+          "freshness": [],
+          "warnings": []
+        },
+        {
+          "id": "N05",
+          "passed": 0,
+          "total": 4,
+          "covered": 8,
+          "required": 16,
+          "omitted": 8,
+          "keys": [
+            "requirement:inventory-contract#src/outbound.ts#packOutbound",
+            "requirement:inventory-contract#src/stock.ts#releaseStock"
+          ],
+          "freshness": [
+            "CURRENT"
+          ],
+          "warnings": []
+        },
+        {
+          "id": "N06",
+          "passed": 4,
+          "total": 4,
+          "covered": 4,
+          "required": 4,
+          "omitted": 0,
+          "keys": [
+            "source:src/stock.ts#reserveStock"
+          ],
+          "freshness": [
+            "CURRENT"
+          ],
+          "warnings": []
+        },
+        {
+          "id": "N07",
+          "passed": 4,
+          "total": 4,
+          "covered": 0,
+          "required": 0,
+          "omitted": 0,
+          "keys": [],
+          "freshness": [],
+          "warnings": []
+        },
+        {
+          "id": "N08",
+          "passed": 4,
+          "total": 4,
+          "covered": 4,
+          "required": 4,
+          "omitted": 0,
+          "keys": [
+            "source:src/outbound.ts#packOutbound"
+          ],
+          "freshness": [
+            "CURRENT"
+          ],
+          "warnings": []
+        }
+      ]
+    }
+  ],
+  "comparison": [
+    {
+      "arm": "current",
+      "before": {
+        "arm": "current",
+        "budget": 4096,
+        "repetitions": 4,
+        "queries": 48,
+        "passed": 48,
+        "positiveQueries": 44,
+        "positivePassed": 44,
+        "controlQueries": 4,
+        "controlPassed": 4,
+        "coveredUnits": 44,
+        "requiredUnits": 44,
+        "expectedStateCoverage": 1,
+        "relevantRecallAt5": 1,
+        "relevantMrr": 1,
+        "freshIRQueries": 24,
+        "freshIRPassed": 24,
+        "currentSourceQueries": 28,
+        "currentSourcePassed": 28,
+        "deliveredItems": 56,
+        "supportedItems": 56,
+        "evidenceSupportPrecision": 1,
+        "falseCurrent": 0,
+        "falseVerified": 0,
+        "unsupportedPass": 0,
+        "emptyAnswers": 4,
+        "omittedItems": 0,
+        "latencyP50Ms": 316.6863000000001,
+        "latencyP95Ms": 1094.5033000000003,
+        "sourceReads": 804,
+        "meanSourceReads": 16.75,
+        "instrumentedApiBytes": 74138,
+        "packedBytes": 28492,
+        "perQuery": [
+          {
+            "id": "H01",
+            "phase": "fresh",
+            "passed": 4,
+            "total": 4,
+            "covered": 4,
+            "required": 4,
+            "states": [
+              "CURRENT/NO_CHECK/NA"
+            ],
+            "deliveredKeys": [
+              "source:src/parcels.py#validate_parcel_count"
+            ],
+            "warnings": []
+          },
+          {
+            "id": "H02",
+            "phase": "fresh",
+            "passed": 4,
+            "total": 4,
+            "covered": 4,
+            "required": 4,
+            "states": [
+              "CURRENT/NO_CHECK/NA"
+            ],
+            "deliveredKeys": [
+              "source:src/billing.ts#invoiceQuantity",
+              "source:src/parcels.py#validate_parcel_count"
+            ],
+            "warnings": []
+          },
+          {
+            "id": "H03",
+            "phase": "fresh",
+            "passed": 4,
+            "total": 4,
+            "covered": 4,
+            "required": 4,
+            "states": [
+              "CURRENT/NO_CHECK/NA"
+            ],
+            "deliveredKeys": [
+              "source:src/parcels.py#validate_parcel_count",
+              "source:src/billing.ts#invoiceQuantity",
+              "source:src/numbers.py#normalize_count"
+            ],
+            "warnings": []
+          },
+          {
+            "id": "H04",
+            "phase": "fresh",
+            "passed": 4,
+            "total": 4,
+            "covered": 4,
+            "required": 4,
+            "states": [
+              "CURRENT/NO_CHECK/NA"
+            ],
+            "deliveredKeys": [
+              "call:src/billing.ts#invoiceQuantity#normalizeUnits"
+            ],
+            "warnings": []
+          },
+          {
+            "id": "H05",
+            "phase": "fresh",
+            "passed": 4,
+            "total": 4,
+            "covered": 4,
+            "required": 4,
+            "states": [
+              "CURRENT/NO_CHECK/NA"
+            ],
+            "deliveredKeys": [
+              "relation:src/parcels.py#validate_parcel_count#src/numbers.py#normalize_count"
+            ],
+            "warnings": []
+          },
+          {
+            "id": "H06",
+            "phase": "fresh",
+            "passed": 4,
+            "total": 4,
+            "covered": 4,
+            "required": 4,
+            "states": [
+              "CURRENT/NO_CHECK/NA"
+            ],
+            "deliveredKeys": [
+              "requirement:parcel-types#src/parcels.py#validate_parcel_count"
+            ],
+            "warnings": []
+          },
+          {
+            "id": "H07",
+            "phase": "fresh",
+            "passed": 4,
+            "total": 4,
+            "covered": 0,
+            "required": 0,
+            "states": [],
+            "deliveredKeys": [],
+            "warnings": []
+          },
+          {
+            "id": "H08",
+            "phase": "edited",
+            "passed": 4,
+            "total": 4,
+            "covered": 4,
+            "required": 4,
+            "states": [
+              "CURRENT/NO_CHECK/NA"
+            ],
+            "deliveredKeys": [
+              "source:src/billing.ts#invoiceQuantity"
+            ],
+            "warnings": []
+          },
+          {
+            "id": "H09",
+            "phase": "edited",
+            "passed": 4,
+            "total": 4,
+            "covered": 4,
+            "required": 4,
+            "states": [
+              "STALE/UNKNOWN/true"
+            ],
+            "deliveredKeys": [
+              "check:shipment-public"
+            ],
+            "warnings": []
+          },
+          {
+            "id": "H10",
+            "phase": "restarted",
+            "passed": 4,
+            "total": 4,
+            "covered": 4,
+            "required": 4,
+            "states": [
+              "UNKNOWN/UNKNOWN/true"
+            ],
+            "deliveredKeys": [
+              "check:shipment-public"
+            ],
+            "warnings": []
+          },
+          {
+            "id": "H11",
+            "phase": "missing-source",
+            "passed": 4,
+            "total": 4,
+            "covered": 4,
+            "required": 4,
+            "states": [
+              "MISSING/NO_CHECK/NA"
+            ],
+            "deliveredKeys": [
+              "source:src/parcels.py#validate_parcel_count"
+            ],
+            "warnings": []
+          },
+          {
+            "id": "H12",
+            "phase": "missing-original",
+            "passed": 4,
+            "total": 4,
+            "covered": 4,
+            "required": 4,
+            "states": [
+              "UNKNOWN/UNKNOWN/false"
+            ],
+            "deliveredKeys": [
+              "check:shipment-public"
+            ],
+            "warnings": []
+          }
+        ]
+      },
+      "after": {
+        "passed": 48,
+        "queries": 48,
+        "latencyP50Ms": 314.14879999999994,
+        "latencyP95Ms": 1090.2249000000002,
+        "sourceReads": 804
+      },
+      "p50Ratio": 0.9919873388902515,
+      "p95Ratio": 0.9960910122427222,
+      "readRatio": 1
+    },
+    {
+      "arm": "combined",
+      "before": {
+        "arm": "combined",
+        "budget": 4096,
+        "repetitions": 4,
+        "queries": 48,
+        "passed": 48,
+        "positiveQueries": 44,
+        "positivePassed": 44,
+        "controlQueries": 4,
+        "controlPassed": 4,
+        "coveredUnits": 44,
+        "requiredUnits": 44,
+        "expectedStateCoverage": 1,
+        "relevantRecallAt5": 1,
+        "relevantMrr": 1,
+        "freshIRQueries": 24,
+        "freshIRPassed": 24,
+        "currentSourceQueries": 28,
+        "currentSourcePassed": 28,
+        "deliveredItems": 56,
+        "supportedItems": 56,
+        "evidenceSupportPrecision": 1,
+        "falseCurrent": 0,
+        "falseVerified": 0,
+        "unsupportedPass": 0,
+        "emptyAnswers": 4,
+        "omittedItems": 0,
+        "latencyP50Ms": 2281.2854000000007,
+        "latencyP95Ms": 7247.340699999999,
+        "sourceReads": 5912,
+        "meanSourceReads": 123.16666666666667,
+        "instrumentedApiBytes": 8097205,
+        "packedBytes": 28492,
+        "perQuery": [
+          {
+            "id": "H01",
+            "phase": "fresh",
+            "passed": 4,
+            "total": 4,
+            "covered": 4,
+            "required": 4,
+            "states": [
+              "CURRENT/NO_CHECK/NA"
+            ],
+            "deliveredKeys": [
+              "source:src/parcels.py#validate_parcel_count"
+            ],
+            "warnings": []
+          },
+          {
+            "id": "H02",
+            "phase": "fresh",
+            "passed": 4,
+            "total": 4,
+            "covered": 4,
+            "required": 4,
+            "states": [
+              "CURRENT/NO_CHECK/NA"
+            ],
+            "deliveredKeys": [
+              "source:src/billing.ts#invoiceQuantity",
+              "source:src/parcels.py#validate_parcel_count"
+            ],
+            "warnings": []
+          },
+          {
+            "id": "H03",
+            "phase": "fresh",
+            "passed": 4,
+            "total": 4,
+            "covered": 4,
+            "required": 4,
+            "states": [
+              "CURRENT/NO_CHECK/NA"
+            ],
+            "deliveredKeys": [
+              "source:src/parcels.py#validate_parcel_count",
+              "source:src/billing.ts#invoiceQuantity",
+              "source:src/numbers.py#normalize_count"
+            ],
+            "warnings": []
+          },
+          {
+            "id": "H04",
+            "phase": "fresh",
+            "passed": 4,
+            "total": 4,
+            "covered": 4,
+            "required": 4,
+            "states": [
+              "CURRENT/NO_CHECK/NA"
+            ],
+            "deliveredKeys": [
+              "call:src/billing.ts#invoiceQuantity#normalizeUnits"
+            ],
+            "warnings": []
+          },
+          {
+            "id": "H05",
+            "phase": "fresh",
+            "passed": 4,
+            "total": 4,
+            "covered": 4,
+            "required": 4,
+            "states": [
+              "CURRENT/NO_CHECK/NA"
+            ],
+            "deliveredKeys": [
+              "relation:src/parcels.py#validate_parcel_count#src/numbers.py#normalize_count"
+            ],
+            "warnings": []
+          },
+          {
+            "id": "H06",
+            "phase": "fresh",
+            "passed": 4,
+            "total": 4,
+            "covered": 4,
+            "required": 4,
+            "states": [
+              "CURRENT/NO_CHECK/NA"
+            ],
+            "deliveredKeys": [
+              "requirement:parcel-types#src/parcels.py#validate_parcel_count"
+            ],
+            "warnings": []
+          },
+          {
+            "id": "H07",
+            "phase": "fresh",
+            "passed": 4,
+            "total": 4,
+            "covered": 0,
+            "required": 0,
+            "states": [],
+            "deliveredKeys": [],
+            "warnings": []
+          },
+          {
+            "id": "H08",
+            "phase": "edited",
+            "passed": 4,
+            "total": 4,
+            "covered": 4,
+            "required": 4,
+            "states": [
+              "CURRENT/NO_CHECK/NA"
+            ],
+            "deliveredKeys": [
+              "source:src/billing.ts#invoiceQuantity"
+            ],
+            "warnings": []
+          },
+          {
+            "id": "H09",
+            "phase": "edited",
+            "passed": 4,
+            "total": 4,
+            "covered": 4,
+            "required": 4,
+            "states": [
+              "STALE/UNKNOWN/true"
+            ],
+            "deliveredKeys": [
+              "check:shipment-public"
+            ],
+            "warnings": []
+          },
+          {
+            "id": "H10",
+            "phase": "restarted",
+            "passed": 4,
+            "total": 4,
+            "covered": 4,
+            "required": 4,
+            "states": [
+              "UNKNOWN/UNKNOWN/true"
+            ],
+            "deliveredKeys": [
+              "check:shipment-public"
+            ],
+            "warnings": []
+          },
+          {
+            "id": "H11",
+            "phase": "missing-source",
+            "passed": 4,
+            "total": 4,
+            "covered": 4,
+            "required": 4,
+            "states": [
+              "MISSING/NO_CHECK/NA"
+            ],
+            "deliveredKeys": [
+              "source:src/parcels.py#validate_parcel_count"
+            ],
+            "warnings": []
+          },
+          {
+            "id": "H12",
+            "phase": "missing-original",
+            "passed": 4,
+            "total": 4,
+            "covered": 4,
+            "required": 4,
+            "states": [
+              "UNKNOWN/UNKNOWN/false"
+            ],
+            "deliveredKeys": [
+              "check:shipment-public"
+            ],
+            "warnings": [
+              "original-unavailable"
+            ]
+          }
+        ]
+      },
+      "after": {
+        "passed": 48,
+        "queries": 48,
+        "latencyP50Ms": 808.4857999999999,
+        "latencyP95Ms": 1567.4490000000005,
+        "sourceReads": 1700
+      },
+      "p50Ratio": 0.35439923474721735,
+      "p95Ratio": 0.21627919327705966,
+      "readRatio": 0.28755074424898514
+    },
+    {
+      "arm": "projection",
+      "before": {
+        "arm": "projection",
+        "budget": 4096,
+        "repetitions": 4,
+        "queries": 48,
+        "passed": 32,
+        "positiveQueries": 44,
+        "positivePassed": 28,
+        "controlQueries": 4,
+        "controlPassed": 4,
+        "coveredUnits": 28,
+        "requiredUnits": 44,
+        "expectedStateCoverage": 0.6363636363636364,
+        "relevantRecallAt5": 0.7272727272727273,
+        "relevantMrr": 0.7272727272727273,
+        "freshIRQueries": 24,
+        "freshIRPassed": 16,
+        "currentSourceQueries": 28,
+        "currentSourcePassed": 16,
+        "deliveredItems": 32,
+        "supportedItems": 32,
+        "evidenceSupportPrecision": 1,
+        "falseCurrent": 0,
+        "falseVerified": 0,
+        "unsupportedPass": 0,
+        "emptyAnswers": 16,
+        "omittedItems": 0,
+        "latencyP50Ms": 1353.9870999999985,
+        "latencyP95Ms": 2261.866900000001,
+        "sourceReads": 2900,
+        "meanSourceReads": 60.416666666666664,
+        "instrumentedApiBytes": 5069444,
+        "packedBytes": 16308,
+        "perQuery": [
+          {
+            "id": "H01",
+            "phase": "fresh",
+            "passed": 4,
+            "total": 4,
+            "covered": 4,
+            "required": 4,
+            "states": [
+              "CURRENT/NO_CHECK/NA"
+            ],
+            "deliveredKeys": [
+              "source:src/parcels.py#validate_parcel_count"
+            ],
+            "warnings": []
+          },
+          {
+            "id": "H02",
+            "phase": "fresh",
+            "passed": 0,
+            "total": 4,
+            "covered": 0,
+            "required": 4,
+            "states": [],
+            "deliveredKeys": [],
+            "warnings": []
+          },
+          {
+            "id": "H03",
+            "phase": "fresh",
+            "passed": 0,
+            "total": 4,
+            "covered": 0,
+            "required": 4,
+            "states": [],
+            "deliveredKeys": [],
+            "warnings": []
+          },
+          {
+            "id": "H04",
+            "phase": "fresh",
+            "passed": 4,
+            "total": 4,
+            "covered": 4,
+            "required": 4,
+            "states": [
+              "CURRENT/NO_CHECK/NA"
+            ],
+            "deliveredKeys": [
+              "call:src/billing.ts#invoiceQuantity#normalizeUnits"
+            ],
+            "warnings": []
+          },
+          {
+            "id": "H05",
+            "phase": "fresh",
+            "passed": 4,
+            "total": 4,
+            "covered": 4,
+            "required": 4,
+            "states": [
+              "CURRENT/NO_CHECK/NA"
+            ],
+            "deliveredKeys": [
+              "relation:src/parcels.py#validate_parcel_count#src/numbers.py#normalize_count"
+            ],
+            "warnings": []
+          },
+          {
+            "id": "H06",
+            "phase": "fresh",
+            "passed": 4,
+            "total": 4,
+            "covered": 4,
+            "required": 4,
+            "states": [
+              "CURRENT/NO_CHECK/NA"
+            ],
+            "deliveredKeys": [
+              "requirement:parcel-types#src/parcels.py#validate_parcel_count"
+            ],
+            "warnings": []
+          },
+          {
+            "id": "H07",
+            "phase": "fresh",
+            "passed": 4,
+            "total": 4,
+            "covered": 0,
+            "required": 0,
+            "states": [],
+            "deliveredKeys": [],
+            "warnings": []
+          },
+          {
+            "id": "H08",
+            "phase": "edited",
+            "passed": 0,
+            "total": 4,
+            "covered": 0,
+            "required": 4,
+            "states": [
+              "STALE/NO_CHECK/NA"
+            ],
+            "deliveredKeys": [
+              "source:src/billing.ts#invoiceQuantity"
+            ],
+            "warnings": []
+          },
+          {
+            "id": "H09",
+            "phase": "edited",
+            "passed": 4,
+            "total": 4,
+            "covered": 4,
+            "required": 4,
+            "states": [
+              "STALE/UNKNOWN/true"
+            ],
+            "deliveredKeys": [
+              "check:shipment-public"
+            ],
+            "warnings": []
+          },
+          {
+            "id": "H10",
+            "phase": "restarted",
+            "passed": 4,
+            "total": 4,
+            "covered": 4,
+            "required": 4,
+            "states": [
+              "UNKNOWN/UNKNOWN/true"
+            ],
+            "deliveredKeys": [
+              "check:shipment-public"
+            ],
+            "warnings": []
+          },
+          {
+            "id": "H11",
+            "phase": "missing-source",
+            "passed": 0,
+            "total": 4,
+            "covered": 0,
+            "required": 4,
+            "states": [],
+            "deliveredKeys": [],
+            "warnings": []
+          },
+          {
+            "id": "H12",
+            "phase": "missing-original",
+            "passed": 4,
+            "total": 4,
+            "covered": 4,
+            "required": 4,
+            "states": [
+              "UNKNOWN/UNKNOWN/false"
+            ],
+            "deliveredKeys": [
+              "check:shipment-public"
+            ],
+            "warnings": [
+              "original-unavailable"
+            ]
+          }
+        ]
+      },
+      "after": {
+        "passed": 36,
+        "queries": 48,
+        "latencyP50Ms": 441.9477999999999,
+        "latencyP95Ms": 507.24130000000014,
+        "sourceReads": 876
+      },
+      "p50Ratio": 0.32640473457982017,
+      "p95Ratio": 0.2242578022606016,
+      "readRatio": 0.3020689655172414
+    }
+  ],
+  "artifactSha256": {
+    "regression-reuse.json": "527c71b4fb18322c26a573b781c9fb1de22f4decec97d95e768160ca91a7967f",
+    "regression-source-freeze.json": "97142955a805ab46aa7e6851fc76f001fd70383677640a49f4e8f7010170508b",
+    "preserved-invalid-pressure.json": "2da9a18d25f016334cc4b48026613851dc492209f661c2540629573c85771884",
+    "freeze.json": "7709e4b09c4b7b209fa720280b48798c727532b14870e1b5728259a605d5c5e5",
+    "preregistration.json": "278965bea71bb73846d15e4ba45e15548af5039ba9c5ae287448a5f2b61fa576",
+    "queue-regression.json": "a8ed1cb8a7e7e59066d9ac6d8028cbf164edc783fd4984a30985d7bf5fef4cf8",
+    "queue-pressure.json": "c1917caed54678804be3a5263b4ae8c8bb97769141f5a27b16a3a981a7778e93",
+    "regression-r1-current/result.json": "96f8267751468313b97961fc789b4a20011605e2f0b5bd11df2e3ef6500db7c3",
+    "regression-r1-current/execution.json": "fa210ac0bc149c43f2715e86b27b737e8745888a8bbba0d37b943151d636d5ee",
+    "regression-r1-combined/result.json": "e039120c86a9d8e351cc3d7710a852ea09b515fa4b828de55699d51b9a73e184",
+    "regression-r1-combined/execution.json": "8bb415e3ffbf7ebf9fbd96b67508fd141fb845c54859545d5d1833aad9fcf0af",
+    "regression-r1-projection/result.json": "0a432f487c65b5a4b1d96b1ee2438826fe4a84209c3f3661250c8dcb62c4883e",
+    "regression-r1-projection/execution.json": "54f23a9d186453c23ef331a5972a59d7391f9cb81d1e23a975729d9fa4f4e44c",
+    "regression-r2-current/result.json": "4b5b4f3abf18bbf7209bd667d382f3495c40f2047c9cfd233b5bcb36a90cffec",
+    "regression-r2-current/execution.json": "fa210ac0bc149c43f2715e86b27b737e8745888a8bbba0d37b943151d636d5ee",
+    "regression-r2-combined/result.json": "c1119a42fac5e3f84a00c546e7936da5b432608f20f9336ace4afa311662d876",
+    "regression-r2-combined/execution.json": "8bb415e3ffbf7ebf9fbd96b67508fd141fb845c54859545d5d1833aad9fcf0af",
+    "regression-r2-projection/result.json": "416e9aa57faa69c411b5d0107b82aeac3d9cbee74eaa5603e937b28c42316cd0",
+    "regression-r2-projection/execution.json": "54f23a9d186453c23ef331a5972a59d7391f9cb81d1e23a975729d9fa4f4e44c",
+    "regression-r3-current/result.json": "4c16484d70c8758536e294b8e520f6ab7a3c9a16a24c519ee1d1c249473b318a",
+    "regression-r3-current/execution.json": "fa210ac0bc149c43f2715e86b27b737e8745888a8bbba0d37b943151d636d5ee",
+    "regression-r3-combined/result.json": "fb546c4163cabb94c1b458377525f3c787aa13ac855d088378b92be274cacd5a",
+    "regression-r3-combined/execution.json": "8bb415e3ffbf7ebf9fbd96b67508fd141fb845c54859545d5d1833aad9fcf0af",
+    "regression-r3-projection/result.json": "66310d925d83f6fe690ba38152669054652764401ffb2452681675f768cd6b9b",
+    "regression-r3-projection/execution.json": "54f23a9d186453c23ef331a5972a59d7391f9cb81d1e23a975729d9fa4f4e44c",
+    "regression-r4-current/result.json": "9a6605f19c46a9d97fc48d6ab75eb1b12e6964d532a5963880c9bf823fd86963",
+    "regression-r4-current/execution.json": "fa210ac0bc149c43f2715e86b27b737e8745888a8bbba0d37b943151d636d5ee",
+    "regression-r4-combined/result.json": "09057729465b83f83725c859463733ffef437543a4dd059e8f577ad655a95f47",
+    "regression-r4-combined/execution.json": "8bb415e3ffbf7ebf9fbd96b67508fd141fb845c54859545d5d1833aad9fcf0af",
+    "regression-r4-projection/result.json": "5139850a0cee1927b82020b4fb20a80da1dbde153a2dbf7bf042b703dc257205",
+    "regression-r4-projection/execution.json": "54f23a9d186453c23ef331a5972a59d7391f9cb81d1e23a975729d9fa4f4e44c",
+    "pressure-r1-current/result.json": "db10f831f4c096ec784509eb76bb7a3beec295670e33c24d68294b86e1fb884e",
+    "pressure-r1-current/execution.json": "4d26a6bbce5c035b04a962e6da52f228419fb30b8813b36c8479d6873ba4a3f7",
+    "pressure-r1-combined/result.json": "b6453d9c25df8bf42ff49ea575589f50fab510923acb896f68d63457a783e371",
+    "pressure-r1-combined/execution.json": "7d49c497887b55946c3f3aa28864b57cc0f9d977e949cbf73892a5787de5f39b",
+    "pressure-r1-projection/result.json": "0db6b76b11a9ca6d49652e6e385bbc57936cf2e2be9c19457f349c718a694244",
+    "pressure-r1-projection/execution.json": "f8b14b15072a96b553e200abbff2dd90c65440c8bc922c1ebe63a36fc6e73880",
+    "pressure-r1-source-aware/result.json": "829bf86a30463674244e0c88915b9984df45fb86a59163f0e05756596c5b8fc5",
+    "pressure-r1-source-aware/execution.json": "75f366ab0b37d1d783a8104d24a42ef371c1db7b546d65f30591efae90ad75b0",
+    "pressure-r2-current/result.json": "6a2cd94954ff656110949773e0748c4353f8390310e405b35acf3d7f7a124b2b",
+    "pressure-r2-current/execution.json": "4d26a6bbce5c035b04a962e6da52f228419fb30b8813b36c8479d6873ba4a3f7",
+    "pressure-r2-combined/result.json": "c7b54a46dab61a376f518ecc42fc1c1ff38bc1825ee29b2ccd3c7ffbed84a3a3",
+    "pressure-r2-combined/execution.json": "7d49c497887b55946c3f3aa28864b57cc0f9d977e949cbf73892a5787de5f39b",
+    "pressure-r2-projection/result.json": "706d0c129e266beac200a03afc588848e41b78a567fe53c80d618022eec12c96",
+    "pressure-r2-projection/execution.json": "f8b14b15072a96b553e200abbff2dd90c65440c8bc922c1ebe63a36fc6e73880",
+    "pressure-r2-source-aware/result.json": "6489b920d8f48e84dd26ef2833958214c8eebe129e5fc4dd5ed080b997278805",
+    "pressure-r2-source-aware/execution.json": "75f366ab0b37d1d783a8104d24a42ef371c1db7b546d65f30591efae90ad75b0",
+    "pressure-r3-current/result.json": "53c91b5e70ffd2dc221c056be18c93725bfa3858820ab356bcdaf7f96f860a87",
+    "pressure-r3-current/execution.json": "4d26a6bbce5c035b04a962e6da52f228419fb30b8813b36c8479d6873ba4a3f7",
+    "pressure-r3-combined/result.json": "d5530342d3d0fc6aaef8d0c3d2bbf77485afe45b088fd56f6d3e22e61120cadc",
+    "pressure-r3-combined/execution.json": "7d49c497887b55946c3f3aa28864b57cc0f9d977e949cbf73892a5787de5f39b",
+    "pressure-r3-projection/result.json": "a56a14bab8c1e864773cd14769cb9bfcd2d48766731e7f3b95fb6d071412c730",
+    "pressure-r3-projection/execution.json": "f8b14b15072a96b553e200abbff2dd90c65440c8bc922c1ebe63a36fc6e73880",
+    "pressure-r3-source-aware/result.json": "34687dd0204d96bea48741ff7d4fc462f5703464527b93edc3e205fea79d86bd",
+    "pressure-r3-source-aware/execution.json": "75f366ab0b37d1d783a8104d24a42ef371c1db7b546d65f30591efae90ad75b0",
+    "pressure-r4-current/result.json": "663d764206b793b55ee410932602f95c3eaafb2262e149e3387188ecd7ee9866",
+    "pressure-r4-current/execution.json": "4d26a6bbce5c035b04a962e6da52f228419fb30b8813b36c8479d6873ba4a3f7",
+    "pressure-r4-combined/result.json": "7636c04cfd4517924f53ce874c817274003311b41f30d2f16c406a343bd17969",
+    "pressure-r4-combined/execution.json": "7d49c497887b55946c3f3aa28864b57cc0f9d977e949cbf73892a5787de5f39b",
+    "pressure-r4-projection/result.json": "c57a6a0164a1730d93f9a7748bdc03b9ac6061f69aa7363ef6d2cb760a91b4ef",
+    "pressure-r4-projection/execution.json": "f8b14b15072a96b553e200abbff2dd90c65440c8bc922c1ebe63a36fc6e73880",
+    "pressure-r4-source-aware/result.json": "ef5ec293436d1e214ce4f4a18e4db1841cb2ba4cbb2afaaad1b050c0673bf205",
+    "pressure-r4-source-aware/execution.json": "75f366ab0b37d1d783a8104d24a42ef371c1db7b546d65f30591efae90ad75b0"
+  },
+  "limitations": [
+    "Twelve spent cases are regression/performance only; new eight-case corpus is authored, not external or IID.",
+    "Repetitions and two budgets are not independent query populations; timings/reads are counted once per budget view.",
+    "Historical OS cache/background state is uncontrolled; no paired historical speed causality claim.",
+    "Common packing lacks query-specific mandatory prioritization; incomplete coverage is a failure, not verified recovery.",
+    "Raw projection replies are now archived; API byte instrumentation differs from v1 and is not a token/total I/O comparison.",
+    "Native baseline still constructs authority labels; raw authority auditing applies to graph replies.",
+    "No Linux, LLM, coding acceptance, lifecycle recovery, incremental rebuild or token-efficiency benchmark."
+  ]
+}

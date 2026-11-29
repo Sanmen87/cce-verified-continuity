@@ -1,0 +1,101 @@
+{
+  "files": {
+    "src/inbound.ts": "import {toSafeCount} from '../lib/count.ts';\nexport function acceptInbound(value: number) {\n  // Validate warehouse intake quantity and preserve routing audit.\n  if (!Number.isInteger(value) || value < 1) throw new TypeError(\"intake quantity\");\n  const routes = [\n    { sector: 'warehouse-01', max: 100, priority: 1, audit: 'keep original intake record' },\n    { sector: 'warehouse-02', max: 101, priority: 2, audit: 'keep original intake record' },\n    { sector: 'warehouse-03', max: 102, priority: 3, audit: 'keep original intake record' },\n    { sector: 'warehouse-04', max: 103, priority: 4, audit: 'keep original intake record' },\n    { sector: 'warehouse-05', max: 104, priority: 5, audit: 'keep original intake record' },\n    { sector: 'warehouse-06', max: 105, priority: 6, audit: 'keep original intake record' },\n    { sector: 'warehouse-07', max: 106, priority: 7, audit: 'keep original intake record' },\n    { sector: 'warehouse-08', max: 107, priority: 8, audit: 'keep original intake record' },\n    { sector: 'warehouse-09', max: 108, priority: 9, audit: 'keep original intake record' },\n    { sector: 'warehouse-10', max: 109, priority: 10, audit: 'keep original intake record' },\n    { sector: 'warehouse-11', max: 110, priority: 11, audit: 'keep original intake record' },\n    { sector: 'warehouse-12', max: 111, priority: 12, audit: 'keep original intake record' },\n    { sector: 'warehouse-13', max: 112, priority: 13, audit: 'keep original intake record' },\n    { sector: 'warehouse-14', max: 113, priority: 14, audit: 'keep original intake record' },\n    { sector: 'warehouse-15', max: 114, priority: 15, audit: 'keep original intake record' },\n    { sector: 'warehouse-16', max: 115, priority: 16, audit: 'keep original intake record' },\n    { sector: 'warehouse-17', max: 116, priority: 17, audit: 'keep original intake record' },\n    { sector: 'warehouse-18', max: 117, priority: 18, audit: 'keep original intake record' },\n    { sector: 'warehouse-19', max: 118, priority: 19, audit: 'keep original intake record' },\n    { sector: 'warehouse-20', max: 119, priority: 20, audit: 'keep original intake record' },\n    { sector: 'warehouse-21', max: 120, priority: 21, audit: 'keep original intake record' },\n    { sector: 'warehouse-22', max: 121, priority: 22, audit: 'keep original intake record' },\n    { sector: 'warehouse-23', max: 122, priority: 23, audit: 'keep original intake record' },\n    { sector: 'warehouse-24', max: 123, priority: 24, audit: 'keep original intake record' },\n    { sector: 'warehouse-25', max: 124, priority: 25, audit: 'keep original intake record' },\n    { sector: 'warehouse-26', max: 125, priority: 26, audit: 'keep original intake record' },\n    { sector: 'warehouse-27', max: 126, priority: 27, audit: 'keep original intake record' },\n    { sector: 'warehouse-28', max: 127, priority: 28, audit: 'keep original intake record' },\n  ];\n  if (!routes.some(route => value <= route.max)) throw new RangeError(\"intake routing\");\n  return toSafeCount(value);\n}\n",
+    "src/stock.ts": "export function reserveStock(quantity: number) {\n  if (!Number.isInteger(quantity) || quantity < 1) throw new TypeError(\"reservation\");\n  return { reserved: quantity, available: false };\n}\n\nexport function releaseStock(quantity: number) {\n  if (!Number.isInteger(quantity) || quantity < 1) throw new TypeError(\"release\");\n  return { released: quantity, available: true };\n}\n",
+    "src/outbound.ts": "import {toSafeCount} from '../lib/count.ts';\nexport function packOutbound(value: number) {\n  // Normalize outbound parcel count with a positive integer guard.\n  if (!Number.isInteger(value) || value < 1) throw new TypeError(\"outbound parcel\");\n  return toSafeCount(value);\n}\n",
+    "lib/count.ts": "export function toSafeCount(value: number) { return value * 2; }\n",
+    "archive/outbound.ts": "export function packOutbound(value: number) { return value; }\n",
+    "package.json": "{\"type\":\"module\"}\n",
+    ".gitignore": ".context-engine/\n",
+    "check.mjs": "import {acceptInbound} from './src/inbound.ts';\nif (acceptInbound(2) !== 4) process.exit(1);\nconsole.log('PASS: one numeric intake case');\n"
+  },
+  "sourceGold": [
+    {
+      "path": "src/inbound.ts",
+      "symbol": "acceptInbound",
+      "startLine": 2,
+      "endLine": 37
+    },
+    {
+      "path": "src/stock.ts",
+      "symbol": "reserveStock",
+      "startLine": 1,
+      "endLine": 4
+    },
+    {
+      "path": "src/stock.ts",
+      "symbol": "releaseStock",
+      "startLine": 6,
+      "endLine": 9
+    },
+    {
+      "path": "src/outbound.ts",
+      "symbol": "packOutbound",
+      "startLine": 2,
+      "endLine": 6
+    },
+    {
+      "path": "lib/count.ts",
+      "symbol": "toSafeCount",
+      "startLine": 1,
+      "endLine": 1
+    },
+    {
+      "path": "archive/outbound.ts",
+      "symbol": "packOutbound",
+      "startLine": 1,
+      "endLine": 1
+    }
+  ],
+  "extraSupportedKeys": [
+    "call:src/inbound.ts#acceptInbound#toSafeCount",
+    "requirement:inventory-contract#src/inbound.ts#acceptInbound",
+    "requirement:inventory-contract#src/stock.ts#reserveStock",
+    "requirement:inventory-contract#src/stock.ts#releaseStock",
+    "requirement:inventory-contract#src/outbound.ts#packOutbound"
+  ],
+  "contract": {
+    "id": "warehouse-evidence",
+    "source": "confirmed-task-contract",
+    "text": "Preserve warehouse workflow constraints: intake, reservation, release and outbound.",
+    "requirements": [
+      {
+        "id": "inventory-contract",
+        "clause": "Preserve warehouse workflow constraints",
+        "needs": [
+          {
+            "id": "warehouse-0",
+            "kind": "definition",
+            "path": "src/inbound.ts",
+            "symbol": "acceptInbound",
+            "representation": "full"
+          },
+          {
+            "id": "warehouse-1",
+            "kind": "definition",
+            "path": "src/stock.ts",
+            "symbol": "reserveStock",
+            "representation": "full"
+          },
+          {
+            "id": "warehouse-2",
+            "kind": "definition",
+            "path": "src/stock.ts",
+            "symbol": "releaseStock",
+            "representation": "full"
+          },
+          {
+            "id": "warehouse-3",
+            "kind": "definition",
+            "path": "src/outbound.ts",
+            "symbol": "packOutbound",
+            "representation": "full"
+          }
+        ],
+        "checks": [
+          "shipment-public"
+        ]
+      }
+    ]
+  }
+}

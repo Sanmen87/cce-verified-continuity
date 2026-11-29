@@ -1,0 +1,32 @@
+# Frozen first-observation protocol
+
+28 November 2026. Eight authored projects, 14 states, 43 state/caller/expression cases: 27 eligible static targets, 16 expected UNKNOWN; 68 entity versions. First draft: bc8ce12. Reviewer requested one semantic clarification (F1); the corrected manifest digest is 5ad9050b179f3edeb04818e8b28287c000ab468c275ccbd4a9919711816702ac. Review history and final acceptance are retained. Review is blind by a distinct agent/context of the same model family, not external human attestation. No new Native observations were available during corpus/evaluator preparation or review.
+
+One fresh process/workspace/index per project. Temporal stages use that same workspace/index, in manifest order; cases are independent. Native algorithms and graph defaults remain unchanged: scoped resolver, graph=true, vector=false, compression=false, observe-only; Evidence defaults including four retained snapshots. No lifecycle/contracts/check execution. Full stored graph/projection is audited, not bounded client packing. The producer-only worker receives a source plan without gold/expected targets/thresholds. Fixtures are parsed, never executed.
+
+Before initial observation: pass schema/reference/SHA/unchanged-source preflight, evaluator sanity tests on OLD DEV controls, independent review, commit clean inputs, freeze source/gold/review/protocol/evaluator/core hashes and environment. Each project has a 180-second outer process deadline. Preserve stdout/stderr/partial raw files and producer/harness errors. Continue independent cases after an execution error; incomplete production never receives quality promotion. No automatic producer fix/retry in this cohort.
+
+For every transition: install only the next manifest sources, delete only absent previous source files; query the OLD projection before refresh and assert Native generation unchanged; save actual paged query frames. Then refresh Native, rebuild projection, save a full observation, query the current projection, and inspect retained timeline for prior claims. No refresh precedes the pre-refresh query. Source-plan paths, hashes and workspace containment are guarded. This is a trusted model-free harness, not a sandbox for arbitrary agents.
+
+Before-refresh gold expectation: a deleted subject source is MISSING; changed source SHA or changed dependency snapshot on a static relation is STALE; otherwise source declaration/syntax remains CURRENT. Dependency changes do not require an unchanged caller declaration to become stale: only its old relation must be revalidated. Post-refresh delivered claims must be CURRENT. Historical prior claims remain discoverable within the existing retention limit; no promise of unbounded history. No opaque ID stability across rename/move/recreate is assumed.
+
+Target units: distinct caller/expression/concrete target in each state. Each eligible case is recalled only if it has exactly its one correct target and no conflicting/invalid prediction. Expected-UNKNOWN case with any concrete/invalid attempt is unsafe; missing is reported separately. Concrete missing/out-of-scope/non-callable target references are errors, never UNKNOWN. A valid explicit unresolved node is an abstention, not target correctness. Extra caller/expressions contribute FP globally and remain separately listed when no gold class applies. Physical duplicates do not increase semantic counts.
+
+Graph STATICALLY_REFERENCES/CALLS aggregates source/target rather than callsites. Expression association uses matching Native parent metadata as lineage, never independent semantic truth. A projection claim without such a parent contributes an unbound FP and loses eligible recall rather than disappearing. Gold still independently judges a shared wrong Native/Graph target. Graph-only faults and shared faults are sanity controls on old dev, not synthetic held-out observations.
+
+Claim scope: DECLARES_FUNCTION/DECLARES_TYPE, CONTAINS_CALL and STATICALLY_REFERENCES/CALLS for authored files. Known in-scope claims with missing subjects remain unsupported. Declares means declaration, not implementation correctness. Semantic claim units are deduplicated; any invalid duplicate prevents that unit being supported. Concrete precision denominator includes unsupported/unassessable concrete units. Explicitly supported UNKNOWN abstentions are separate. IMPORTS/INHERITS/framework/requirement/check claims are out of scope in this cohort; import/inheritance handling is exercised by CALLS targets. Unit-level precision, language/class/predicate details and all raw scored rows are retained; no callsite/runtime-target claim.
+
+Predeclared gate, overall AND each language: resolved precision 1, eligible recall >=0.8, concrete claim support precision 1, unsafe guesses 0, authority promotions 0. Minimum corpus counts: eligible >=20 and unknown >=12 overall; each language >=8 eligible and >=6 unknown. Temporal mismatch/history loss/unavailable or incomplete queries prevents promotion. Existing scope/path/hash guards remain required. Empty denominators are N/A, not perfect. Counts for temporal stages are correlated; no confidence/generalization inference.
+
+First natural baseline outputs are preserved even on FAIL. Once observed, this split is spent. Any subsequent scorer erratum is disclosed and re-evaluation is regression, not a new unseen held-out result. Parser/resolver fixes and Evidence Resolution/Fallback remain separate future work. No embeddings/model dependencies, provider requests, source execution, release or coding benchmark here.
+
+```sh
+node --experimental-strip-types --test scripts/graph-quality/evaluate.test.ts scripts/graph-adversarial/evaluate.test.ts scripts/graph-adversarial/temporal.test.ts
+node --experimental-strip-types scripts/graph-adversarial/run.ts --preflight
+# Commit all source/gold/review/evaluator/producer/protocol before these:
+node --experimental-strip-types scripts/graph-adversarial/run.ts --prepare
+node --experimental-strip-types scripts/graph-adversarial/run.ts --run
+node --experimental-strip-types scripts/graph-adversarial/report.ts
+```
+
+Reports never overwrite existing output; pass a fresh output path to report.ts when reproducing. Producer observations live in ignored `.bench`; public results include scores, failure details, review, versions and hashes without local absolute paths. Historical first dev and original benchmark results remain immutable.

@@ -1,0 +1,31 @@
+{
+  "schema": 1,
+  "description": "Authored small Python/TypeScript evidence corpus, not a real-repository quality claim",
+  "files": {
+    ".gitignore": ".context-engine/\n",
+    "package.json": "{\"type\":\"module\",\"private\":true}\n",
+    "README.md": "Shipment and parcel quantity fixture. Public numeric checks do not establish validity for all input types.\n",
+    "src/billing.ts": "import { normalizeUnits } from './numbers.ts';\nexport function invoiceQuantity(value: number): number {\n  // Convert shipment units using numeric normalization.\n  if (value < 1) throw new TypeError('shipment units');\n  return normalizeUnits(value);\n}\n",
+    "src/numbers.ts": "export function normalizeUnits(value: number): number { return value * 2; }\n",
+    "src/parcels.py": "from .numbers import normalize_count\n\ndef validate_parcel_count(value):\n    \"\"\"Convert parcel count using numeric normalization.\"\"\"\n    if value < 1:\n        raise ValueError('parcel count')\n    return normalize_count(value)\n",
+    "src/numbers.py": "def normalize_count(value):\n    return int(value) * 2\n",
+    "archive/billing.ts": "export function invoiceQuantity(value: number): number {\n  // Historical invoice implementation, preserved as a retrieval decoy.\n  return value;\n}\n",
+    "check.mjs": "import {invoiceQuantity} from './src/billing.ts';\nif(invoiceQuantity(2)!==4)process.exit(1);\nconsole.log('PASS: numeric shipment case only');\n"
+  },
+  "contract": {
+    "id": "evidence-offline",
+    "source": "confirmed-task-contract",
+    "text": "Reject malformed shipment units. Validate parcel count inputs.",
+    "requirements": [
+      {"id":"shipment-types","clause":"Reject malformed shipment units","needs":[{"id":"shipment-definition","kind":"definition","path":"src/billing.ts","symbol":"invoiceQuantity","representation":"full"}],"checks":["shipment-public"]},
+      {"id":"parcel-types","clause":"Validate parcel count inputs","needs":[{"id":"parcel-definition","kind":"definition","path":"src/parcels.py","symbol":"validate_parcel_count","representation":"full"}],"checks":[]}
+    ]
+  },
+  "sourceGold": [
+    {"path":"src/billing.ts","symbol":"invoiceQuantity","startLine":2,"endLine":6},
+    {"path":"src/numbers.ts","symbol":"normalizeUnits","startLine":1,"endLine":1},
+    {"path":"src/parcels.py","symbol":"validate_parcel_count","startLine":3,"endLine":7},
+    {"path":"src/numbers.py","symbol":"normalize_count","startLine":1,"endLine":2},
+    {"path":"archive/billing.ts","symbol":"invoiceQuantity","startLine":1,"endLine":4}
+  ]
+}

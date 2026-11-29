@@ -1,0 +1,123 @@
+{
+  "schemaVersion": 2,
+  "projectId": "py-imports",
+  "stageId": "s0",
+  "split": "heldout",
+  "language": "python",
+  "entities": [
+    {
+      "id": "ops.py::normalize@1",
+      "path": "ops.py",
+      "name": "normalize",
+      "kind": "function",
+      "definitionLine": 1,
+      "endLine": 2,
+      "evidenceStartLine": 1,
+      "role": "implementation"
+    },
+    {
+      "id": "ops.py::adjust@4",
+      "path": "ops.py",
+      "name": "adjust",
+      "kind": "function",
+      "definitionLine": 4,
+      "endLine": 5,
+      "evidenceStartLine": 4,
+      "role": "implementation"
+    },
+    {
+      "id": "decoy.py::normalize@1",
+      "path": "decoy.py",
+      "name": "normalize",
+      "kind": "function",
+      "definitionLine": 1,
+      "endLine": 2,
+      "evidenceStartLine": 1,
+      "role": "implementation"
+    },
+    {
+      "id": "app.py::run@4",
+      "path": "app.py",
+      "name": "run",
+      "kind": "function",
+      "definitionLine": 4,
+      "endLine": 5,
+      "evidenceStartLine": 4,
+      "role": "implementation"
+    },
+    {
+      "id": "app.py::receiver@7",
+      "path": "app.py",
+      "name": "receiver",
+      "kind": "function",
+      "definitionLine": 7,
+      "endLine": 8,
+      "evidenceStartLine": 7,
+      "role": "implementation"
+    },
+    {
+      "id": "app.py::callback@10",
+      "path": "app.py",
+      "name": "callback",
+      "kind": "function",
+      "definitionLine": 10,
+      "endLine": 11,
+      "evidenceStartLine": 10,
+      "role": "implementation"
+    }
+  ],
+  "calls": [
+    {
+      "id": "ops.py::adjust@4::normalize",
+      "caller": "ops.py::adjust@4",
+      "expression": "normalize",
+      "occurrences": 1,
+      "target": "ops.py::normalize@1",
+      "basis": "unique-static",
+      "rationale": "Local module definition.",
+      "category": "imports-exports"
+    },
+    {
+      "id": "app.py::run@4::clean",
+      "caller": "app.py::run@4",
+      "expression": "clean",
+      "occurrences": 1,
+      "target": "ops.py::normalize@1",
+      "basis": "unique-static",
+      "rationale": "Explicit imported re-export alias, then caller alias.",
+      "category": "imports-exports"
+    },
+    {
+      "id": "app.py::run@4::mod.normalize",
+      "caller": "app.py::run@4",
+      "expression": "mod.normalize",
+      "occurrences": 1,
+      "target": "ops.py::normalize@1",
+      "basis": "unique-static",
+      "rationale": "Namespace import binding to ops.",
+      "category": "imports-exports"
+    },
+    {
+      "id": "app.py::receiver@7::mod.normalize",
+      "caller": "app.py::receiver@7",
+      "expression": "mod.normalize",
+      "occurrences": 1,
+      "target": null,
+      "basis": "unknown",
+      "rationale": "Receiver parameter shadows namespace import.",
+      "category": "dynamic-calls"
+    },
+    {
+      "id": "app.py::callback@10::clean",
+      "caller": "app.py::callback@10",
+      "expression": "clean",
+      "occurrences": 1,
+      "target": null,
+      "basis": "unknown",
+      "rationale": "Callback parameter shadows imported alias.",
+      "category": "dynamic-calls"
+    }
+  ],
+  "imports": [],
+  "inheritance": []
+}

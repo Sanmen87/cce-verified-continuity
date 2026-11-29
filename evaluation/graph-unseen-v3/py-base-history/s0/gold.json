@@ -1,0 +1,63 @@
+{
+  "schemaVersion": 2,
+  "split": "heldout",
+  "projectId": "py-base-history",
+  "stageId": "s0",
+  "language": "python",
+  "entities": [
+    {
+      "id": "base.py::Root@1",
+      "path": "base.py",
+      "name": "Root",
+      "kind": "class",
+      "definitionLine": 1,
+      "endLine": 3,
+      "evidenceStartLine": 1,
+      "role": "implementation"
+    },
+    {
+      "id": "base.py::Root.lookup@2",
+      "path": "base.py",
+      "name": "Root.lookup",
+      "kind": "method",
+      "definitionLine": 2,
+      "endLine": 3,
+      "evidenceStartLine": 2,
+      "role": "implementation"
+    },
+    {
+      "id": "caller.py::Request@2",
+      "path": "caller.py",
+      "name": "Request",
+      "kind": "class",
+      "definitionLine": 2,
+      "endLine": 4,
+      "evidenceStartLine": 2,
+      "role": "implementation"
+    },
+    {
+      "id": "caller.py::Request.run@3",
+      "path": "caller.py",
+      "name": "Request.run",
+      "kind": "method",
+      "definitionLine": 3,
+      "endLine": 4,
+      "evidenceStartLine": 3,
+      "role": "implementation"
+    }
+  ],
+  "calls": [
+    {
+      "id": "caller.py::Request.run@3::self.lookup",
+      "caller": "caller.py::Request.run@3",
+      "expression": "self.lookup",
+      "occurrences": 1,
+      "target": "base.py::Root.lookup@2",
+      "basis": "unique-static",
+      "rationale": "Current re-exported source base provides the method; caller bytes remain unchanged.",
+      "category": "freshness"
+    }
+  ],
+  "imports": [],
+  "inheritance": []
+}

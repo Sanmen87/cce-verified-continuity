@@ -1,8 +1,8 @@
 # Publishing an alpha
 
-## Current channel policy — alpha.3
+## Current channel policy — alpha.4
 
-The owner explicitly selected **latest** for `0.1.0-alpha.3`. `release/config.json` records `distTag: "latest"`; package manifests, the publisher and archive review gate must agree. Publish reviewed immutable archives with this explicit tag. Earlier alpha versions remain unchanged; `@alpha` may continue to reference the earlier alpha until separately promoted. Exact-version installation is recommended for reproducibility. npm latest is a distribution channel, not a stability guarantee: this release is still experimental.
+The owner selected **latest** beginning with `0.1.0-alpha.3` and authorized the next alpha. The current reviewed version is `0.1.0-alpha.4`. `release/config.json` records `distTag: "latest"`; package manifests, the publisher and archive review gate must agree. Publish reviewed immutable archives with this explicit tag. Earlier alpha versions remain unchanged; `@alpha` may continue to reference the earlier alpha until separately promoted. Exact-version installation is recommended for reproducibility. npm latest is a distribution channel, not a stability guarantee: this release is still experimental.
 
 The owner also requested the current release as GitHub Latest. GitHub does not allow its prerelease flag together with Latest, so `githubLatest: true` selects a normal GitHub release marked **experimental alpha** in its title/body and alpha semver tag. This UI flag does not change the project's alpha support or evidence claims. The remaining text includes historical bootstrap policy; use the current version/channel configuration for a new release.
 

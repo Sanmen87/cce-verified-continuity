@@ -1,0 +1,93 @@
+{
+  "schemaVersion": 2,
+  "split": "heldout",
+  "projectId": "ts-route",
+  "stageId": "s0",
+  "language": "typescript",
+  "entities": [
+    {
+      "id": "impl.ts::Worker@1",
+      "path": "impl.ts",
+      "name": "Worker",
+      "kind": "class",
+      "definitionLine": 1,
+      "endLine": 3,
+      "evidenceStartLine": 1,
+      "role": "implementation"
+    },
+    {
+      "id": "impl.ts::Worker.calculate@2",
+      "path": "impl.ts",
+      "name": "Worker.calculate",
+      "kind": "method",
+      "definitionLine": 2,
+      "endLine": 2,
+      "evidenceStartLine": 2,
+      "role": "implementation"
+    },
+    {
+      "id": "impl.ts::cleanup@4",
+      "path": "impl.ts",
+      "name": "cleanup",
+      "kind": "function",
+      "definitionLine": 4,
+      "endLine": 4,
+      "evidenceStartLine": 4,
+      "role": "implementation"
+    },
+    {
+      "id": "entry.ts::Job@3",
+      "path": "entry.ts",
+      "name": "Job",
+      "kind": "class",
+      "definitionLine": 3,
+      "endLine": 5,
+      "evidenceStartLine": 3,
+      "role": "implementation"
+    },
+    {
+      "id": "entry.ts::Job.run@4",
+      "path": "entry.ts",
+      "name": "Job.run",
+      "kind": "method",
+      "definitionLine": 4,
+      "endLine": 4,
+      "evidenceStartLine": 4,
+      "role": "implementation"
+    },
+    {
+      "id": "entry.ts::finish@6",
+      "path": "entry.ts",
+      "name": "finish",
+      "kind": "function",
+      "definitionLine": 6,
+      "endLine": 6,
+      "evidenceStartLine": 6,
+      "role": "implementation"
+    }
+  ],
+  "calls": [
+    {
+      "id": "entry.ts::Job.run@4::this.calculate",
+      "caller": "entry.ts::Job.run@4",
+      "expression": "this.calculate",
+      "occurrences": 1,
+      "target": "impl.ts::Worker.calculate@2",
+      "basis": "unique-static",
+      "rationale": "Namespace and default re-export lead to a unique concrete base.",
+      "category": "methods"
+    },
+    {
+      "id": "entry.ts::finish@6::done",
+      "caller": "entry.ts::finish@6",
+      "expression": "done",
+      "occurrences": 1,
+      "target": "impl.ts::cleanup@4",
+      "basis": "unique-static",
+      "rationale": "Explicit imported/re-exported function aliases.",
+      "category": "imports-exports"
+    }
+  ],
+  "imports": [],
+  "inheritance": []
+}

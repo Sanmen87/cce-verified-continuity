@@ -1,0 +1,111 @@
+{
+  "schemaVersion": 1,
+  "projectId": "py-static",
+  "split": "dev",
+  "language": "python",
+  "annotation": {
+    "basis": "manual-from-source",
+    "nativeOutputUsed": false,
+    "blindReview": false,
+    "reviewer": "single-author; independent second review not performed"
+  },
+  "entities": [
+    {
+      "id": "maths.py::normalize@1",
+      "path": "maths.py",
+      "name": "normalize",
+      "kind": "function",
+      "definitionLine": 1,
+      "endLine": 2,
+      "evidenceStartLine": 1,
+      "role": "implementation"
+    },
+    {
+      "id": "maths.py::duplicate@4",
+      "path": "maths.py",
+      "name": "duplicate",
+      "kind": "function",
+      "definitionLine": 4,
+      "endLine": 5,
+      "evidenceStartLine": 4,
+      "role": "implementation"
+    },
+    {
+      "id": "app.py::run@3",
+      "path": "app.py",
+      "name": "run",
+      "kind": "function",
+      "definitionLine": 3,
+      "endLine": 4,
+      "evidenceStartLine": 3,
+      "role": "implementation"
+    },
+    {
+      "id": "app.py::outer@6",
+      "path": "app.py",
+      "name": "outer",
+      "kind": "function",
+      "definitionLine": 6,
+      "endLine": 9,
+      "evidenceStartLine": 6,
+      "role": "implementation"
+    },
+    {
+      "id": "app.py::outer.clean@7",
+      "path": "app.py",
+      "name": "outer.clean",
+      "kind": "function",
+      "definitionLine": 7,
+      "endLine": 8,
+      "evidenceStartLine": 7,
+      "role": "implementation"
+    },
+    {
+      "id": "app.py::shadow@11",
+      "path": "app.py",
+      "name": "shadow",
+      "kind": "function",
+      "definitionLine": 11,
+      "endLine": 12,
+      "evidenceStartLine": 11,
+      "role": "implementation"
+    }
+  ],
+  "calls": [
+    {
+      "id": "app.py::run@3::clean",
+      "caller": "app.py::run@3",
+      "expression": "clean",
+      "occurrences": 2,
+      "target": "maths.py::normalize@1",
+      "basis": "unique-static",
+      "rationale": "Unique source-level lexical/import binding; not a runtime execution proof"
+    },
+    {
+      "id": "app.py::outer@6::clean",
+      "caller": "app.py::outer@6",
+      "expression": "clean",
+      "occurrences": 1,
+      "target": "app.py::outer.clean@7",
+      "basis": "unique-static",
+      "rationale": "Unique source-level lexical/import binding; not a runtime execution proof"
+    },
+    {
+      "id": "app.py::shadow@11::clean",
+      "caller": "app.py::shadow@11",
+      "expression": "clean",
+      "occurrences": 1,
+      "target": null,
+      "basis": "unknown",
+      "rationale": "Parameter shadows module import; no unique static callable target"
+    }
+  ],
+  "imports": [
+    {
+      "path": "app.py",
+      "module": "maths",
+      "targetPath": "maths.py"
+    }
+  ],
+  "inheritance": []
+}

@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 2,
+  "projectId": "py-evolution",
+  "stageId": "s0",
+  "split": "heldout",
+  "language": "python",
+  "entities": [
+    {
+      "id": "service.py::work@1",
+      "path": "service.py",
+      "name": "work",
+      "kind": "function",
+      "definitionLine": 1,
+      "endLine": 2,
+      "evidenceStartLine": 1,
+      "role": "implementation"
+    },
+    {
+      "id": "caller.py::run@3",
+      "path": "caller.py",
+      "name": "run",
+      "kind": "function",
+      "definitionLine": 3,
+      "endLine": 4,
+      "evidenceStartLine": 3,
+      "role": "implementation"
+    }
+  ],
+  "calls": [
+    {
+      "id": "caller.py::run@3::work",
+      "caller": "caller.py::run@3",
+      "expression": "work",
+      "occurrences": 1,
+      "target": "service.py::work@1",
+      "basis": "unique-static",
+      "rationale": "Current explicit import in this state.",
+      "category": "identity"
+    }
+  ],
+  "imports": [],
+  "inheritance": []
+}

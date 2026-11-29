@@ -1,0 +1,17 @@
+{
+ "$schema":"https://json-schema.org/draft/2020-12/schema",
+ "title":"CCE adversarial heldout gold v2",
+ "type":"object","additionalProperties":false,
+ "required":["schemaVersion","projectId","stageId","split","language","entities","calls","imports","inheritance"],
+ "properties":{
+  "schemaVersion":{"const":2},"split":{"const":"heldout"},
+  "projectId":{"type":"string","pattern":"^[a-z][a-z0-9-]{0,63}$"},"stageId":{"type":"string","pattern":"^[a-z][a-z0-9-]{0,63}$"},
+  "language":{"enum":["python","typescript"]},
+  "entities":{"type":"array","minItems":1,"items":{"$ref":"../graph-quality/gold.schema.json#/$defs/entity"}},
+  "imports":{"type":"array","items":{"$ref":"../graph-quality/gold.schema.json#/$defs/import"}},
+  "inheritance":{"type":"array","items":{"$ref":"../graph-quality/gold.schema.json#/$defs/inheritance"}},
+  "calls":{"type":"array","items":{"type":"object","additionalProperties":false,"required":["id","caller","expression","occurrences","target","basis","rationale","category"],"properties":{
+   "id":{"type":"string","minLength":1},"caller":{"type":"string","minLength":1},"expression":{"type":"string","minLength":1},"occurrences":{"type":"integer","minimum":1},"target":{"type":["string","null"]},"basis":{"enum":["unique-static","unknown"]},"rationale":{"type":"string","minLength":1},"category":{"enum":["shadowing","imports-exports","methods","dynamic-calls","identity","freshness"]}
+  }}}
+ }
+}

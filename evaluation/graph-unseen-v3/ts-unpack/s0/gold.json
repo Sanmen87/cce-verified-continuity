@@ -1,0 +1,133 @@
+{
+  "schemaVersion": 2,
+  "split": "heldout",
+  "projectId": "ts-unpack",
+  "stageId": "s0",
+  "language": "typescript",
+  "entities": [
+    {
+      "id": "tasks.ts::ready@1",
+      "path": "tasks.ts",
+      "name": "ready",
+      "kind": "function",
+      "definitionLine": 1,
+      "endLine": 1,
+      "evidenceStartLine": 1,
+      "role": "implementation"
+    },
+    {
+      "id": "tasks.ts::unpack@2",
+      "path": "tasks.ts",
+      "name": "unpack",
+      "kind": "function",
+      "definitionLine": 2,
+      "endLine": 5,
+      "evidenceStartLine": 2,
+      "role": "implementation"
+    },
+    {
+      "id": "tasks.ts::destructure@6",
+      "path": "tasks.ts",
+      "name": "destructure",
+      "kind": "function",
+      "definitionLine": 6,
+      "endLine": 8,
+      "evidenceStartLine": 6,
+      "role": "implementation"
+    },
+    {
+      "id": "tasks.ts::ordinary@9",
+      "path": "tasks.ts",
+      "name": "ordinary",
+      "kind": "function",
+      "definitionLine": 9,
+      "endLine": 9,
+      "evidenceStartLine": 9,
+      "role": "implementation"
+    },
+    {
+      "id": "tasks.ts::outer@10",
+      "path": "tasks.ts",
+      "name": "outer",
+      "kind": "function",
+      "definitionLine": 10,
+      "endLine": 13,
+      "evidenceStartLine": 10,
+      "role": "implementation"
+    },
+    {
+      "id": "tasks.ts::outer.ready@11",
+      "path": "tasks.ts",
+      "name": "outer.ready",
+      "kind": "function",
+      "definitionLine": 11,
+      "endLine": 11,
+      "evidenceStartLine": 11,
+      "role": "implementation"
+    },
+    {
+      "id": "tasks.ts::argument@14",
+      "path": "tasks.ts",
+      "name": "argument",
+      "kind": "function",
+      "definitionLine": 14,
+      "endLine": 14,
+      "evidenceStartLine": 14,
+      "role": "implementation"
+    }
+  ],
+  "calls": [
+    {
+      "id": "tasks.ts::unpack@2::unpack",
+      "caller": "tasks.ts::unpack@2",
+      "expression": "unpack",
+      "occurrences": 1,
+      "target": null,
+      "basis": "unknown",
+      "rationale": "Destructured local callable is not self recursion.",
+      "category": "shadowing"
+    },
+    {
+      "id": "tasks.ts::destructure@6::destructure",
+      "caller": "tasks.ts::destructure@6",
+      "expression": "destructure",
+      "occurrences": 1,
+      "target": null,
+      "basis": "unknown",
+      "rationale": "Object binding parameter shadows the declared function name.",
+      "category": "shadowing"
+    },
+    {
+      "id": "tasks.ts::ordinary@9::ready",
+      "caller": "tasks.ts::ordinary@9",
+      "expression": "ready",
+      "occurrences": 1,
+      "target": "tasks.ts::ready@1",
+      "basis": "unique-static",
+      "rationale": "Unshadowed module function.",
+      "category": "shadowing"
+    },
+    {
+      "id": "tasks.ts::outer@10::ready",
+      "caller": "tasks.ts::outer@10",
+      "expression": "ready",
+      "occurrences": 1,
+      "target": "tasks.ts::outer.ready@11",
+      "basis": "unique-static",
+      "rationale": "Nearest nested declaration.",
+      "category": "shadowing"
+    },
+    {
+      "id": "tasks.ts::argument@14::ready",
+      "caller": "tasks.ts::argument@14",
+      "expression": "ready",
+      "occurrences": 1,
+      "target": null,
+      "basis": "unknown",
+      "rationale": "Unknown callback parameter.",
+      "category": "dynamic-calls"
+    }
+  ],
+  "imports": [],
+  "inheritance": []
+}

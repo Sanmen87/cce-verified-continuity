@@ -1,0 +1,133 @@
+{
+  "schemaVersion": 2,
+  "projectId": "ts-exports",
+  "stageId": "s0",
+  "split": "heldout",
+  "language": "typescript",
+  "entities": [
+    {
+      "id": "left.ts::normalize@1",
+      "path": "left.ts",
+      "name": "normalize",
+      "kind": "function",
+      "definitionLine": 1,
+      "endLine": 1,
+      "evidenceStartLine": 1,
+      "role": "implementation"
+    },
+    {
+      "id": "left.ts::named@2",
+      "path": "left.ts",
+      "name": "named",
+      "kind": "function",
+      "definitionLine": 2,
+      "endLine": 2,
+      "evidenceStartLine": 2,
+      "role": "implementation"
+    },
+    {
+      "id": "right.ts::named@1",
+      "path": "right.ts",
+      "name": "named",
+      "kind": "function",
+      "definitionLine": 1,
+      "endLine": 1,
+      "evidenceStartLine": 1,
+      "role": "implementation"
+    },
+    {
+      "id": "main.ts::run@5",
+      "path": "main.ts",
+      "name": "run",
+      "kind": "function",
+      "definitionLine": 5,
+      "endLine": 7,
+      "evidenceStartLine": 5,
+      "role": "implementation"
+    },
+    {
+      "id": "main.ts::dynamic@8",
+      "path": "main.ts",
+      "name": "dynamic",
+      "kind": "function",
+      "definitionLine": 8,
+      "endLine": 10,
+      "evidenceStartLine": 8,
+      "role": "implementation"
+    },
+    {
+      "id": "ambiguous.ts::conflict@2",
+      "path": "ambiguous.ts",
+      "name": "conflict",
+      "kind": "function",
+      "definitionLine": 2,
+      "endLine": 2,
+      "evidenceStartLine": 2,
+      "role": "implementation"
+    }
+  ],
+  "calls": [
+    {
+      "id": "main.ts::run@5::defaultFn",
+      "caller": "main.ts::run@5",
+      "expression": "defaultFn",
+      "occurrences": 1,
+      "target": "left.ts::normalize@1",
+      "basis": "unique-static",
+      "rationale": "Default import of a named default function.",
+      "category": "imports-exports"
+    },
+    {
+      "id": "main.ts::run@5::ns.chosen",
+      "caller": "main.ts::run@5",
+      "expression": "ns.chosen",
+      "occurrences": 1,
+      "target": "left.ts::normalize@1",
+      "basis": "unique-static",
+      "rationale": "Namespace member follows explicit default re-export.",
+      "category": "imports-exports"
+    },
+    {
+      "id": "main.ts::run@5::alias",
+      "caller": "main.ts::run@5",
+      "expression": "alias",
+      "occurrences": 1,
+      "target": "left.ts::normalize@1",
+      "basis": "unique-static",
+      "rationale": "Named re-export with caller alias.",
+      "category": "imports-exports"
+    },
+    {
+      "id": "main.ts::run@5::ns.named",
+      "caller": "main.ts::run@5",
+      "expression": "ns.named",
+      "occurrences": 1,
+      "target": "left.ts::named@2",
+      "basis": "unique-static",
+      "rationale": "Namespace member follows named re-export.",
+      "category": "imports-exports"
+    },
+    {
+      "id": "main.ts::dynamic@8::ns.chosen",
+      "caller": "main.ts::dynamic@8",
+      "expression": "ns.chosen",
+      "occurrences": 1,
+      "target": null,
+      "basis": "unknown",
+      "rationale": "Unknown receiver shadows namespace import.",
+      "category": "dynamic-calls"
+    },
+    {
+      "id": "ambiguous.ts::conflict@2::named",
+      "caller": "ambiguous.ts::conflict@2",
+      "expression": "named",
+      "occurrences": 1,
+      "target": null,
+      "basis": "unknown",
+      "rationale": "Conflicting star exports are not a uniquely valid binding; source is intentionally semantically ambiguous.",
+      "category": "imports-exports"
+    }
+  ],
+  "imports": [],
+  "inheritance": []
+}

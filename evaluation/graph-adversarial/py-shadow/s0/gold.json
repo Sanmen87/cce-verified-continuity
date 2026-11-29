@@ -1,0 +1,153 @@
+{
+  "schemaVersion": 2,
+  "projectId": "py-shadow",
+  "stageId": "s0",
+  "split": "heldout",
+  "language": "python",
+  "entities": [
+    {
+      "id": "scopes.py::route@1",
+      "path": "scopes.py",
+      "name": "route",
+      "kind": "function",
+      "definitionLine": 1,
+      "endLine": 2,
+      "evidenceStartLine": 1,
+      "role": "implementation"
+    },
+    {
+      "id": "scopes.py::outer@4",
+      "path": "scopes.py",
+      "name": "outer",
+      "kind": "function",
+      "definitionLine": 4,
+      "endLine": 7,
+      "evidenceStartLine": 4,
+      "role": "implementation"
+    },
+    {
+      "id": "scopes.py::outer.route@5",
+      "path": "scopes.py",
+      "name": "outer.route",
+      "kind": "function",
+      "definitionLine": 5,
+      "endLine": 6,
+      "evidenceStartLine": 5,
+      "role": "implementation"
+    },
+    {
+      "id": "scopes.py::parameter@9",
+      "path": "scopes.py",
+      "name": "parameter",
+      "kind": "function",
+      "definitionLine": 9,
+      "endLine": 10,
+      "evidenceStartLine": 9,
+      "role": "implementation"
+    },
+    {
+      "id": "scopes.py::recurse@12",
+      "path": "scopes.py",
+      "name": "recurse",
+      "kind": "function",
+      "definitionLine": 12,
+      "endLine": 13,
+      "evidenceStartLine": 12,
+      "role": "implementation"
+    },
+    {
+      "id": "scopes.py::recursion@15",
+      "path": "scopes.py",
+      "name": "recursion",
+      "kind": "function",
+      "definitionLine": 15,
+      "endLine": 18,
+      "evidenceStartLine": 15,
+      "role": "implementation"
+    },
+    {
+      "id": "scopes.py::rebind@20",
+      "path": "scopes.py",
+      "name": "rebind",
+      "kind": "function",
+      "definitionLine": 20,
+      "endLine": 22,
+      "evidenceStartLine": 20,
+      "role": "implementation"
+    },
+    {
+      "id": "scopes.py::ordinary@24",
+      "path": "scopes.py",
+      "name": "ordinary",
+      "kind": "function",
+      "definitionLine": 24,
+      "endLine": 25,
+      "evidenceStartLine": 24,
+      "role": "implementation"
+    }
+  ],
+  "calls": [
+    {
+      "id": "scopes.py::outer@4::route",
+      "caller": "scopes.py::outer@4",
+      "expression": "route",
+      "occurrences": 1,
+      "target": "scopes.py::outer.route@5",
+      "basis": "unique-static",
+      "rationale": "Nearest enclosing function binding.",
+      "category": "shadowing"
+    },
+    {
+      "id": "scopes.py::parameter@9::route",
+      "caller": "scopes.py::parameter@9",
+      "expression": "route",
+      "occurrences": 1,
+      "target": null,
+      "basis": "unknown",
+      "rationale": "Parameter shadows the module function.",
+      "category": "shadowing"
+    },
+    {
+      "id": "scopes.py::recurse@12::recurse",
+      "caller": "scopes.py::recurse@12",
+      "expression": "recurse",
+      "occurrences": 1,
+      "target": null,
+      "basis": "unknown",
+      "rationale": "Same-named parameter shadows the function name inside its body.",
+      "category": "shadowing"
+    },
+    {
+      "id": "scopes.py::recursion@15::recursion",
+      "caller": "scopes.py::recursion@15",
+      "expression": "recursion",
+      "occurrences": 1,
+      "target": "scopes.py::recursion@15",
+      "basis": "unique-static",
+      "rationale": "Unshadowed recursive reference to this function.",
+      "category": "shadowing"
+    },
+    {
+      "id": "scopes.py::rebind@20::route",
+      "caller": "scopes.py::rebind@20",
+      "expression": "route",
+      "occurrences": 1,
+      "target": null,
+      "basis": "unknown",
+      "rationale": "Local assignment from unknown callback shadows module binding.",
+      "category": "dynamic-calls"
+    },
+    {
+      "id": "scopes.py::ordinary@24::route",
+      "caller": "scopes.py::ordinary@24",
+      "expression": "route",
+      "occurrences": 1,
+      "target": "scopes.py::route@1",
+      "basis": "unique-static",
+      "rationale": "Unshadowed module declaration.",
+      "category": "shadowing"
+    }
+  ],
+  "imports": [],
+  "inheritance": []
+}

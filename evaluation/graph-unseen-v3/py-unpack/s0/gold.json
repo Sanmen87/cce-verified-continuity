@@ -1,0 +1,133 @@
+{
+  "schemaVersion": 2,
+  "split": "heldout",
+  "projectId": "py-unpack",
+  "stageId": "s0",
+  "language": "python",
+  "entities": [
+    {
+      "id": "tasks.py::ready@1",
+      "path": "tasks.py",
+      "name": "ready",
+      "kind": "function",
+      "definitionLine": 1,
+      "endLine": 2,
+      "evidenceStartLine": 1,
+      "role": "implementation"
+    },
+    {
+      "id": "tasks.py::unpack@4",
+      "path": "tasks.py",
+      "name": "unpack",
+      "kind": "function",
+      "definitionLine": 4,
+      "endLine": 6,
+      "evidenceStartLine": 4,
+      "role": "implementation"
+    },
+    {
+      "id": "tasks.py::iterate@8",
+      "path": "tasks.py",
+      "name": "iterate",
+      "kind": "function",
+      "definitionLine": 8,
+      "endLine": 11,
+      "evidenceStartLine": 8,
+      "role": "implementation"
+    },
+    {
+      "id": "tasks.py::ordinary@13",
+      "path": "tasks.py",
+      "name": "ordinary",
+      "kind": "function",
+      "definitionLine": 13,
+      "endLine": 14,
+      "evidenceStartLine": 13,
+      "role": "implementation"
+    },
+    {
+      "id": "tasks.py::outer@16",
+      "path": "tasks.py",
+      "name": "outer",
+      "kind": "function",
+      "definitionLine": 16,
+      "endLine": 19,
+      "evidenceStartLine": 16,
+      "role": "implementation"
+    },
+    {
+      "id": "tasks.py::outer.ready@17",
+      "path": "tasks.py",
+      "name": "outer.ready",
+      "kind": "function",
+      "definitionLine": 17,
+      "endLine": 18,
+      "evidenceStartLine": 17,
+      "role": "implementation"
+    },
+    {
+      "id": "tasks.py::argument@21",
+      "path": "tasks.py",
+      "name": "argument",
+      "kind": "function",
+      "definitionLine": 21,
+      "endLine": 22,
+      "evidenceStartLine": 21,
+      "role": "implementation"
+    }
+  ],
+  "calls": [
+    {
+      "id": "tasks.py::unpack@4::unpack",
+      "caller": "tasks.py::unpack@4",
+      "expression": "unpack",
+      "occurrences": 1,
+      "target": null,
+      "basis": "unknown",
+      "rationale": "Tuple assignment binds an unknown callable and shadows the function name.",
+      "category": "shadowing"
+    },
+    {
+      "id": "tasks.py::iterate@8::iterate",
+      "caller": "tasks.py::iterate@8",
+      "expression": "iterate",
+      "occurrences": 1,
+      "target": null,
+      "basis": "unknown",
+      "rationale": "Loop target shadows the function name; element implementation is unknown.",
+      "category": "shadowing"
+    },
+    {
+      "id": "tasks.py::ordinary@13::ready",
+      "caller": "tasks.py::ordinary@13",
+      "expression": "ready",
+      "occurrences": 1,
+      "target": "tasks.py::ready@1",
+      "basis": "unique-static",
+      "rationale": "Unshadowed module declaration.",
+      "category": "shadowing"
+    },
+    {
+      "id": "tasks.py::outer@16::ready",
+      "caller": "tasks.py::outer@16",
+      "expression": "ready",
+      "occurrences": 1,
+      "target": "tasks.py::outer.ready@17",
+      "basis": "unique-static",
+      "rationale": "Nearest nested function declaration.",
+      "category": "shadowing"
+    },
+    {
+      "id": "tasks.py::argument@21::ready",
+      "caller": "tasks.py::argument@21",
+      "expression": "ready",
+      "occurrences": 1,
+      "target": null,
+      "basis": "unknown",
+      "rationale": "Callable parameter shadows module declaration.",
+      "category": "dynamic-calls"
+    }
+  ],
+  "imports": [],
+  "inheritance": []
+}

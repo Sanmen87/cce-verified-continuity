@@ -1,0 +1,12 @@
+{
+  "schemaVersion": 1,
+  "status": "ACCEPTED",
+  "reviewerId": "unseen-v3-gold-review",
+  "producerOutputsSeen": false,
+  "hashes": {
+    "manifest.json": "066718f1deb54c4c9ab373281ed6dc47077a8e54f0f20a5ad618d3cfd29f9c8a",
+    "coverage.json": "fbe4853e15e31d79499135c29025ae9047c89effe6fbe6dfc735f6a3d557cd90",
+    "protocol.md": "570f537becdc4ff10f9d9eb473664107953b671b6981edc8887f7bf891333fb4",
+    "README.md": "ce95db60dce324ed4ff2d1c687e9d6f9168524e79b4473b402c85e3c0016bc7d"
+  }
+}

@@ -1,5 +1,13 @@
 # Changelog
 
+## 0.1.0-alpha.4 — 2026-11-29
+
+- Opt-in Evidence Graph with bounded source delivery, provenance, freshness/history and retained INFERRED/UNVERIFIED boundaries.
+- Scoped Resolver v5: complex AST binding/type-only guards, explicit callable/member facts, bounded inheritance/super and compatible overload implementation selection. Semantic upgrades invalidate derived caches.
+- Disabled-by-default Semantic Provider API v0: manual SDK registry, Native observer and trusted custom-provider injection; no graph/recovery merge or automatic external execution. [Guide](docs/semantic-providers.md).
+- Public negative graph baselines and spent regressions: 23/23 targets, 108/108 entities, 0/21 unsafe, 33/33 freshness on the harder known corpus; 27/27 on the earlier corpus. New unseen Gate C remains NOT RUN.
+- Public source/gold/scorers and an offline saved-report verifier. [Release notes](docs/alpha4-release.md), [reproduction limits](docs/graph-public-reproduction.md). No general coding, token-savings or loop-prevention claim. Existing observe-only, lifecycle-off and vector-off defaults remain intact.
+
 ## 0.1.0-alpha.3 — 2026-11-22
 
 - Independent CWS recommendation modes: `off` omits only current `next_action`, `observe` computes it for a trusted host callback without model delivery, and `assist` preserves existing recommendation behavior. Objective state projection, Task Contract, Ledger and verified memory remain available. Recommendation default stays `assist`; CCE still defaults to observe-only with lifecycle disabled. [Configuration](docs/cws-policy.md).

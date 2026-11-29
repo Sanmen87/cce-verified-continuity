@@ -1,0 +1,83 @@
+{
+  "schemaVersion": 2,
+  "split": "heldout",
+  "projectId": "ts-overloads",
+  "stageId": "s0",
+  "language": "typescript",
+  "entities": [
+    {
+      "id": "format.ts::adapt@1",
+      "path": "format.ts",
+      "name": "adapt",
+      "kind": "function",
+      "definitionLine": 1,
+      "endLine": 1,
+      "evidenceStartLine": 1,
+      "role": "declaration-only"
+    },
+    {
+      "id": "format.ts::adapt@2",
+      "path": "format.ts",
+      "name": "adapt",
+      "kind": "function",
+      "definitionLine": 2,
+      "endLine": 2,
+      "evidenceStartLine": 2,
+      "role": "declaration-only"
+    },
+    {
+      "id": "format.ts::adapt@3",
+      "path": "format.ts",
+      "name": "adapt",
+      "kind": "function",
+      "definitionLine": 3,
+      "endLine": 5,
+      "evidenceStartLine": 3,
+      "role": "implementation"
+    },
+    {
+      "id": "format.ts::run@6",
+      "path": "format.ts",
+      "name": "run",
+      "kind": "function",
+      "definitionLine": 6,
+      "endLine": 6,
+      "evidenceStartLine": 6,
+      "role": "implementation"
+    },
+    {
+      "id": "format.ts::invoke@7",
+      "path": "format.ts",
+      "name": "invoke",
+      "kind": "function",
+      "definitionLine": 7,
+      "endLine": 7,
+      "evidenceStartLine": 7,
+      "role": "implementation"
+    }
+  ],
+  "calls": [
+    {
+      "id": "format.ts::run@6::adapt",
+      "caller": "format.ts::run@6",
+      "expression": "adapt",
+      "occurrences": 1,
+      "target": "format.ts::adapt@3",
+      "basis": "unique-static",
+      "rationale": "Overload signatures are declarations; the single body is the concrete implementation.",
+      "category": "imports-exports"
+    },
+    {
+      "id": "format.ts::invoke@7::callback",
+      "caller": "format.ts::invoke@7",
+      "expression": "callback",
+      "occurrences": 1,
+      "target": null,
+      "basis": "unknown",
+      "rationale": "Unknown callback.",
+      "category": "dynamic-calls"
+    }
+  ],
+  "imports": [],
+  "inheritance": []
+}

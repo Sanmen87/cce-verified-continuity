@@ -1,0 +1,133 @@
+{
+  "schemaVersion": 2,
+  "split": "heldout",
+  "projectId": "py-descriptor",
+  "stageId": "s0",
+  "language": "python",
+  "entities": [
+    {
+      "id": "mailbox.py::Mailbox@1",
+      "path": "mailbox.py",
+      "name": "Mailbox",
+      "kind": "class",
+      "definitionLine": 1,
+      "endLine": 10,
+      "evidenceStartLine": 1,
+      "role": "implementation"
+    },
+    {
+      "id": "mailbox.py::Mailbox.handler@3",
+      "path": "mailbox.py",
+      "name": "Mailbox.handler",
+      "kind": "method",
+      "definitionLine": 3,
+      "endLine": 4,
+      "evidenceStartLine": 2,
+      "role": "implementation"
+    },
+    {
+      "id": "mailbox.py::Mailbox.direct@5",
+      "path": "mailbox.py",
+      "name": "Mailbox.direct",
+      "kind": "method",
+      "definitionLine": 5,
+      "endLine": 6,
+      "evidenceStartLine": 5,
+      "role": "implementation"
+    },
+    {
+      "id": "mailbox.py::Mailbox.normal@7",
+      "path": "mailbox.py",
+      "name": "Mailbox.normal",
+      "kind": "method",
+      "definitionLine": 7,
+      "endLine": 8,
+      "evidenceStartLine": 7,
+      "role": "implementation"
+    },
+    {
+      "id": "mailbox.py::Mailbox.plain@9",
+      "path": "mailbox.py",
+      "name": "Mailbox.plain",
+      "kind": "method",
+      "definitionLine": 9,
+      "endLine": 10,
+      "evidenceStartLine": 9,
+      "role": "implementation"
+    },
+    {
+      "id": "mailbox.py::Child@12",
+      "path": "mailbox.py",
+      "name": "Child",
+      "kind": "class",
+      "definitionLine": 12,
+      "endLine": 14,
+      "evidenceStartLine": 12,
+      "role": "implementation"
+    },
+    {
+      "id": "mailbox.py::Child.relay@13",
+      "path": "mailbox.py",
+      "name": "Child.relay",
+      "kind": "method",
+      "definitionLine": 13,
+      "endLine": 14,
+      "evidenceStartLine": 13,
+      "role": "implementation"
+    },
+    {
+      "id": "mailbox.py::invoke@16",
+      "path": "mailbox.py",
+      "name": "invoke",
+      "kind": "function",
+      "definitionLine": 16,
+      "endLine": 17,
+      "evidenceStartLine": 16,
+      "role": "implementation"
+    }
+  ],
+  "calls": [
+    {
+      "id": "mailbox.py::Mailbox.direct@5::self.handler",
+      "caller": "mailbox.py::Mailbox.direct@5",
+      "expression": "self.handler",
+      "occurrences": 1,
+      "target": null,
+      "basis": "unknown",
+      "rationale": "The explicit call invokes the unknown value returned by a property, not its getter implementation.",
+      "category": "dynamic-calls"
+    },
+    {
+      "id": "mailbox.py::Mailbox.plain@9::self.normal",
+      "caller": "mailbox.py::Mailbox.plain@9",
+      "expression": "self.normal",
+      "occurrences": 1,
+      "target": "mailbox.py::Mailbox.normal@7",
+      "basis": "unique-static",
+      "rationale": "Ordinary concrete own method.",
+      "category": "methods"
+    },
+    {
+      "id": "mailbox.py::Child.relay@13::self.handler",
+      "caller": "mailbox.py::Child.relay@13",
+      "expression": "self.handler",
+      "occurrences": 1,
+      "target": null,
+      "basis": "unknown",
+      "rationale": "Inherited property result has unknown callable implementation.",
+      "category": "dynamic-calls"
+    },
+    {
+      "id": "mailbox.py::invoke@16::callback",
+      "caller": "mailbox.py::invoke@16",
+      "expression": "callback",
+      "occurrences": 1,
+      "target": null,
+      "basis": "unknown",
+      "rationale": "Unknown callback argument.",
+      "category": "dynamic-calls"
+    }
+  ],
+  "imports": [],
+  "inheritance": []
+}

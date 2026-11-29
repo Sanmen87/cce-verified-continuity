@@ -1,0 +1,95 @@
+[
+  {
+    "id": "N01",
+    "split": "heldout",
+    "phase": "fresh",
+    "kind": "definition",
+    "text": "acceptInbound",
+    "path": "src/inbound.ts",
+    "required": [
+      "source:src/inbound.ts#acceptInbound"
+    ],
+    "freshness": "CURRENT"
+  },
+  {
+    "id": "N02",
+    "split": "heldout",
+    "phase": "fresh",
+    "kind": "text",
+    "text": "warehouse intake quantity routing audit",
+    "required": [
+      "source:src/inbound.ts#acceptInbound"
+    ],
+    "freshness": "CURRENT"
+  },
+  {
+    "id": "N03",
+    "split": "heldout",
+    "phase": "fresh",
+    "kind": "text",
+    "text": "outbound parcel positive integer guard",
+    "required": [
+      "source:src/outbound.ts#packOutbound"
+    ],
+    "freshness": "CURRENT"
+  },
+  {
+    "id": "N04",
+    "split": "heldout",
+    "phase": "fresh",
+    "kind": "calls",
+    "text": "toSafeCount",
+    "path": "src/inbound.ts",
+    "required": [
+      "call:src/inbound.ts#acceptInbound#toSafeCount"
+    ],
+    "freshness": "CURRENT"
+  },
+  {
+    "id": "N05",
+    "split": "heldout",
+    "phase": "fresh",
+    "kind": "requirement",
+    "text": "inventory-contract",
+    "required": [
+      "requirement:inventory-contract#src/inbound.ts#acceptInbound",
+      "requirement:inventory-contract#src/stock.ts#reserveStock",
+      "requirement:inventory-contract#src/stock.ts#releaseStock",
+      "requirement:inventory-contract#src/outbound.ts#packOutbound"
+    ],
+    "freshness": "CURRENT"
+  },
+  {
+    "id": "N06",
+    "split": "heldout",
+    "phase": "fresh",
+    "kind": "definition",
+    "text": "reserveStock",
+    "path": "src/stock.ts",
+    "required": [
+      "source:src/stock.ts#reserveStock"
+    ],
+    "freshness": "CURRENT"
+  },
+  {
+    "id": "N07",
+    "split": "heldout",
+    "phase": "fresh",
+    "kind": "definition",
+    "text": "MissingObsidianWarehouseFunction",
+    "required": [],
+    "mustBeEmpty": true
+  },
+  {
+    "id": "N08",
+    "split": "heldout",
+    "phase": "fresh",
+    "kind": "definition",
+    "text": "packOutbound",
+    "path": "src/outbound.ts",
+    "required": [
+      "source:src/outbound.ts#packOutbound"
+    ],
+    "freshness": "CURRENT"
+  }
+]

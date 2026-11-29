@@ -1,0 +1,106 @@
+{
+  "type": "POSTRUN_DETERMINISTIC_PACKING_AUDIT",
+  "query": "N02",
+  "sameSemanticCandidateSetAcrossCopies": true,
+  "changedEvaluation": false,
+  "oracleReorderingPerformed": false,
+  "cases": [
+    {
+      "repetition": 1,
+      "query": "N02",
+      "budget": 4096,
+      "candidateOrder": [
+        "source:src/stock.ts#releaseStock",
+        "source:src/inbound.ts#acceptInbound",
+        "source:src/stock.ts#reserveStock"
+      ],
+      "allCandidatesBytes": 4481,
+      "requiredSourceAvailableInRaw": true,
+      "requiredFreshness": "CURRENT",
+      "requiredSha256": "276ebffb6d85880e2a1993d3cf16e07a93f7a78e9e6329e1c865d5ed616bebfb",
+      "requiredFitsAlone": true,
+      "requiredPacked": true,
+      "packedKeys": [
+        "source:src/stock.ts#releaseStock",
+        "source:src/inbound.ts#acceptInbound"
+      ],
+      "packedBytes": 3950,
+      "omitted": 1,
+      "exactObservedPackingReplayed": true,
+      "classification": "CURRENT_SOURCE_DELIVERED"
+    },
+    {
+      "repetition": 2,
+      "query": "N02",
+      "budget": 4096,
+      "candidateOrder": [
+        "source:src/stock.ts#reserveStock",
+        "source:src/stock.ts#releaseStock",
+        "source:src/inbound.ts#acceptInbound"
+      ],
+      "allCandidatesBytes": 4481,
+      "requiredSourceAvailableInRaw": true,
+      "requiredFreshness": "CURRENT",
+      "requiredSha256": "276ebffb6d85880e2a1993d3cf16e07a93f7a78e9e6329e1c865d5ed616bebfb",
+      "requiredFitsAlone": true,
+      "requiredPacked": false,
+      "packedKeys": [
+        "source:src/stock.ts#reserveStock",
+        "source:src/stock.ts#releaseStock"
+      ],
+      "packedBytes": 1131,
+      "omitted": 1,
+      "exactObservedPackingReplayed": true,
+      "classification": "RAW_EVIDENCE_PRESENT_BUT_OMITTED_BY_PACKING"
+    },
+    {
+      "repetition": 3,
+      "query": "N02",
+      "budget": 4096,
+      "candidateOrder": [
+        "source:src/inbound.ts#acceptInbound",
+        "source:src/stock.ts#reserveStock",
+        "source:src/stock.ts#releaseStock"
+      ],
+      "allCandidatesBytes": 4481,
+      "requiredSourceAvailableInRaw": true,
+      "requiredFreshness": "CURRENT",
+      "requiredSha256": "276ebffb6d85880e2a1993d3cf16e07a93f7a78e9e6329e1c865d5ed616bebfb",
+      "requiredFitsAlone": true,
+      "requiredPacked": true,
+      "packedKeys": [
+        "source:src/inbound.ts#acceptInbound",
+        "source:src/stock.ts#reserveStock"
+      ],
+      "packedBytes": 3955,
+      "omitted": 1,
+      "exactObservedPackingReplayed": true,
+      "classification": "CURRENT_SOURCE_DELIVERED"
+    },
+    {
+      "repetition": 4,
+      "query": "N02",
+      "budget": 4096,
+      "candidateOrder": [
+        "source:src/stock.ts#reserveStock",
+        "source:src/stock.ts#releaseStock",
+        "source:src/inbound.ts#acceptInbound"
+      ],
+      "allCandidatesBytes": 4481,
+      "requiredSourceAvailableInRaw": true,
+      "requiredFreshness": "CURRENT",
+      "requiredSha256": "276ebffb6d85880e2a1993d3cf16e07a93f7a78e9e6329e1c865d5ed616bebfb",
+      "requiredFitsAlone": true,
+      "requiredPacked": false,
+      "packedKeys": [
+        "source:src/stock.ts#reserveStock",
+        "source:src/stock.ts#releaseStock"
+      ],
+      "packedBytes": 1131,
+      "omitted": 1,
+      "exactObservedPackingReplayed": true,
+      "classification": "RAW_EVIDENCE_PRESENT_BUT_OMITTED_BY_PACKING"
+    }
+  ],
+  "note": "Graph claims sort by scope-dependent claim ID. Native FTS seeds arrive together, but this source-aware client loses their relevance order before whole-record packing."
+}

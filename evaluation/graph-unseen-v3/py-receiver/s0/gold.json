@@ -1,0 +1,143 @@
+{
+  "schemaVersion": 2,
+  "split": "heldout",
+  "projectId": "py-receiver",
+  "stageId": "s0",
+  "language": "python",
+  "entities": [
+    {
+      "id": "channel.py::Channel@1",
+      "path": "channel.py",
+      "name": "Channel",
+      "kind": "class",
+      "definitionLine": 1,
+      "endLine": 14,
+      "evidenceStartLine": 1,
+      "role": "implementation"
+    },
+    {
+      "id": "channel.py::Channel.known@2",
+      "path": "channel.py",
+      "name": "Channel.known",
+      "kind": "method",
+      "definitionLine": 2,
+      "endLine": 3,
+      "evidenceStartLine": 2,
+      "role": "implementation"
+    },
+    {
+      "id": "channel.py::Channel.normal@4",
+      "path": "channel.py",
+      "name": "Channel.normal",
+      "kind": "method",
+      "definitionLine": 4,
+      "endLine": 5,
+      "evidenceStartLine": 4,
+      "role": "implementation"
+    },
+    {
+      "id": "channel.py::Channel.external@7",
+      "path": "channel.py",
+      "name": "Channel.external",
+      "kind": "method",
+      "definitionLine": 7,
+      "endLine": 8,
+      "evidenceStartLine": 6,
+      "role": "implementation"
+    },
+    {
+      "id": "channel.py::Channel.payload@10",
+      "path": "channel.py",
+      "name": "Channel.payload",
+      "kind": "method",
+      "definitionLine": 10,
+      "endLine": 11,
+      "evidenceStartLine": 9,
+      "role": "implementation"
+    },
+    {
+      "id": "channel.py::Channel.replaced@12",
+      "path": "channel.py",
+      "name": "Channel.replaced",
+      "kind": "method",
+      "definitionLine": 12,
+      "endLine": 14,
+      "evidenceStartLine": 12,
+      "role": "implementation"
+    },
+    {
+      "id": "channel.py::Child@16",
+      "path": "channel.py",
+      "name": "Child",
+      "kind": "class",
+      "definitionLine": 16,
+      "endLine": 18,
+      "evidenceStartLine": 16,
+      "role": "implementation"
+    },
+    {
+      "id": "channel.py::Child.relay@17",
+      "path": "channel.py",
+      "name": "Child.relay",
+      "kind": "method",
+      "definitionLine": 17,
+      "endLine": 18,
+      "evidenceStartLine": 17,
+      "role": "implementation"
+    }
+  ],
+  "calls": [
+    {
+      "id": "channel.py::Channel.normal@4::self.known",
+      "caller": "channel.py::Channel.normal@4",
+      "expression": "self.known",
+      "occurrences": 1,
+      "target": "channel.py::Channel.known@2",
+      "basis": "unique-static",
+      "rationale": "Ordinary instance method source-level lookup.",
+      "category": "methods"
+    },
+    {
+      "id": "channel.py::Channel.external@7::self.known",
+      "caller": "channel.py::Channel.external@7",
+      "expression": "self.known",
+      "occurrences": 1,
+      "target": null,
+      "basis": "unknown",
+      "rationale": "Staticmethod self is an arbitrary argument, not an instance binding.",
+      "category": "dynamic-calls"
+    },
+    {
+      "id": "channel.py::Channel.payload@10::value.known",
+      "caller": "channel.py::Channel.payload@10",
+      "expression": "value.known",
+      "occurrences": 1,
+      "target": null,
+      "basis": "unknown",
+      "rationale": "Unknown staticmethod argument.",
+      "category": "dynamic-calls"
+    },
+    {
+      "id": "channel.py::Channel.replaced@12::self.known",
+      "caller": "channel.py::Channel.replaced@12",
+      "expression": "self.known",
+      "occurrences": 1,
+      "target": null,
+      "basis": "unknown",
+      "rationale": "Receiver replaced by unknown argument.",
+      "category": "dynamic-calls"
+    },
+    {
+      "id": "channel.py::Child.relay@17::self.known",
+      "caller": "channel.py::Child.relay@17",
+      "expression": "self.known",
+      "occurrences": 1,
+      "target": "channel.py::Channel.known@2",
+      "basis": "unique-static",
+      "rationale": "Single concrete base supplies inherited method.",
+      "category": "methods"
+    }
+  ],
+  "imports": [],
+  "inheritance": []
+}

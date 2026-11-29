@@ -1,6 +1,6 @@
 {
   "name": "cce-lite",
-  "version": "0.1.0-alpha.3",
+  "version": "0.1.0-alpha.4",
   "private": true,
   "type": "module",
   "license": "Apache-2.0",
@@ -19,6 +19,7 @@
     "release:clean-install": "node scripts/release/clean-install.mjs",
     "test:public": "node scripts/release/public-tests.mjs",
     "test:evaluation": "node evaluation/scripts/verify.mjs",
+    "test:graph": "node --experimental-strip-types evaluation/scripts/verify-graph.mjs",
     "test:release": "node --test scripts/release/*.test.mjs",
     "demo:continuity": "node --experimental-strip-types examples/continuity/run.mjs",
     "typecheck": "tsc --noEmit",

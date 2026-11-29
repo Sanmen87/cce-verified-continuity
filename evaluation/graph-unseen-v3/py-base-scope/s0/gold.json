@@ -1,0 +1,143 @@
+{
+  "schemaVersion": 2,
+  "split": "heldout",
+  "projectId": "py-base-scope",
+  "stageId": "s0",
+  "language": "python",
+  "entities": [
+    {
+      "id": "scope.py::Parent@1",
+      "path": "scope.py",
+      "name": "Parent",
+      "kind": "class",
+      "definitionLine": 1,
+      "endLine": 3,
+      "evidenceStartLine": 1,
+      "role": "implementation"
+    },
+    {
+      "id": "scope.py::Parent.calculate@2",
+      "path": "scope.py",
+      "name": "Parent.calculate",
+      "kind": "method",
+      "definitionLine": 2,
+      "endLine": 3,
+      "evidenceStartLine": 2,
+      "role": "implementation"
+    },
+    {
+      "id": "scope.py::bind@5",
+      "path": "scope.py",
+      "name": "bind",
+      "kind": "function",
+      "definitionLine": 5,
+      "endLine": 9,
+      "evidenceStartLine": 5,
+      "role": "implementation"
+    },
+    {
+      "id": "scope.py::bind.Local@6",
+      "path": "scope.py",
+      "name": "bind.Local",
+      "kind": "class",
+      "definitionLine": 6,
+      "endLine": 8,
+      "evidenceStartLine": 6,
+      "role": "implementation"
+    },
+    {
+      "id": "scope.py::bind.Local.run@7",
+      "path": "scope.py",
+      "name": "bind.Local.run",
+      "kind": "method",
+      "definitionLine": 7,
+      "endLine": 8,
+      "evidenceStartLine": 7,
+      "role": "implementation"
+    },
+    {
+      "id": "scope.py::Child@11",
+      "path": "scope.py",
+      "name": "Child",
+      "kind": "class",
+      "definitionLine": 11,
+      "endLine": 16,
+      "evidenceStartLine": 11,
+      "role": "implementation"
+    },
+    {
+      "id": "scope.py::Child.Parent@12",
+      "path": "scope.py",
+      "name": "Child.Parent",
+      "kind": "class",
+      "definitionLine": 12,
+      "endLine": 14,
+      "evidenceStartLine": 12,
+      "role": "implementation"
+    },
+    {
+      "id": "scope.py::Child.Parent.calculate@13",
+      "path": "scope.py",
+      "name": "Child.Parent.calculate",
+      "kind": "method",
+      "definitionLine": 13,
+      "endLine": 14,
+      "evidenceStartLine": 13,
+      "role": "implementation"
+    },
+    {
+      "id": "scope.py::Child.run@15",
+      "path": "scope.py",
+      "name": "Child.run",
+      "kind": "method",
+      "definitionLine": 15,
+      "endLine": 16,
+      "evidenceStartLine": 15,
+      "role": "implementation"
+    },
+    {
+      "id": "scope.py::outside@18",
+      "path": "scope.py",
+      "name": "outside",
+      "kind": "function",
+      "definitionLine": 18,
+      "endLine": 19,
+      "evidenceStartLine": 18,
+      "role": "implementation"
+    }
+  ],
+  "calls": [
+    {
+      "id": "scope.py::bind.Local.run@7::self.calculate",
+      "caller": "scope.py::bind.Local.run@7",
+      "expression": "self.calculate",
+      "occurrences": 1,
+      "target": null,
+      "basis": "unknown",
+      "rationale": "Base is an unknown parameter shadowing module Parent.",
+      "category": "dynamic-calls"
+    },
+    {
+      "id": "scope.py::Child.run@15::self.calculate",
+      "caller": "scope.py::Child.run@15",
+      "expression": "self.calculate",
+      "occurrences": 1,
+      "target": "scope.py::Parent.calculate@2",
+      "basis": "unique-static",
+      "rationale": "Base binding precedes entry into Child body; nested Parent is a decoy.",
+      "category": "methods"
+    },
+    {
+      "id": "scope.py::outside@18::receiver.calculate",
+      "caller": "scope.py::outside@18",
+      "expression": "receiver.calculate",
+      "occurrences": 1,
+      "target": null,
+      "basis": "unknown",
+      "rationale": "Unknown receiver.",
+      "category": "dynamic-calls"
+    }
+  ],
+  "imports": [],
+  "inheritance": []
+}

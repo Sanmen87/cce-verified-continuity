@@ -3,6 +3,7 @@ export interface CurrentWorkPolicy {
   actionRecommendation:'off'|'observe'|'assist';
 }
 export interface CceConfig {
+  semantic:{enabled:boolean;mode:'observe';providers:string[];timeoutMs:number;maxFiles:number;maxSourceBytes:number;maxFacts:number;maxResultBytes:number};
   lifecycle: {
     enabled:boolean; ledgerEnabled:boolean; projectionEnabled:boolean; historyRecallEnabled:boolean; capabilityContractEnabled:boolean; currentWorkEnabled:boolean;
     currentWorkPolicy:CurrentWorkPolicy;
@@ -41,6 +42,7 @@ export interface CceConfig {
   telemetry: { enabled: boolean; storeRawPrompts: false };
 }
 export const defaults: CceConfig = {
+  semantic:{enabled:false,mode:'observe',providers:['native'],timeoutMs:5000,maxFiles:256,maxSourceBytes:8388608,maxFacts:10000,maxResultBytes:4194304},
   lifecycle:{enabled:false,ledgerEnabled:false,projectionEnabled:false,historyRecallEnabled:false,capabilityContractEnabled:false,currentWorkEnabled:true,
     currentWorkPolicy:{stateProjection:true,actionRecommendation:'assist'},
     compactionMode:'native',handoffBudgetTokens:2048,recoveryReserveTokens:0,recoveryPolicy:'legacy',sufficiencyMode:'observe',externalizeToolOutputs:false,externalizeMinBytes:16384,
@@ -97,6 +99,9 @@ function mergeKnown(base: Record<string, unknown>, patch: Record<string, unknown
 }
 export function parseConfig(input: unknown = {}): CceConfig {
   const c = mergeKnown(object(structuredClone(defaults)), object(input)) as unknown as CceConfig;
+  const semantic=c.semantic;
+  if(semantic.mode!=='observe'||semantic.providers.length>16||new Set(semantic.providers).size!==semantic.providers.length||semantic.providers.some(p=>typeof p!=='string'||!/^[a-z][a-z0-9-]{0,63}$/.test(p)))throw Error('Invalid semantic provider configuration');
+  integer(semantic.timeoutMs,1,120000);integer(semantic.maxFiles,1,256);integer(semantic.maxSourceBytes,1024,16777216);integer(semantic.maxFacts,1,100000);integer(semantic.maxResultBytes,1024,16777216);
   const life=c.lifecycle;
   if(life.currentWorkPolicy.stateProjection!==true||!['off','observe','assist'].includes(life.currentWorkPolicy.actionRecommendation))throw Error('Invalid current work policy');
   if(!['native','observe','deterministic','hybrid-mini-llm'].includes(life.compactionMode)||!['observe','assist','guarded'].includes(life.sufficiencyMode))throw Error('Invalid lifecycle mode');

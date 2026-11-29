@@ -1,0 +1,20 @@
+{
+  "type": "READ_ONLY_POSTRUN_AUDIT",
+  "claimPresent": true,
+  "label": "src/parcels.py::src.parcels.validate_parcel_count",
+  "sourceSpan": {
+    "algorithmVersion": "cce-ast-v1",
+    "chunkHash": "4c1d5c549b4028a0a6911f7e5dfff349581ab35fca1aa0dd89ae398a15e05091",
+    "chunkId": "47ad1a057077230bdabf2aabe715fb610359b88ca39205944d99e7f24c7fe127",
+    "endLine": 7,
+    "id": "57792c8063a5d72b753213bfd8510f737ceaa9d022c279050e7cf5ad76977bae",
+    "parserVersion": "python@0.25.0/web-tree-sitter@0.25.10/16108b50df4ee9a30168794252ab55e7c93bfc5765d7fa0aa3e335752c515f47/cce-ast-v1/scoped-bindings-v1",
+    "path": "src/parcels.py",
+    "sha256": "3359c67ccd98835fa302f24c18645a746a970f2a8b45c6d670140cf1c7a23ddc",
+    "startLine": 3,
+    "type": "SOURCE_SPAN"
+  },
+  "nativeChunkPresent": false,
+  "sourceFilePresent": false,
+  "note": "Client filters non-check claims without a live native chunk before it can emit MISSING."
+}
